@@ -186,7 +186,7 @@ Training downloads several years of data and takes much longer than prediction. 
 
 ## Hourly cloud forecasts and GitHub Pages
 
-`.github/workflows/forecast.yml` is prepared to run at minute 40 every hour. **The scheduled trigger is currently disabled; only manual runs are enabled.** When enabled, a city downloads only when its latest 18:00 local cutoff has passed and its next day is not already predicted. The workflow:
+`.github/workflows/forecast.yml` runs at minute 40 every hour and can also be started manually. A city downloads only when its latest 18:00 local cutoff has passed and its next day is not already predicted. The workflow:
 
 1. Updates `forecasts/latest.json`.
 2. Builds `site/index.html` and `site/forecasts/latest.json`.

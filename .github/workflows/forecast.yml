@@ -1,10 +1,9 @@
 name: Hourly city forecasts
 
 on:
-  # The hourly schedule is disabled until explicitly approved.
-  # To enable later, add:
-  # schedule:
-  #   - cron: '40 * * * *'
+  schedule:
+    # Run hourly; each city downloads only once per local 18:00 cutoff.
+    - cron: '40 * * * *'
   workflow_dispatch:
 
 permissions:
