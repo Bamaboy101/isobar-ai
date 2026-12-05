@@ -144,7 +144,7 @@ Pressure observations were usable only at **11 North American airports**. There 
 2. Each forecast hour uses the 24-hour-old run only if it was published by 18:00 local the day before. Otherwise it uses the 48-hour-old run.
 3. Airport observations from the Iowa Environmental Mesonet supply local-day targets and previous-day inputs up to 18:00.
 4. Histogram gradient-boosting models learn each airport's typical ECMWF error. Rain uses a classifier; the other targets use absolute-error regressors.
-5. The 80% ranges use the 10th–90th percentiles of the previous 60 days of out-of-sample errors, ending two days before the forecast day. Daily humidity predictions and range endpoints are clipped to the physical 0–100% interval.
+5. The 80% ranges use the 10th–90th percentiles of the previous 60 days of out-of-sample errors, ending two days before the forecast day. Every range explicitly contains its best guess, and a hard validation check fails the run otherwise. Daily humidity predictions and range endpoints are clipped to the physical 0–100% interval.
 6. The daily program predicts only after a city's cutoff. It does not retrain the models.
 
 ## Run it
@@ -186,7 +186,7 @@ Training downloads several years of data and takes much longer than prediction. 
 
 ## Hourly cloud forecasts and GitHub Pages
 
-`.github/workflows/forecast.yml` runs at minute 40 every hour. A city downloads only when its latest 18:00 local cutoff has passed and its next day is not already predicted. The workflow:
+`.github/workflows/forecast.yml` is prepared to run at minute 40 every hour. **The scheduled trigger is currently disabled; only manual runs are enabled.** When enabled, a city downloads only when its latest 18:00 local cutoff has passed and its next day is not already predicted. The workflow:
 
 1. Updates `forecasts/latest.json`.
 2. Builds `site/index.html` and `site/forecasts/latest.json`.

@@ -27,6 +27,27 @@ TARGETS = {
 }
 
 
+class RangeContainmentError(RuntimeError):
+    """A point forecast fell outside its own uncertainty range."""
+
+
+def validate_target(question, target):
+    best = target["best_guess"]
+    low, high = target["range_80pct"]
+    if not low <= best <= high:
+        raise RangeContainmentError(
+            f"{question}: best guess {best} is outside its 80% range [{low}, {high}]")
+
+
+def validate_entry(entry):
+    """Check every ranged variable before a successful forecast can be saved."""
+    if entry.get("status") != "ok":
+        return
+    for question, target in entry.items():
+        if isinstance(target, dict) and "range_80pct" in target:
+            validate_target(question, target)
+
+
 def load_models(code):
     """Load only models that passed the fixed out-of-sample selection rules."""
     models = {"temperature": {}, "weather": {}}
@@ -84,13 +105,18 @@ def range_for(question, row, predictions, truth, window, unit, decimals, bounds=
         best = min(max(best, minimum), maximum)
         lower = min(max(lower, minimum), maximum)
         upper = min(max(upper, minimum), maximum)
-    return {
+    # Error percentiles can both be positive or both negative. Always include the
+    # point forecast, independently of physical clipping and display rounding.
+    lower, upper = min(lower, best), max(upper, best)
+    result = {
         "best_guess": round(best, decimals),
         "range_80pct": [round(lower, decimals), round(upper, decimals)],
         "unit": unit,
         "past_errors_used": int(len(errors)),
         "raw_ecmwf": round(float(row[f"{question}_ecmwf"]), decimals),
     }
+    validate_target(question, result)
+    return result
 
 
 def predict_airport(city: City, now_utc):
@@ -153,6 +179,7 @@ def predict_airport(city: City, now_utc):
         f"max wind {entry['wind_max']['best_guess']} kt, mean humidity {entry['humidity_mean']['best_guess']}%."
     )
     entry["summary"] = summary
+    validate_entry(entry)
     return entry
 
 
@@ -165,6 +192,7 @@ def read_latest():
 
 def write_airport(code, entry, now_utc):
     """Atomically preserve completed cities when another city fails."""
+    validate_entry(entry)
     FORECAST_DIR.mkdir(parents=True, exist_ok=True)
     data = read_latest()
     data.setdefault("airports", {})[code] = entry
@@ -183,6 +211,7 @@ def main(argv=None):
     now = datetime.now(timezone.utc)
     latest = read_latest().get("airports", {})
     failures = 0
+    invalid_range = False
     codes = args.airport or list(CITIES)
     for code in codes:
         city = CITIES[code]
@@ -195,6 +224,8 @@ def main(argv=None):
             entry = predict_airport(city, now)
         except Exception as exc:
             failures += 1
+            if isinstance(exc, RangeContainmentError):
+                invalid_range = True
             entry = {
                 "status": "error", "airport": code, "city": city.city, "country": city.country,
                 "predicting_date": target.isoformat(), "input_cutoff_local": cutoff.isoformat(),
@@ -206,7 +237,7 @@ def main(argv=None):
             print(entry["summary"], flush=True)
         write_airport(code, entry, now)
     print(f"Updated {len(codes) - failures} cities; {failures} errors. Output: {LATEST}", flush=True)
-    return 0
+    return 1 if invalid_range else 0
 
 
 if __name__ == "__main__":
