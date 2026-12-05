@@ -1,0 +1,21 @@
+# Credentials and private configuration
+.kaggle/
+kaggle.json
+.env
+.env.*
+*.token
+*.key
+*.pem
+.netrc
+
+# Local Python and operating-system files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Logs and temporary training output
+*.log
+logs/
+training-output/

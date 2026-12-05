@@ -1,0 +1,47 @@
+city,country,station_code,iem_id,unit,time_zone,latitude,longitude
+Amsterdam,Netherlands,EHAM,EHAM,C,Europe/Amsterdam,52.31541,4.79016
+Ankara,Türkiye,LTAC,LTAC,C,Europe/Istanbul,40.12808,32.99508
+Atlanta,United States,KATL,ATL,F,America/New_York,33.6301,-84.4418
+Austin,United States,KAUS,AUS,F,America/Chicago,30.18304,-97.67987
+Beijing,China,ZBAA,ZBAA,C,Asia/Shanghai,40.07413,116.587
+Buenos Aires,Argentina,SAEZ,SAEZ,C,America/Argentina/Buenos_Aires,-34.82222,-58.53583
+Cape Town,South Africa,FACT,FACT,C,Africa/Johannesburg,-33.9666666667,18.6
+Chengdu,China,ZUUU,ZUUU,C,Asia/Shanghai,30.6666666667,104.016666667
+Chicago,United States,KORD,ORD,F,America/Chicago,41.9602,-87.9316
+Chongqing,China,ZUCK,ZUCK,C,Asia/Shanghai,29.52,106.48
+Dallas,United States,KDAL,DAL,F,America/Chicago,32.84711,-96.85178
+Denver,United States,KDEN,DEN,F,America/Denver,39.8328,-104.6575
+Dubai,United Arab Emirates,OMDB,OMDB,C,Asia/Dubai,25.2539,55.3656
+Guangzhou,China,ZGGG,ZGGG,C,Asia/Shanghai,23.39639,113.30083
+Helsinki,Finland,EFHK,EFHK,C,Europe/Helsinki,60.31722,24.96333
+Islamabad,Pakistan,OPIS,OPIS,C,Asia/Karachi,33.5491,72.8256
+Istanbul,Türkiye,LTFM,LTFM,C,Europe/Istanbul,41.2629,28.7413
+Jeddah,Saudi Arabia,OEJN,OEJN,C,Asia/Riyadh,21.65983127,39.12220782
+Karachi,Pakistan,OPKC,OPKC,C,Asia/Karachi,24.84558,67.16137
+Kuala Lumpur,Malaysia,WMKK,WMKK,C,Asia/Kuala_Lumpur,2.71667,101.7
+London,United Kingdom,EGLC,EGLC,C,Europe/London,51.5053,0.0553
+Los Angeles,United States,KLAX,LAX,F,America/Los_Angeles,33.93816,-118.38653
+Lucknow,India,VILK,VILK,C,Asia/Kolkata,26.76059,80.88934
+Madrid,Spain,LEMD,LEMD,C,Europe/Madrid,40.46667,-3.55556
+Manila,Philippines,RPLL,RPLL,C,Asia/Manila,14.5069,121.0042
+Mexico City,Mexico,MMMX,MMMX,C,America/Mexico_City,19.4363,-99.0721
+Miami,United States,KMIA,MIA,F,America/New_York,25.78805,-80.31693
+Milan,Italy,LIMC,LIMC,C,Europe/Rome,45.63,8.72306
+Moscow,Russia,UUWW,UUWW,C,Europe/Moscow,55.5915,37.2615
+Munich,Germany,EDDM,EDDM,C,Europe/Berlin,48.35833,11.80917
+New York City,United States,KLGA,LGA,F,America/New_York,40.7794,-73.8803
+Panama City,Panama,MPMG,MPMG,C,America/Panama,8.9833333333,-79.5166666667
+San Francisco,United States,KSFO,SFO,F,America/Los_Angeles,37.61897,-122.37489
+Sao Paulo,Brazil,SBGR,SBGR,C,America/Sao_Paulo,-23.43208,-46.46951
+Seattle,United States,KSEA,SEA,F,America/Los_Angeles,47.44469,-122.31437
+Seoul (Incheon),South Korea,RKSI,RKSI,C,Asia/Seoul,37.4666666667,126.45
+Shanghai,China,ZSPD,ZSPD,C,Asia/Shanghai,31.1166666667,121.766666667
+Shenzhen,China,ZGSZ,ZGSZ,C,Asia/Shanghai,22.63232493,113.8055854
+Singapore,Singapore,WSSS,WSSS,C,Asia/Singapore,1.36667,103.98333
+Tel Aviv,Israel,LLBG,LLBG,C,Asia/Jerusalem,32.01139,34.88667
+Tokyo,Japan,RJTT,RJTT,C,Asia/Tokyo,35.55333,139.78111
+Toronto,Canada,CYYZ,CYYZ,C,America/Toronto,43.67722,-79.63056
+Warsaw,Poland,EPWA,EPWA,C,Europe/Warsaw,52.16278,20.96111
+Wellington,New Zealand,NZWN,NZWN,C,Pacific/Auckland,-41.3272,174.8053
+Wuhan,China,ZHHH,ZHHH,C,Asia/Shanghai,30.62,114.13
+Zhengzhou,China,ZHCC,ZHCC,C,Asia/Shanghai,34.7166666667,113.65

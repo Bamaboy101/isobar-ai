@@ -1,0 +1,52 @@
+name: Hourly city forecasts
+
+on:
+  schedule:
+    # Run hourly; each city downloads only once per local 18:00 cutoff.
+    - cron: '40 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: isobar-hourly-forecasts
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - run: uv run python -m isobar.predict
+      - run: uv run python -m isobar.site
+      - name: Save forecasts and website
+        run: |
+          git config user.name "isobar-ai-bot"
+          git config user.email "isobar-ai-bot@users.noreply.github.com"
+          git add forecasts/latest.json site/index.html site/forecasts/latest.json
+          if git diff --cached --quiet; then
+            echo "No city is due; no commit needed."
+          else
+            git commit -m "Update hourly forecasts [skip ci]"
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: forecast
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
