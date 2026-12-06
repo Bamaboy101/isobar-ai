@@ -26,11 +26,11 @@ jobs:
       - run: uv sync --frozen
       - run: uv run python -m isobar.predict
       - run: uv run python -m isobar.site
-      - name: Save forecasts and website
+      - name: Save forecasts, live history and website
         run: |
           git config user.name "isobar-ai-bot"
           git config user.email "isobar-ai-bot@users.noreply.github.com"
-          git add forecasts/latest.json site/index.html site/forecasts/latest.json
+          git add forecasts/latest.json history/ site/index.html site/forecasts/latest.json
           if git diff --cached --quiet; then
             echo "No city is due; no commit needed."
           else

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import os
 from datetime import date, datetime, timedelta, timezone
@@ -13,9 +14,13 @@ import pandas as pd
 
 from .cities import CITIES, ROOT, City
 from .data import MODELS, build_inputs, target_day
+from .train import RAIN_THRESHOLD_MM
 
 FORECAST_DIR = ROOT / "forecasts"
 LATEST = FORECAST_DIR / "latest.json"
+LIVE_HISTORY = ROOT / "history" / "live.csv"
+LIVE_FIELDS = ("date", "station", "city", "variable", "unit", "best_guess", "low_80", "high_80",
+               "raw_ecmwf", "issued_at_utc", "input_cutoff_local")
 MODEL_ROOT = ROOT / "models"
 ROLL_DAYS, ROLL_MIN = 60, 30
 TRAINED_THROUGH = date(2026, 5, 31)
@@ -154,6 +159,7 @@ def predict_airport(city: City, now_utc):
         "high": high,
         "low": low,
         "rain_chance": round(rain, 4),
+        "rain_raw_ecmwf": float(temp_row["fc_precip_ifs"] >= RAIN_THRESHOLD_MM),
         "rain_definition": RAIN_DEFINITION,
     }
     for question, artifact in models["weather"].items():
@@ -203,6 +209,35 @@ def write_airport(code, entry, now_utc):
     os.replace(temporary, LATEST)
 
 
+def append_live(entry):
+    """Append a successful forecast to the permanent record, once per station and day."""
+    if entry.get("status") != "ok":
+        return
+    key = (entry["predicting_date"], entry["airport"])
+    exists = LIVE_HISTORY.exists()
+    if exists:
+        with LIVE_HISTORY.open(newline="", encoding="utf-8") as handle:
+            if any((row["date"], row["station"]) == key for row in csv.DictReader(handle)):
+                return
+    common = {"date": key[0], "station": key[1], "city": entry["city"],
+              "issued_at_utc": entry["run_at_utc"], "input_cutoff_local": entry["input_cutoff_local"]}
+    rows = [{**common, "variable": "rain", "unit": "probability", "best_guess": entry["rain_chance"],
+             "low_80": "", "high_80": "", "raw_ecmwf": entry["rain_raw_ecmwf"]}]
+    for question in ("high", "low", "wind_max", "humidity_mean", "pressure_mean"):
+        target = entry[question]
+        if "range_80pct" not in target:
+            continue
+        low, high = target["range_80pct"]
+        rows.append({**common, "variable": question, "unit": target["unit"], "best_guess": target["best_guess"],
+                     "low_80": low, "high_80": high, "raw_ecmwf": target["raw_ecmwf"]})
+    LIVE_HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    with LIVE_HISTORY.open("a", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=LIVE_FIELDS)
+        if not exists:
+            writer.writeheader()
+        writer.writerows(rows)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--all", action="store_true", help="run every city even if its current forecast exists")
@@ -236,6 +271,7 @@ def main(argv=None):
         else:
             print(entry["summary"], flush=True)
         write_airport(code, entry, now)
+        append_live(entry)
     print(f"Updated {len(codes) - failures} cities; {failures} errors. Output: {LATEST}", flush=True)
     return 1 if invalid_range else 0
 
