@@ -270,51 +270,51 @@
       "city": "Beijing",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 3.4,
+        "best_guess": 1.8,
         "range_80pct": [
-          2.0,
-          4.9
+          0.3,
+          3.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.5
+        "raw_ecmwf": 0.5
       },
       "low": {
-        "best_guess": -9.4,
+        "best_guess": -8.2,
         "range_80pct": [
-          -12.1,
-          -7.4
+          -10.9,
+          -5.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -8.5
+        "raw_ecmwf": -7.6
       },
       "rain_chance": 0.0017,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 18.84,
+        "best_guess": 16.02,
         "range_80pct": [
-          15.67,
-          22.44
+          12.84,
+          19.54
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.21
+        "raw_ecmwf": 8.26
       },
       "humidity_mean": {
-        "best_guess": 51.4,
+        "best_guess": 48.6,
         "range_80pct": [
-          41.5,
-          57.1
+          38.7,
+          54.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 47.4
+        "raw_ecmwf": 41.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -326,7 +326,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Beijing 2026-12-17: high 3.4°C (2.0–4.9), low -9.4°C (-12.1–-7.4), under 1% chance of rain; max wind 18.84 kt, mean humidity 51.4%."
+      "summary": "Beijing 2026-12-18: high 1.8°C (0.3–3.3), low -8.2°C (-10.9–-5.9), under 1% chance of rain; max wind 16.02 kt, mean humidity 48.6%."
     },
     "SAEZ": {
       "status": "ok",
@@ -462,51 +462,51 @@
       "city": "Chengdu",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 8.1,
+        "best_guess": 6.7,
         "range_80pct": [
-          5.7,
-          10.2
+          4.3,
+          8.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.5
+        "raw_ecmwf": 7.1
       },
       "low": {
-        "best_guess": 2.9,
+        "best_guess": 5.5,
         "range_80pct": [
-          1.5,
-          5.1
+          4.1,
+          7.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.3
+        "raw_ecmwf": 4.4
       },
-      "rain_chance": 0.8449,
+      "rain_chance": 0.2648,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 6.24,
+        "best_guess": 8.84,
         "range_80pct": [
-          4.29,
-          10.18
+          6.89,
+          12.0
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.16
+        "raw_ecmwf": 5.72
       },
       "humidity_mean": {
-        "best_guess": 76.3,
+        "best_guess": 74.0,
         "range_80pct": [
-          70.2,
-          87.5
+          68.0,
+          85.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 77.4
+        "raw_ecmwf": 77.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -518,7 +518,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Chengdu 2026-12-17: high 8.1°C (5.7–10.2), low 2.9°C (1.5–5.1), 84% chance of rain; max wind 6.24 kt, mean humidity 76.3%."
+      "summary": "Chengdu 2026-12-18: high 6.7°C (4.3–8.8), low 5.5°C (4.1–7.6), 26% chance of rain; max wind 8.84 kt, mean humidity 74.0%."
     },
     "KORD": {
       "status": "ok",
@@ -588,51 +588,51 @@
       "city": "Chongqing",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 8.5,
+        "best_guess": 7.4,
         "range_80pct": [
-          6.4,
-          9.4
+          5.4,
+          8.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.3
+        "raw_ecmwf": 8.3
       },
       "low": {
-        "best_guess": 5.8,
+        "best_guess": 5.5,
         "range_80pct": [
-          4.4,
-          6.8
+          4.1,
+          6.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.6
+        "raw_ecmwf": 6.3
       },
-      "rain_chance": 0.5367,
+      "rain_chance": 0.9817,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.09,
+        "best_guess": 9.78,
         "range_80pct": [
-          6.26,
-          12.2
+          6.95,
+          12.89
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.7
+        "raw_ecmwf": 5.02
       },
       "humidity_mean": {
-        "best_guess": 90.3,
+        "best_guess": 94.0,
         "range_80pct": [
-          83.5,
-          97.4
+          87.2,
+          100
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 81.7
+        "raw_ecmwf": 88.6
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -644,7 +644,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Chongqing 2026-12-17: high 8.5°C (6.4–9.4), low 5.8°C (4.4–6.8), 54% chance of rain; max wind 9.09 kt, mean humidity 90.3%."
+      "summary": "Chongqing 2026-12-18: high 7.4°C (5.4–8.4), low 5.5°C (4.1–6.6), 98% chance of rain; max wind 9.78 kt, mean humidity 94.0%."
     },
     "KDAL": {
       "status": "ok",
@@ -788,51 +788,51 @@
       "city": "Dubai",
       "country": "United Arab Emirates",
       "time_zone": "Asia/Dubai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+04:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+04:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 30.5,
+        "best_guess": 27.9,
         "range_80pct": [
-          29.7,
-          31.4
+          27.1,
+          28.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 30.2
+        "raw_ecmwf": 27.7
       },
       "low": {
-        "best_guess": 22.7,
+        "best_guess": 23.4,
         "range_80pct": [
-          21.6,
-          23.4
+          22.2,
+          24.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 18.9
+        "raw_ecmwf": 20.3
       },
-      "rain_chance": 0.0146,
+      "rain_chance": 0.0462,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.39,
+        "best_guess": 16.42,
         "range_80pct": [
-          10.65,
-          14.23
+          14.68,
+          18.26
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.07
+        "raw_ecmwf": 12.04
       },
       "humidity_mean": {
-        "best_guess": 48.4,
+        "best_guess": 49.5,
         "range_80pct": [
-          44.3,
-          51.8
+          45.4,
+          52.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 52.2
+        "raw_ecmwf": 53.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -844,7 +844,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Dubai 2026-12-17: high 30.5°C (29.7–31.4), low 22.7°C (21.6–23.4), 1% chance of rain; max wind 12.39 kt, mean humidity 48.4%."
+      "summary": "Dubai 2026-12-18: high 27.9°C (27.1–28.8), low 23.4°C (22.2–24.1), 5% chance of rain; max wind 16.42 kt, mean humidity 49.5%."
     },
     "ZGGG": {
       "status": "ok",
@@ -852,51 +852,51 @@
       "city": "Guangzhou",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 11.2,
+        "best_guess": 17.2,
         "range_80pct": [
-          10.0,
-          13.3
+          16.0,
+          19.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.3
+        "raw_ecmwf": 17.7
       },
       "low": {
-        "best_guess": 10.7,
+        "best_guess": 13.1,
         "range_80pct": [
-          9.6,
-          11.5
+          12.0,
+          14.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.1
+        "raw_ecmwf": 13.2
       },
-      "rain_chance": 0.9763,
+      "rain_chance": 0.9864,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.58,
+        "best_guess": 11.82,
         "range_80pct": [
-          10.05,
-          13.96
+          8.93,
+          13.21
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.99
+        "raw_ecmwf": 9.34
       },
       "humidity_mean": {
-        "best_guess": 91.6,
+        "best_guess": 88.8,
         "range_80pct": [
-          86.6,
-          97.7
+          83.7,
+          94.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 93.1
+        "raw_ecmwf": 88.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -908,7 +908,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Guangzhou 2026-12-17: high 11.2°C (10.0–13.3), low 10.7°C (9.6–11.5), 98% chance of rain; max wind 12.58 kt, mean humidity 91.6%."
+      "summary": "Guangzhou 2026-12-18: high 17.2°C (16.0–19.3), low 13.1°C (12.0–14.0), 99% chance of rain; max wind 11.82 kt, mean humidity 88.8%."
     },
     "EFHK": {
       "status": "ok",
@@ -980,51 +980,51 @@
       "city": "Islamabad",
       "country": "Pakistan",
       "time_zone": "Asia/Karachi",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+05:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+05:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 16.0,
+        "best_guess": 16.9,
         "range_80pct": [
-          14.3,
-          16.3
+          15.1,
+          17.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.6
+        "raw_ecmwf": 15.2
       },
       "low": {
-        "best_guess": 2.9,
+        "best_guess": 3.8,
         "range_80pct": [
-          1.1,
-          4.0
+          2.1,
+          5.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.9
+        "raw_ecmwf": 5.2
       },
-      "rain_chance": 0.0164,
+      "rain_chance": 0.0176,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.45,
+        "best_guess": 12.06,
         "range_80pct": [
-          9.5,
-          15.64
+          9.11,
+          15.28
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.94
+        "raw_ecmwf": 5.99
       },
       "humidity_mean": {
-        "best_guess": 77.0,
+        "best_guess": 63.8,
         "range_80pct": [
-          74.9,
-          82.7
+          61.6,
+          69.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 73.8
+        "raw_ecmwf": 61.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1036,7 +1036,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Islamabad 2026-12-17: high 16.0°C (14.3–16.3), low 2.9°C (1.1–4.0), 2% chance of rain; max wind 12.45 kt, mean humidity 77.0%."
+      "summary": "Islamabad 2026-12-18: high 16.9°C (15.1–17.3), low 3.8°C (2.1–5.0), 2% chance of rain; max wind 12.06 kt, mean humidity 63.8%."
     },
     "LTFM": {
       "status": "ok",
@@ -1234,51 +1234,51 @@
       "city": "Karachi",
       "country": "Pakistan",
       "time_zone": "Asia/Karachi",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+05:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+05:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 28.0,
+        "best_guess": 27.6,
         "range_80pct": [
-          27.4,
-          29.6
+          27.1,
+          29.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 25.5
+        "raw_ecmwf": 25.6
       },
       "low": {
-        "best_guess": 13.5,
+        "best_guess": 12.8,
         "range_80pct": [
-          12.3,
-          15.8
+          11.6,
+          15.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 16.6
+        "raw_ecmwf": 16.0
       },
       "rain_chance": 0.0089,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.6,
+        "best_guess": 8.01,
         "range_80pct": [
-          9.93,
-          13.57
+          7.34,
+          10.97
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.91
+        "raw_ecmwf": 4.43
       },
       "humidity_mean": {
-        "best_guess": 48.2,
+        "best_guess": 42.6,
         "range_80pct": [
-          34.4,
-          51.3
+          28.8,
+          45.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 61.8
+        "raw_ecmwf": 57.9
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1290,7 +1290,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Karachi 2026-12-17: high 28.0°C (27.4–29.6), low 13.5°C (12.3–15.8), 1% chance of rain; max wind 10.6 kt, mean humidity 48.2%."
+      "summary": "Karachi 2026-12-18: high 27.6°C (27.1–29.2), low 12.8°C (11.6–15.1), 1% chance of rain; max wind 8.01 kt, mean humidity 42.6%."
     },
     "WMKK": {
       "status": "ok",
@@ -1298,51 +1298,51 @@
       "city": "Kuala Lumpur",
       "country": "Malaysia",
       "time_zone": "Asia/Kuala_Lumpur",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 32.0,
+        "best_guess": 31.0,
         "range_80pct": [
-          32.0,
-          34.6
+          31.0,
+          33.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 30.1
+        "raw_ecmwf": 29.2
       },
       "low": {
         "best_guess": 25.4,
         "range_80pct": [
           24.4,
-          26.5
+          26.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.6
+        "raw_ecmwf": 24.8
       },
-      "rain_chance": 0.7219,
+      "rain_chance": 0.7488,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 6.78,
+        "best_guess": 7.06,
         "range_80pct": [
-          4.16,
-          9.52
+          4.45,
+          10.03
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.59
+        "raw_ecmwf": 3.19
       },
       "humidity_mean": {
-        "best_guess": 87.3,
+        "best_guess": 89.5,
         "range_80pct": [
-          82.0,
-          89.5
+          84.1,
+          91.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 92.8
+        "raw_ecmwf": 95.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1354,7 +1354,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Kuala Lumpur 2026-12-17: high 32.0°C (32.0–34.6), low 25.4°C (24.4–26.5), 72% chance of rain; max wind 6.78 kt, mean humidity 87.3%."
+      "summary": "Kuala Lumpur 2026-12-18: high 31.0°C (31.0–33.7), low 25.4°C (24.4–26.4), 75% chance of rain; max wind 7.06 kt, mean humidity 89.5%."
     },
     "EGLC": {
       "status": "ok",
@@ -1494,51 +1494,51 @@
       "city": "Lucknow",
       "country": "India",
       "time_zone": "Asia/Kolkata",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+05:30",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+05:30",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
         "best_guess": 21.1,
         "range_80pct": [
-          20.3,
-          22.6
+          20.2,
+          22.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 21.5
+        "raw_ecmwf": 21.6
       },
       "low": {
-        "best_guess": 9.4,
+        "best_guess": 9.9,
         "range_80pct": [
-          7.8,
-          10.3
+          8.2,
+          10.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.7
+        "raw_ecmwf": 10.2
       },
       "rain_chance": 0.0025,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 7.78,
+        "best_guess": 11.79,
         "range_80pct": [
-          6.25,
-          10.63
+          10.26,
+          14.64
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.54
+        "raw_ecmwf": 8.37
       },
       "humidity_mean": {
-        "best_guess": 79.8,
+        "best_guess": 71.9,
         "range_80pct": [
-          77.8,
-          87.7
+          69.9,
+          79.8
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 68.8
+        "raw_ecmwf": 62.9
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1550,7 +1550,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Lucknow 2026-12-17: high 21.1°C (20.3–22.6), low 9.4°C (7.8–10.3), under 1% chance of rain; max wind 7.78 kt, mean humidity 79.8%."
+      "summary": "Lucknow 2026-12-18: high 21.1°C (20.2–22.5), low 9.9°C (8.2–10.8), under 1% chance of rain; max wind 11.79 kt, mean humidity 71.9%."
     },
     "LEMD": {
       "status": "ok",
@@ -1622,51 +1622,51 @@
       "city": "Manila",
       "country": "Philippines",
       "time_zone": "Asia/Manila",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 32.4,
+        "best_guess": 32.8,
         "range_80pct": [
-          30.6,
-          32.8
+          30.9,
+          33.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
         "raw_ecmwf": 31.0
       },
       "low": {
-        "best_guess": 26.1,
+        "best_guess": 27.0,
         "range_80pct": [
-          24.2,
-          26.1
+          25.1,
+          27.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 26.1
+        "raw_ecmwf": 26.5
       },
-      "rain_chance": 0.4784,
+      "rain_chance": 0.6645,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.77,
+        "best_guess": 12.24,
         "range_80pct": [
-          9.79,
-          14.65
+          10.12,
+          15.12
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.31
+        "raw_ecmwf": 10.53
       },
       "humidity_mean": {
-        "best_guess": 71.0,
+        "best_guess": 71.4,
         "range_80pct": [
-          70.0,
-          80.2
+          70.4,
+          80.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 72.6
+        "raw_ecmwf": 73.9
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1678,7 +1678,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Manila 2026-12-17: high 32.4°C (30.6–32.8), low 26.1°C (24.2–26.1), 48% chance of rain; max wind 11.77 kt, mean humidity 71.0%."
+      "summary": "Manila 2026-12-18: high 32.8°C (30.9–33.2), low 27.0°C (25.1–27.0), 66% chance of rain; max wind 12.24 kt, mean humidity 71.4%."
     },
     "MMMX": {
       "status": "ok",
@@ -2274,51 +2274,51 @@
       "city": "Seoul (Incheon)",
       "country": "South Korea",
       "time_zone": "Asia/Seoul",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+09:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+09:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 6.7,
+        "best_guess": 6.2,
         "range_80pct": [
-          5.0,
-          7.7
+          4.5,
+          7.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.1
+        "raw_ecmwf": 5.5
       },
       "low": {
-        "best_guess": 5.0,
+        "best_guess": -1.8,
         "range_80pct": [
-          3.7,
-          6.2
+          -3.2,
+          -0.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.3
+        "raw_ecmwf": -2.6
       },
-      "rain_chance": 0.9781,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.0635,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 18.87,
+        "best_guess": 16.05,
         "range_80pct": [
-          15.9,
-          21.47
+          13.07,
+          18.64
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 17.28
+        "raw_ecmwf": 13.5
       },
       "humidity_mean": {
-        "best_guess": 70.6,
+        "best_guess": 52.5,
         "range_80pct": [
-          63.8,
-          75.7
+          45.7,
+          57.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 70.1
+        "raw_ecmwf": 52.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2330,7 +2330,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Seoul (Incheon) 2026-12-17: high 6.7°C (5.0–7.7), low 5.0°C (3.7–6.2), 98% chance of rain; max wind 18.87 kt, mean humidity 70.6%."
+      "summary": "Seoul (Incheon) 2026-12-18: high 6.2°C (4.5–7.2), low -1.8°C (-3.2–-0.6), 6% chance of rain; max wind 16.05 kt, mean humidity 52.5%."
     },
     "ZSPD": {
       "status": "ok",
@@ -2338,51 +2338,51 @@
       "city": "Shanghai",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 7.5,
+        "best_guess": 7.2,
         "range_80pct": [
-          6.6,
-          8.9
+          6.2,
+          8.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.9
+        "raw_ecmwf": 8.9
       },
       "low": {
-        "best_guess": 1.7,
+        "best_guess": 3.3,
         "range_80pct": [
-          -0.2,
-          2.4
+          1.5,
+          4.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.4
+        "raw_ecmwf": 2.4
       },
-      "rain_chance": 0.0932,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.9501,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.59,
+        "best_guess": 17.4,
         "range_80pct": [
-          9.95,
-          15.11
+          14.76,
+          19.91
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.48
+        "raw_ecmwf": 10.58
       },
       "humidity_mean": {
-        "best_guess": 75.6,
+        "best_guess": 88.3,
         "range_80pct": [
-          67.7,
-          77.5
+          80.3,
+          90.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 70.2
+        "raw_ecmwf": 88.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2394,7 +2394,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Shanghai 2026-12-17: high 7.5°C (6.6–8.9), low 1.7°C (-0.2–2.4), 9% chance of rain; max wind 12.59 kt, mean humidity 75.6%."
+      "summary": "Shanghai 2026-12-18: high 7.2°C (6.2–8.7), low 3.3°C (1.5–4.1), 95% chance of rain; max wind 17.4 kt, mean humidity 88.3%."
     },
     "ZGSZ": {
       "status": "ok",
@@ -2402,51 +2402,51 @@
       "city": "Shenzhen",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 17.2,
+        "best_guess": 22.5,
         "range_80pct": [
-          15.3,
-          18.3
+          20.7,
+          23.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 17.3
+        "raw_ecmwf": 23.6
       },
       "low": {
-        "best_guess": 14.4,
+        "best_guess": 17.1,
         "range_80pct": [
-          13.1,
-          15.1
+          15.7,
+          17.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.2
+        "raw_ecmwf": 16.8
       },
-      "rain_chance": 0.8335,
+      "rain_chance": 0.9095,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.86,
+        "best_guess": 10.79,
         "range_80pct": [
-          9.44,
-          13.62
+          8.37,
+          12.55
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.91
+        "raw_ecmwf": 7.61
       },
       "humidity_mean": {
-        "best_guess": 77.4,
+        "best_guess": 82.0,
         "range_80pct": [
-          70.8,
-          81.8
+          75.4,
+          86.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 80.5
+        "raw_ecmwf": 83.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2458,7 +2458,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Shenzhen 2026-12-17: high 17.2°C (15.3–18.3), low 14.4°C (13.1–15.1), 83% chance of rain; max wind 11.86 kt, mean humidity 77.4%."
+      "summary": "Shenzhen 2026-12-18: high 22.5°C (20.7–23.7), low 17.1°C (15.7–17.7), 91% chance of rain; max wind 10.79 kt, mean humidity 82.0%."
     },
     "WSSS": {
       "status": "ok",
@@ -2466,18 +2466,18 @@
       "city": "Singapore",
       "country": "Singapore",
       "time_zone": "Asia/Singapore",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 28.8,
+        "best_guess": 31.4,
         "range_80pct": [
-          28.0,
-          30.2
+          30.7,
+          32.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 27.1
+        "raw_ecmwf": 29.0
       },
       "low": {
         "best_guess": 25.1,
@@ -2487,30 +2487,30 @@
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.6
+        "raw_ecmwf": 24.7
       },
-      "rain_chance": 0.97,
+      "rain_chance": 0.7814,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.57,
+        "best_guess": 10.42,
         "range_80pct": [
-          8.81,
-          13.69
+          8.65,
+          13.53
         ],
         "unit": "kt",
         "past_errors_used": 60,
         "raw_ecmwf": 4.97
       },
       "humidity_mean": {
-        "best_guess": 91.1,
+        "best_guess": 87.5,
         "range_80pct": [
-          84.3,
-          93.5
+          80.7,
+          89.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 94.2
+        "raw_ecmwf": 92.3
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2522,7 +2522,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Singapore 2026-12-17: high 28.8°C (28.0–30.2), low 25.1°C (24.7–26.2), 97% chance of rain; max wind 10.57 kt, mean humidity 91.1%."
+      "summary": "Singapore 2026-12-18: high 31.4°C (30.7–32.8), low 25.1°C (24.7–26.2), 78% chance of rain; max wind 10.42 kt, mean humidity 87.5%."
     },
     "LLBG": {
       "status": "ok",
@@ -2594,51 +2594,51 @@
       "city": "Tokyo",
       "country": "Japan",
       "time_zone": "Asia/Tokyo",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+09:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+09:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 9.0,
+        "best_guess": 16.7,
         "range_80pct": [
-          7.8,
-          10.9
+          15.6,
+          18.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.3
+        "raw_ecmwf": 15.0
       },
       "low": {
-        "best_guess": 6.4,
+        "best_guess": 6.1,
         "range_80pct": [
-          5.3,
-          7.3
+          5.2,
+          7.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.9
+        "raw_ecmwf": 2.9
       },
-      "rain_chance": 0.9498,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.1099,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 16.02,
+        "best_guess": 12.38,
         "range_80pct": [
-          12.84,
-          18.93
+          9.19,
+          15.28
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.97
+        "raw_ecmwf": 4.59
       },
       "humidity_mean": {
-        "best_guess": 86.5,
+        "best_guess": 73.6,
         "range_80pct": [
-          77.8,
-          90.6
+          64.9,
+          77.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 89.6
+        "raw_ecmwf": 81.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2650,7 +2650,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Tokyo 2026-12-17: high 9.0°C (7.8–10.9), low 6.4°C (5.3–7.3), 95% chance of rain; max wind 16.02 kt, mean humidity 86.5%."
+      "summary": "Tokyo 2026-12-18: high 16.7°C (15.6–18.7), low 6.1°C (5.2–7.0), 11% chance of rain; max wind 12.38 kt, mean humidity 73.6%."
     },
     "CYYZ": {
       "status": "ok",
@@ -2854,51 +2854,51 @@
       "city": "Wuhan",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 0.3,
+        "best_guess": 2.1,
         "range_80pct": [
-          -1.1,
-          2.1
+          0.7,
+          4.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.7
+        "raw_ecmwf": 3.5
       },
       "low": {
-        "best_guess": -3.5,
+        "best_guess": -0.4,
         "range_80pct": [
-          -5.7,
-          -2.3
+          -2.6,
+          0.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -2.5
+        "raw_ecmwf": 0.7
       },
-      "rain_chance": 0.4145,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.7107,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 5.06,
+        "best_guess": 7.89,
         "range_80pct": [
-          2.47,
-          9.15
+          5.29,
+          11.98
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.81
+        "raw_ecmwf": 9.07
       },
       "humidity_mean": {
-        "best_guess": 100,
+        "best_guess": 96.6,
         "range_80pct": [
-          92.0,
+          87.9,
           100
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 91.8
+        "raw_ecmwf": 87.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2910,7 +2910,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Wuhan 2026-12-17: high 0.3°C (-1.1–2.1), low -3.5°C (-5.7–-2.3), 41% chance of rain; max wind 5.06 kt, mean humidity 100%."
+      "summary": "Wuhan 2026-12-18: high 2.1°C (0.7–4.0), low -0.4°C (-2.6–0.8), 71% chance of rain; max wind 7.89 kt, mean humidity 96.6%."
     },
     "ZHCC": {
       "status": "ok",
@@ -2918,51 +2918,51 @@
       "city": "Zhengzhou",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2026-12-17",
-      "input_cutoff_local": "2026-12-16T18:00:00+08:00",
-      "run_at_utc": "2026-12-16T19:06:46+00:00",
+      "predicting_date": "2026-12-18",
+      "input_cutoff_local": "2026-12-17T18:00:00+08:00",
+      "run_at_utc": "2026-12-17T15:21:24+00:00",
       "high": {
-        "best_guess": 8.8,
+        "best_guess": 2.0,
         "range_80pct": [
-          6.0,
-          10.1
+          -0.9,
+          3.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.7
+        "raw_ecmwf": 1.4
       },
       "low": {
-        "best_guess": -3.6,
+        "best_guess": -2.9,
         "range_80pct": [
-          -5.7,
-          -1.8
+          -5.0,
+          -1.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -3.0
+        "raw_ecmwf": -2.4
       },
-      "rain_chance": 0.078,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.3124,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 6.55,
+        "best_guess": 12.03,
         "range_80pct": [
-          4.67,
-          9.36
+          10.15,
+          14.66
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.45
+        "raw_ecmwf": 8.37
       },
       "humidity_mean": {
-        "best_guess": 74.1,
+        "best_guess": 68.0,
         "range_80pct": [
-          67.4,
-          85.2
+          61.1,
+          79.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 72.8
+        "raw_ecmwf": 69.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2974,9 +2974,9 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Zhengzhou 2026-12-17: high 8.8°C (6.0–10.1), low -3.6°C (-5.7–-1.8), 8% chance of rain; max wind 6.55 kt, mean humidity 74.1%."
+      "summary": "Zhengzhou 2026-12-18: high 2.0°C (-0.9–3.3), low -2.9°C (-5.0–-1.0), 31% chance of rain; max wind 12.03 kt, mean humidity 68.0%."
     }
   },
-  "updated_at_utc": "2026-12-17T07:44:22+00:00",
+  "updated_at_utc": "2026-12-17T15:21:24+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
