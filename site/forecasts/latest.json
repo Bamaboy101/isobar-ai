@@ -334,51 +334,51 @@
       "city": "Buenos Aires",
       "country": "Argentina",
       "time_zone": "America/Argentina/Buenos_Aires",
-      "predicting_date": "2026-12-18",
-      "input_cutoff_local": "2026-12-17T18:00:00-03:00",
-      "run_at_utc": "2026-12-17T23:51:59+00:00",
+      "predicting_date": "2026-12-19",
+      "input_cutoff_local": "2026-12-18T18:00:00-03:00",
+      "run_at_utc": "2026-12-18T22:24:51+00:00",
       "high": {
-        "best_guess": 30.2,
+        "best_guess": 29.7,
         "range_80pct": [
-          28.7,
-          31.9
+          28.2,
+          31.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 29.5
+        "raw_ecmwf": 29.0
       },
       "low": {
-        "best_guess": 19.4,
+        "best_guess": 17.8,
         "range_80pct": [
-          16.9,
-          21.2
+          15.2,
+          19.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.2
+        "raw_ecmwf": 18.2
       },
-      "rain_chance": 0.8808,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.1956,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.19,
+        "best_guess": 11.01,
         "range_80pct": [
-          9.54,
-          14.56
+          8.35,
+          13.37
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.13
+        "raw_ecmwf": 6.91
       },
       "humidity_mean": {
-        "best_guess": 76.8,
+        "best_guess": 72.7,
         "range_80pct": [
-          72.1,
-          82.8
+          68.0,
+          79.0
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 74.3
+        "raw_ecmwf": 71.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -390,7 +390,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Buenos Aires 2026-12-18: high 30.2°C (28.7–31.9), low 19.4°C (16.9–21.2), 88% chance of rain; max wind 12.19 kt, mean humidity 76.8%."
+      "summary": "Buenos Aires 2026-12-19: high 29.7°C (28.2–31.4), low 17.8°C (15.2–19.6), 20% chance of rain; max wind 11.01 kt, mean humidity 72.7%."
     },
     "FACT": {
       "status": "ok",
@@ -1362,51 +1362,51 @@
       "city": "London",
       "country": "United Kingdom",
       "time_zone": "Europe/London",
-      "predicting_date": "2026-12-18",
-      "input_cutoff_local": "2026-12-17T18:00:00+00:00",
-      "run_at_utc": "2026-12-17T19:56:48+00:00",
+      "predicting_date": "2026-12-19",
+      "input_cutoff_local": "2026-12-18T18:00:00+00:00",
+      "run_at_utc": "2026-12-18T22:24:51+00:00",
       "high": {
-        "best_guess": 11.1,
+        "best_guess": 9.9,
         "range_80pct": [
-          10.2,
-          12.0
+          9.0,
+          10.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.2
+        "raw_ecmwf": 9.2
       },
       "low": {
-        "best_guess": 8.7,
+        "best_guess": 8.0,
         "range_80pct": [
-          7.4,
-          9.4
+          7.0,
+          8.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.9
+        "raw_ecmwf": 7.6
       },
-      "rain_chance": 0.9677,
+      "rain_chance": 0.9711,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.16,
+        "best_guess": 16.4,
         "range_80pct": [
-          12.55,
-          18.76
+          14.78,
+          21.0
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.07
+        "raw_ecmwf": 14.04
       },
       "humidity_mean": {
-        "best_guess": 82.1,
+        "best_guess": 85.2,
         "range_80pct": [
-          78.4,
-          85.7
+          81.5,
+          88.8
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 84.6
+        "raw_ecmwf": 87.6
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1418,7 +1418,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "London 2026-12-18: high 11.1°C (10.2–12.0), low 8.7°C (7.4–9.4), 97% chance of rain; max wind 14.16 kt, mean humidity 82.1%."
+      "summary": "London 2026-12-19: high 9.9°C (9.0–10.8), low 8.0°C (7.0–8.8), 97% chance of rain; max wind 16.4 kt, mean humidity 85.2%."
     },
     "KLAX": {
       "status": "ok",
@@ -2142,51 +2142,51 @@
       "city": "Sao Paulo",
       "country": "Brazil",
       "time_zone": "America/Sao_Paulo",
-      "predicting_date": "2026-12-18",
-      "input_cutoff_local": "2026-12-17T18:00:00-03:00",
-      "run_at_utc": "2026-12-17T23:51:59+00:00",
+      "predicting_date": "2026-12-19",
+      "input_cutoff_local": "2026-12-18T18:00:00-03:00",
+      "run_at_utc": "2026-12-18T22:24:51+00:00",
       "high": {
-        "best_guess": 30.6,
+        "best_guess": 30.0,
         "range_80pct": [
-          28.6,
-          32.6
+          27.8,
+          32.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 28.9
+        "raw_ecmwf": 29.4
       },
       "low": {
-        "best_guess": 18.9,
+        "best_guess": 20.5,
         "range_80pct": [
-          18.1,
-          20.1
+          19.7,
+          21.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 18.1
+        "raw_ecmwf": 20.8
       },
-      "rain_chance": 0.7133,
+      "rain_chance": 0.8578,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.34,
+        "best_guess": 10.62,
         "range_80pct": [
-          7.55,
-          13.46
+          8.83,
+          14.74
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.94
+        "raw_ecmwf": 7.4
       },
       "humidity_mean": {
         "best_guess": 77.6,
         "range_80pct": [
           74.8,
-          83.9
+          83.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 81.9
+        "raw_ecmwf": 83.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2198,7 +2198,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Sao Paulo 2026-12-18: high 30.6°C (28.6–32.6), low 18.9°C (18.1–20.1), 71% chance of rain; max wind 9.34 kt, mean humidity 77.6%."
+      "summary": "Sao Paulo 2026-12-19: high 30.0°C (27.8–32.0), low 20.5°C (19.7–21.7), 86% chance of rain; max wind 10.62 kt, mean humidity 77.6%."
     },
     "KSEA": {
       "status": "ok",
@@ -2977,6 +2977,6 @@
       "summary": "Zhengzhou 2026-12-19: high 4.0°C (1.1–5.3), low -3.7°C (-6.0–-1.9), 8% chance of rain; max wind 5.73 kt, mean humidity 75.4%."
     }
   },
-  "updated_at_utc": "2026-12-18T18:22:23+00:00",
+  "updated_at_utc": "2026-12-18T22:24:51+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
