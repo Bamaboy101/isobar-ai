@@ -1,68 +1,15 @@
 {
   "airports": {
     "EHAM": {
-      "status": "ok",
+      "status": "error",
       "airport": "EHAM",
       "city": "Amsterdam",
       "country": "Netherlands",
-      "time_zone": "Europe/Amsterdam",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+01:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
-      "high": {
-        "best_guess": 8.3,
-        "range_80pct": [
-          7.4,
-          9.3
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": 7.7
-      },
-      "low": {
-        "best_guess": 4.5,
-        "range_80pct": [
-          2.2,
-          5.9
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": 4.8
-      },
-      "rain_chance": 0.8935,
-      "rain_raw_ecmwf": 1.0,
-      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
-      "wind_max": {
-        "best_guess": 11.14,
-        "range_80pct": [
-          9.18,
-          13.36
-        ],
-        "unit": "kt",
-        "past_errors_used": 60,
-        "raw_ecmwf": 7.72
-      },
-      "humidity_mean": {
-        "best_guess": 95.8,
-        "range_80pct": [
-          93.5,
-          100
-        ],
-        "unit": "%",
-        "past_errors_used": 60,
-        "raw_ecmwf": 98.7
-      },
-      "pressure_mean": {
-        "status": "unavailable",
-        "reason": "No qualifying pressure model for this airport."
-      },
-      "inputs_missing_for_this_day": {
-        "temperature": [],
-        "weather": [
-          "obs_pressure_mean"
-        ]
-      },
-      "summary": "Amsterdam 2026-12-21: high 8.3°C (7.4–9.3), low 4.5°C (2.2–5.9), 89% chance of rain; max wind 11.14 kt, mean humidity 95.8%."
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+01:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=EHAM&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FAmsterdam&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "summary": "Amsterdam: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=EHAM&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FAmsterdam&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "LTAC": {
       "status": "error",
@@ -71,7 +18,7 @@
       "country": "Türkiye",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+03:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LTAC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FIstanbul&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "summary": "Ankara: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LTAC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FIstanbul&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
@@ -212,15 +159,68 @@
       "summary": "Austin 2026-12-21: high 71.8°F (68.2–74.0), low 58.1°F (53.5–60.7), 76% chance of rain; max wind 11.47 kt, mean humidity 90.8%."
     },
     "ZBAA": {
-      "status": "error",
+      "status": "ok",
       "airport": "ZBAA",
       "city": "Beijing",
       "country": "China",
+      "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZBAA&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Beijing: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZBAA&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 3.5,
+        "range_80pct": [
+          2.0,
+          5.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1.8
+      },
+      "low": {
+        "best_guess": -10.2,
+        "range_80pct": [
+          -12.8,
+          -7.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -9.4
+      },
+      "rain_chance": 0.0034,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.56,
+        "range_80pct": [
+          3.39,
+          9.95
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 3.29
+      },
+      "humidity_mean": {
+        "best_guess": 69.3,
+        "range_80pct": [
+          59.0,
+          73.4
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 47.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Beijing 2026-12-22: high 3.5°C (2.0–5.0), low -10.2°C (-12.8–-7.9), under 1% chance of rain; max wind 6.56 kt, mean humidity 69.3%."
     },
     "SAEZ": {
       "status": "ok",
@@ -228,51 +228,51 @@
       "city": "Buenos Aires",
       "country": "Argentina",
       "time_zone": "America/Argentina/Buenos_Aires",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00-03:00",
-      "run_at_utc": "2026-12-20T23:49:14+00:00",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00-03:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 34.6,
+        "best_guess": 33.8,
         "range_80pct": [
-          33.0,
-          36.3
+          32.3,
+          35.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 35.2
+        "raw_ecmwf": 34.1
       },
       "low": {
-        "best_guess": 21.3,
+        "best_guess": 19.9,
         "range_80pct": [
-          18.7,
-          23.1
+          17.2,
+          21.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 23.2
+        "raw_ecmwf": 21.4
       },
-      "rain_chance": 0.9171,
+      "rain_chance": 0.8952,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.35,
+        "best_guess": 12.69,
         "range_80pct": [
-          11.69,
-          16.71
+          9.9,
+          15.05
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.23
+        "raw_ecmwf": 7.24
       },
       "humidity_mean": {
-        "best_guess": 71.4,
+        "best_guess": 82.7,
         "range_80pct": [
-          66.7,
-          77.7
+          78.0,
+          88.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 68.4
+        "raw_ecmwf": 82.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -284,7 +284,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Buenos Aires 2026-12-21: high 34.6°C (33.0–36.3), low 21.3°C (18.7–23.1), 92% chance of rain; max wind 14.35 kt, mean humidity 71.4%."
+      "summary": "Buenos Aires 2026-12-22: high 33.8°C (32.3–35.8), low 19.9°C (17.2–21.7), 90% chance of rain; max wind 12.69 kt, mean humidity 82.7%."
     },
     "FACT": {
       "status": "ok",
@@ -292,51 +292,51 @@
       "city": "Cape Town",
       "country": "South Africa",
       "time_zone": "Africa/Johannesburg",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+02:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+02:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 24.9,
+        "best_guess": 22.8,
         "range_80pct": [
-          22.9,
-          25.7
+          20.7,
+          23.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.4
+        "raw_ecmwf": 22.8
       },
       "low": {
-        "best_guess": 19.1,
+        "best_guess": 16.5,
         "range_80pct": [
-          17.2,
-          20.2
+          14.6,
+          17.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.2
+        "raw_ecmwf": 16.6
       },
-      "rain_chance": 0.6884,
+      "rain_chance": 0.6809,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 16.25,
+        "best_guess": 26.04,
         "range_80pct": [
-          14.39,
-          20.53
+          24.18,
+          30.19
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.02
+        "raw_ecmwf": 13.93
       },
       "humidity_mean": {
-        "best_guess": 76.6,
+        "best_guess": 66.8,
         "range_80pct": [
-          70.4,
-          80.0
+          60.7,
+          70.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 75.8
+        "raw_ecmwf": 71.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -348,18 +348,71 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Cape Town 2026-12-21: high 24.9°C (22.9–25.7), low 19.1°C (17.2–20.2), 69% chance of rain; max wind 16.25 kt, mean humidity 76.6%."
+      "summary": "Cape Town 2026-12-22: high 22.8°C (20.7–23.6), low 16.5°C (14.6–17.6), 68% chance of rain; max wind 26.04 kt, mean humidity 66.8%."
     },
     "ZUUU": {
-      "status": "error",
+      "status": "ok",
       "airport": "ZUUU",
       "city": "Chengdu",
       "country": "China",
+      "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZUUU&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Chengdu: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZUUU&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 9.5,
+        "range_80pct": [
+          7.1,
+          11.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.8
+      },
+      "low": {
+        "best_guess": 1.2,
+        "range_80pct": [
+          -0.2,
+          3.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -0.4
+      },
+      "rain_chance": 0.0211,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.14,
+        "range_80pct": [
+          4.2,
+          9.29
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.1
+      },
+      "humidity_mean": {
+        "best_guess": 71.6,
+        "range_80pct": [
+          65.2,
+          82.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 76.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Chengdu 2026-12-22: high 9.5°C (7.1–11.8), low 1.2°C (-0.2–3.4), 2% chance of rain; max wind 6.14 kt, mean humidity 71.6%."
     },
     "KORD": {
       "status": "ok",
@@ -424,15 +477,68 @@
       "summary": "Chicago 2026-12-21: high 44.1°F (41.8–47.5), low 31.5°F (28.4–33.4), 2% chance of rain; max wind 12.7 kt, mean humidity 63.2%."
     },
     "ZUCK": {
-      "status": "error",
+      "status": "ok",
       "airport": "ZUCK",
       "city": "Chongqing",
       "country": "China",
+      "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZUCK&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Chongqing: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZUCK&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 8.7,
+        "range_80pct": [
+          6.6,
+          9.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.2
+      },
+      "low": {
+        "best_guess": 5.3,
+        "range_80pct": [
+          3.9,
+          6.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.7
+      },
+      "rain_chance": 0.1361,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.25,
+        "range_80pct": [
+          3.57,
+          9.36
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.21
+      },
+      "humidity_mean": {
+        "best_guess": 72.9,
+        "range_80pct": [
+          66.1,
+          79.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 73.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Chongqing 2026-12-22: high 8.7°C (6.6–9.5), low 5.3°C (3.9–6.3), 14% chance of rain; max wind 6.25 kt, mean humidity 72.9%."
     },
     "KDAL": {
       "status": "ok",
@@ -571,78 +677,56 @@
       "summary": "Denver 2026-12-21: high 63.6°F (60.0–65.5), low 30.5°F (26.3–34.3), 2% chance of rain; max wind 24.98 kt, mean humidity 28.2%."
     },
     "OMDB": {
-      "status": "error",
+      "status": "ok",
       "airport": "OMDB",
       "city": "Dubai",
       "country": "United Arab Emirates",
+      "time_zone": "Asia/Dubai",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+04:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OMDB&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FDubai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Dubai: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OMDB&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FDubai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "ZGGG": {
-      "status": "error",
-      "airport": "ZGGG",
-      "city": "Guangzhou",
-      "country": "China",
-      "predicting_date": "2026-12-22",
-      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZGGG&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Guangzhou: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZGGG&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "EFHK": {
-      "status": "ok",
-      "airport": "EFHK",
-      "city": "Helsinki",
-      "country": "Finland",
-      "time_zone": "Europe/Helsinki",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+02:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 5.9,
+        "best_guess": 24.1,
         "range_80pct": [
-          5.1,
-          6.7
+          23.3,
+          24.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.7
+        "raw_ecmwf": 23.8
       },
       "low": {
-        "best_guess": 2.4,
+        "best_guess": 16.0,
         "range_80pct": [
-          0.7,
-          3.8
+          14.8,
+          16.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.7
+        "raw_ecmwf": 13.0
       },
-      "rain_chance": 0.9856,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.0153,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 15.68,
+        "best_guess": 14.97,
         "range_80pct": [
-          13.86,
-          17.23
+          13.08,
+          17.22
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.9
+        "raw_ecmwf": 10.31
       },
       "humidity_mean": {
-        "best_guess": 98.8,
+        "best_guess": 40.5,
         "range_80pct": [
-          97.2,
-          100
+          36.5,
+          43.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 97.3
+        "raw_ecmwf": 46.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -654,40 +738,327 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Helsinki 2026-12-21: high 5.9°C (5.1–6.7), low 2.4°C (0.7–3.8), 99% chance of rain; max wind 15.68 kt, mean humidity 98.8%."
+      "summary": "Dubai 2026-12-22: high 24.1°C (23.3–24.9), low 16.0°C (14.8–16.5), 2% chance of rain; max wind 14.97 kt, mean humidity 40.5%."
+    },
+    "ZGGG": {
+      "status": "ok",
+      "airport": "ZGGG",
+      "city": "Guangzhou",
+      "country": "China",
+      "time_zone": "Asia/Shanghai",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 19.4,
+        "range_80pct": [
+          18.0,
+          21.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 19.1
+      },
+      "low": {
+        "best_guess": 7.5,
+        "range_80pct": [
+          6.4,
+          8.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.1
+      },
+      "rain_chance": 0.0497,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 8.87,
+        "range_80pct": [
+          5.98,
+          10.26
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.64
+      },
+      "humidity_mean": {
+        "best_guess": 66.8,
+        "range_80pct": [
+          61.8,
+          72.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 66.1
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Guangzhou 2026-12-22: high 19.4°C (18.0–21.5), low 7.5°C (6.4–8.4), 5% chance of rain; max wind 8.87 kt, mean humidity 66.8%."
+    },
+    "EFHK": {
+      "status": "ok",
+      "airport": "EFHK",
+      "city": "Helsinki",
+      "country": "Finland",
+      "time_zone": "Europe/Helsinki",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+02:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 5.8,
+        "range_80pct": [
+          4.9,
+          6.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.2
+      },
+      "low": {
+        "best_guess": 1.1,
+        "range_80pct": [
+          -0.0,
+          2.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1.8
+      },
+      "rain_chance": 0.898,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 13.98,
+        "range_80pct": [
+          12.17,
+          15.54
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.88
+      },
+      "humidity_mean": {
+        "best_guess": 94.3,
+        "range_80pct": [
+          92.7,
+          98.4
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 90.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Helsinki 2026-12-22: high 5.8°C (4.9–6.5), low 1.1°C (-0.0–2.5), 90% chance of rain; max wind 13.98 kt, mean humidity 94.3%."
     },
     "OPIS": {
-      "status": "error",
+      "status": "ok",
       "airport": "OPIS",
       "city": "Islamabad",
       "country": "Pakistan",
+      "time_zone": "Asia/Karachi",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+05:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OPIS&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKarachi&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Islamabad: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OPIS&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKarachi&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 17.9,
+        "range_80pct": [
+          16.1,
+          18.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 16.5
+      },
+      "low": {
+        "best_guess": 5.7,
+        "range_80pct": [
+          3.9,
+          6.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.8
+      },
+      "rain_chance": 0.0184,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 16.66,
+        "range_80pct": [
+          13.7,
+          20.13
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.26
+      },
+      "humidity_mean": {
+        "best_guess": 68.7,
+        "range_80pct": [
+          66.1,
+          73.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 67.6
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Islamabad 2026-12-22: high 17.9°C (16.1–18.8), low 5.7°C (3.9–6.9), 2% chance of rain; max wind 16.66 kt, mean humidity 68.7%."
     },
     "LTFM": {
-      "status": "error",
+      "status": "ok",
       "airport": "LTFM",
       "city": "Istanbul",
       "country": "Türkiye",
+      "time_zone": "Europe/Istanbul",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+03:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LTFM&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FIstanbul&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Istanbul: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LTFM&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FIstanbul&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 12.7,
+        "range_80pct": [
+          11.7,
+          13.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 12.8
+      },
+      "low": {
+        "best_guess": 9.9,
+        "range_80pct": [
+          8.7,
+          11.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.1
+      },
+      "rain_chance": 0.9787,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 16.21,
+        "range_80pct": [
+          13.26,
+          19.38
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.4
+      },
+      "humidity_mean": {
+        "best_guess": 76.6,
+        "range_80pct": [
+          71.6,
+          82.4
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 80.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Istanbul 2026-12-22: high 12.7°C (11.7–13.5), low 9.9°C (8.7–11.1), 98% chance of rain; max wind 16.21 kt, mean humidity 76.6%."
     },
     "OEJN": {
-      "status": "error",
+      "status": "ok",
       "airport": "OEJN",
       "city": "Jeddah",
       "country": "Saudi Arabia",
+      "time_zone": "Asia/Riyadh",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+03:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OEJN&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FRiyadh&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Jeddah: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OEJN&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FRiyadh&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 34.0,
+        "range_80pct": [
+          32.7,
+          34.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 34.2
+      },
+      "low": {
+        "best_guess": 25.4,
+        "range_80pct": [
+          24.3,
+          26.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 24.2
+      },
+      "rain_chance": 0.0049,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.92,
+        "range_80pct": [
+          9.28,
+          13.68
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.34
+      },
+      "humidity_mean": {
+        "best_guess": 41.3,
+        "range_80pct": [
+          32.4,
+          46.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 39.1
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Jeddah 2026-12-22: high 34.0°C (32.7–34.8), low 25.4°C (24.3–26.4), under 1% chance of rain; max wind 10.92 kt, mean humidity 41.3%."
     },
     "KLGA": {
       "status": "ok",
@@ -752,78 +1123,127 @@
       "summary": "New York City 2026-12-21: high 51.3°F (49.6–53.2), low 40.1°F (38.4–42.9), 75% chance of rain; max wind 17.33 kt, mean humidity 45.9%."
     },
     "OPKC": {
-      "status": "error",
+      "status": "ok",
       "airport": "OPKC",
       "city": "Karachi",
       "country": "Pakistan",
+      "time_zone": "Asia/Karachi",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+05:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OPKC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKarachi&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Karachi: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=OPKC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKarachi&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "WMKK": {
-      "status": "error",
-      "airport": "WMKK",
-      "city": "Kuala Lumpur",
-      "country": "Malaysia",
-      "predicting_date": "2026-12-22",
-      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=WMKK&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKuala_Lumpur&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Kuala Lumpur: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=WMKK&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKuala_Lumpur&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "EGLC": {
-      "status": "ok",
-      "airport": "EGLC",
-      "city": "London",
-      "country": "United Kingdom",
-      "time_zone": "Europe/London",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+00:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 9.2,
+        "best_guess": 26.3,
         "range_80pct": [
-          8.3,
-          10.1
+          25.7,
+          27.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.2
+        "raw_ecmwf": 24.2
       },
       "low": {
-        "best_guess": 4.3,
+        "best_guess": 12.0,
         "range_80pct": [
-          3.3,
-          5.1
+          10.8,
+          14.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.0
+        "raw_ecmwf": 15.0
       },
-      "rain_chance": 0.9705,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.0089,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.03,
+        "best_guess": 9.73,
         "range_80pct": [
-          10.82,
-          17.62
+          8.75,
+          13.14
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.15
+        "raw_ecmwf": 5.56
       },
       "humidity_mean": {
-        "best_guess": 84.3,
+        "best_guess": 39.1,
         "range_80pct": [
-          80.6,
-          87.9
+          26.2,
+          41.8
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 88.1
+        "raw_ecmwf": 51.0
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [
+          "obs_high_by18",
+          "obs_low_by18",
+          "obs_temp_at18",
+          "obs_rain_by18"
+        ],
+        "weather": [
+          "obs_wind_max",
+          "obs_pressure_mean",
+          "obs_humidity_mean"
+        ]
+      },
+      "summary": "Karachi 2026-12-22: high 26.3°C (25.7–27.8), low 12.0°C (10.8–14.5), 1% chance of rain; max wind 9.73 kt, mean humidity 39.1%."
+    },
+    "WMKK": {
+      "status": "ok",
+      "airport": "WMKK",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "time_zone": "Asia/Kuala_Lumpur",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 31.9,
+        "range_80pct": [
+          31.9,
+          34.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 30.9
+      },
+      "low": {
+        "best_guess": 24.8,
+        "range_80pct": [
+          23.9,
+          25.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 23.8
+      },
+      "rain_chance": 0.7104,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.82,
+        "range_80pct": [
+          4.79,
+          10.33
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.75
+      },
+      "humidity_mean": {
+        "best_guess": 88.0,
+        "range_80pct": [
+          82.4,
+          90.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 94.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -835,7 +1255,71 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "London 2026-12-21: high 9.2°C (8.3–10.1), low 4.3°C (3.3–5.1), 97% chance of rain; max wind 13.03 kt, mean humidity 84.3%."
+      "summary": "Kuala Lumpur 2026-12-22: high 31.9°C (31.9–34.6), low 24.8°C (23.9–25.8), 71% chance of rain; max wind 6.82 kt, mean humidity 88.0%."
+    },
+    "EGLC": {
+      "status": "ok",
+      "airport": "EGLC",
+      "city": "London",
+      "country": "United Kingdom",
+      "time_zone": "Europe/London",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 8.9,
+        "range_80pct": [
+          8.1,
+          9.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.1
+      },
+      "low": {
+        "best_guess": 4.8,
+        "range_80pct": [
+          3.7,
+          5.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.3
+      },
+      "rain_chance": 0.5901,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.94,
+        "range_80pct": [
+          9.73,
+          16.54
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.23
+      },
+      "humidity_mean": {
+        "best_guess": 81.6,
+        "range_80pct": [
+          77.9,
+          85.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 85.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "London 2026-12-22: high 8.9°C (8.1–9.8), low 4.8°C (3.7–5.5), 59% chance of rain; max wind 11.94 kt, mean humidity 81.6%."
     },
     "KLAX": {
       "status": "ok",
@@ -906,67 +1390,56 @@
       "summary": "Los Angeles 2026-12-21: high 64.3°F (63.3–69.0), low 52.2°F (51.6–55.4), 91% chance of rain; max wind 21.36 kt, mean humidity 64.0%."
     },
     "VILK": {
-      "status": "error",
+      "status": "ok",
       "airport": "VILK",
       "city": "Lucknow",
       "country": "India",
+      "time_zone": "Asia/Kolkata",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+05:30",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=VILK&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKolkata&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Lucknow: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=VILK&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FKolkata&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "LEMD": {
-      "status": "ok",
-      "airport": "LEMD",
-      "city": "Madrid",
-      "country": "Spain",
-      "time_zone": "Europe/Madrid",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+01:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 9.0,
+        "best_guess": 22.4,
         "range_80pct": [
-          7.7,
-          10.6
+          21.2,
+          23.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.3
+        "raw_ecmwf": 23.5
       },
       "low": {
-        "best_guess": 5.1,
+        "best_guess": 10.1,
         "range_80pct": [
-          3.3,
-          6.2
+          8.3,
+          11.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.3
+        "raw_ecmwf": 10.4
       },
-      "rain_chance": 0.4815,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.003,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.41,
+        "best_guess": 5.16,
         "range_80pct": [
-          12.12,
-          18.32
+          3.49,
+          8.02
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.37
+        "raw_ecmwf": 2.32
       },
       "humidity_mean": {
-        "best_guess": 74.7,
+        "best_guess": 90.6,
         "range_80pct": [
-          68.5,
-          79.2
+          88.5,
+          100
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 78.2
+        "raw_ecmwf": 79.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -978,18 +1451,135 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Madrid 2026-12-21: high 9.0°C (7.7–10.6), low 5.1°C (3.3–6.2), 48% chance of rain; max wind 14.41 kt, mean humidity 74.7%."
+      "summary": "Lucknow 2026-12-22: high 22.4°C (21.2–23.8), low 10.1°C (8.3–11.0), under 1% chance of rain; max wind 5.16 kt, mean humidity 90.6%."
+    },
+    "LEMD": {
+      "status": "ok",
+      "airport": "LEMD",
+      "city": "Madrid",
+      "country": "Spain",
+      "time_zone": "Europe/Madrid",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+01:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 11.1,
+        "range_80pct": [
+          9.8,
+          12.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.5
+      },
+      "low": {
+        "best_guess": 6.2,
+        "range_80pct": [
+          4.4,
+          7.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.2
+      },
+      "rain_chance": 0.8416,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 18.68,
+        "range_80pct": [
+          16.39,
+          23.14
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.56
+      },
+      "humidity_mean": {
+        "best_guess": 70.1,
+        "range_80pct": [
+          63.9,
+          74.6
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 74.7
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Madrid 2026-12-22: high 11.1°C (9.8–12.7), low 6.2°C (4.4–7.3), 84% chance of rain; max wind 18.68 kt, mean humidity 70.1%."
     },
     "RPLL": {
-      "status": "error",
+      "status": "ok",
       "airport": "RPLL",
       "city": "Manila",
       "country": "Philippines",
+      "time_zone": "Asia/Manila",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=RPLL&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FManila&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Manila: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=RPLL&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FManila&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 32.1,
+        "range_80pct": [
+          30.5,
+          32.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 30.6
+      },
+      "low": {
+        "best_guess": 26.1,
+        "range_80pct": [
+          24.2,
+          26.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.7
+      },
+      "rain_chance": 0.2748,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.02,
+        "range_80pct": [
+          9.9,
+          14.11
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.31
+      },
+      "humidity_mean": {
+        "best_guess": 67.6,
+        "range_80pct": [
+          66.5,
+          75.7
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 71.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Manila 2026-12-22: high 32.1°C (30.5–32.6), low 26.1°C (24.2–26.1), 27% chance of rain; max wind 12.02 kt, mean humidity 67.6%."
     },
     "MMMX": {
       "status": "ok",
@@ -1124,68 +1714,15 @@
       "summary": "Miami 2026-12-21: high 76.4°F (74.1–77.4), low 65.7°F (64.0–67.9), 58% chance of rain; max wind 10.63 kt, mean humidity 70.3%."
     },
     "LIMC": {
-      "status": "ok",
+      "status": "error",
       "airport": "LIMC",
       "city": "Milan",
       "country": "Italy",
-      "time_zone": "Europe/Rome",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+01:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
-      "high": {
-        "best_guess": 10.1,
-        "range_80pct": [
-          7.4,
-          11.2
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": 8.3
-      },
-      "low": {
-        "best_guess": 2.2,
-        "range_80pct": [
-          0.4,
-          3.2
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": 1.7
-      },
-      "rain_chance": 0.8459,
-      "rain_raw_ecmwf": 1.0,
-      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
-      "wind_max": {
-        "best_guess": 8.81,
-        "range_80pct": [
-          7.42,
-          10.06
-        ],
-        "unit": "kt",
-        "past_errors_used": 60,
-        "raw_ecmwf": 2.7
-      },
-      "humidity_mean": {
-        "best_guess": 96.0,
-        "range_80pct": [
-          92.6,
-          100
-        ],
-        "unit": "%",
-        "past_errors_used": 60,
-        "raw_ecmwf": 93.6
-      },
-      "pressure_mean": {
-        "status": "unavailable",
-        "reason": "No qualifying pressure model for this airport."
-      },
-      "inputs_missing_for_this_day": {
-        "temperature": [],
-        "weather": [
-          "obs_pressure_mean"
-        ]
-      },
-      "summary": "Milan 2026-12-21: high 10.1°C (7.4–11.2), low 2.2°C (0.4–3.2), 85% chance of rain; max wind 8.81 kt, mean humidity 96.0%."
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+01:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LIMC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FRome&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "summary": "Milan: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=LIMC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FRome&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "UUWW": {
       "status": "error",
@@ -1194,73 +1731,20 @@
       "country": "Russia",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+03:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=UUWW&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FMoscow&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "summary": "Moscow: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=UUWW&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FMoscow&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "EDDM": {
-      "status": "ok",
+      "status": "error",
       "airport": "EDDM",
       "city": "Munich",
       "country": "Germany",
-      "time_zone": "Europe/Berlin",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+01:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
-      "high": {
-        "best_guess": 4.4,
-        "range_80pct": [
-          2.7,
-          5.9
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": 3.6
-      },
-      "low": {
-        "best_guess": -2.8,
-        "range_80pct": [
-          -5.7,
-          -1.0
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": -1.9
-      },
-      "rain_chance": 0.4965,
-      "rain_raw_ecmwf": 1.0,
-      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
-      "wind_max": {
-        "best_guess": 6.67,
-        "range_80pct": [
-          4.18,
-          9.21
-        ],
-        "unit": "kt",
-        "past_errors_used": 60,
-        "raw_ecmwf": 4.59
-      },
-      "humidity_mean": {
-        "best_guess": 96.9,
-        "range_80pct": [
-          89.9,
-          99.0
-        ],
-        "unit": "%",
-        "past_errors_used": 60,
-        "raw_ecmwf": 97.5
-      },
-      "pressure_mean": {
-        "status": "unavailable",
-        "reason": "No qualifying pressure model for this airport."
-      },
-      "inputs_missing_for_this_day": {
-        "temperature": [],
-        "weather": [
-          "obs_pressure_mean"
-        ]
-      },
-      "summary": "Munich 2026-12-21: high 4.4°C (2.7–5.9), low -2.8°C (-5.7–-1.0), 50% chance of rain; max wind 6.67 kt, mean humidity 96.9%."
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+01:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=EDDM&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FBerlin&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "summary": "Munich: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=EDDM&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Europe%2FBerlin&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "MPMG": {
       "status": "ok",
@@ -1400,51 +1884,51 @@
       "city": "Sao Paulo",
       "country": "Brazil",
       "time_zone": "America/Sao_Paulo",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00-03:00",
-      "run_at_utc": "2026-12-20T23:49:14+00:00",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00-03:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 32.3,
+        "best_guess": 35.4,
         "range_80pct": [
-          30.1,
-          34.3
+          33.2,
+          37.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.2
+        "raw_ecmwf": 33.9
       },
       "low": {
-        "best_guess": 20.6,
+        "best_guess": 19.8,
         "range_80pct": [
-          19.7,
-          21.8
+          18.7,
+          21.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 20.8
+        "raw_ecmwf": 20.1
       },
-      "rain_chance": 0.4084,
+      "rain_chance": 0.4307,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.7,
+        "best_guess": 10.82,
         "range_80pct": [
-          7.91,
-          15.14
+          9.02,
+          16.26
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.99
+        "raw_ecmwf": 6.75
       },
       "humidity_mean": {
-        "best_guess": 74.4,
+        "best_guess": 72.6,
         "range_80pct": [
-          71.5,
-          80.0
+          69.2,
+          78.2
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 77.8
+        "raw_ecmwf": 69.3
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1456,7 +1940,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Sao Paulo 2026-12-21: high 32.3°C (30.1–34.3), low 20.6°C (19.7–21.8), 41% chance of rain; max wind 9.7 kt, mean humidity 74.4%."
+      "summary": "Sao Paulo 2026-12-22: high 35.4°C (33.2–37.4), low 19.8°C (18.7–21.0), 43% chance of rain; max wind 10.82 kt, mean humidity 72.6%."
     },
     "KSEA": {
       "status": "ok",
@@ -1527,100 +2011,56 @@
       "summary": "Seattle 2026-12-21: high 38.6°F (35.9–41.5), low 32.3°F (30.0–34.1), 88% chance of rain; max wind 15.19 kt, mean humidity 91.2%."
     },
     "RKSI": {
-      "status": "error",
+      "status": "ok",
       "airport": "RKSI",
       "city": "Seoul (Incheon)",
       "country": "South Korea",
+      "time_zone": "Asia/Seoul",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+09:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=RKSI&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FSeoul&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Seoul (Incheon): no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=RKSI&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FSeoul&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "ZSPD": {
-      "status": "error",
-      "airport": "ZSPD",
-      "city": "Shanghai",
-      "country": "China",
-      "predicting_date": "2026-12-22",
-      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZSPD&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Shanghai: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZSPD&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "ZGSZ": {
-      "status": "error",
-      "airport": "ZGSZ",
-      "city": "Shenzhen",
-      "country": "China",
-      "predicting_date": "2026-12-22",
-      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZGSZ&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Shenzhen: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZGSZ&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "WSSS": {
-      "status": "error",
-      "airport": "WSSS",
-      "city": "Singapore",
-      "country": "Singapore",
-      "predicting_date": "2026-12-22",
-      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=WSSS&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FSingapore&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Singapore: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=WSSS&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FSingapore&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    "LLBG": {
-      "status": "ok",
-      "airport": "LLBG",
-      "city": "Tel Aviv",
-      "country": "Israel",
-      "time_zone": "Asia/Jerusalem",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+02:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 21.0,
+        "best_guess": 7.6,
         "range_80pct": [
-          20.1,
-          22.5
+          5.7,
+          8.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 20.7
+        "raw_ecmwf": 7.1
       },
       "low": {
-        "best_guess": 7.4,
+        "best_guess": 1.8,
         "range_80pct": [
-          6.8,
-          9.1
+          0.5,
+          2.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.6
+        "raw_ecmwf": 1.5
       },
-      "rain_chance": 0.0038,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.3911,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.06,
+        "best_guess": 9.8,
         "range_80pct": [
-          7.85,
-          12.09
+          6.83,
+          12.3
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.43
+        "raw_ecmwf": 7.45
       },
       "humidity_mean": {
-        "best_guess": 58.3,
+        "best_guess": 70.1,
         "range_80pct": [
-          51.5,
-          62.9
+          63.3,
+          75.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 47.6
+        "raw_ecmwf": 69.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1632,18 +2072,327 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Tel Aviv 2026-12-21: high 21.0°C (20.1–22.5), low 7.4°C (6.8–9.1), under 1% chance of rain; max wind 10.06 kt, mean humidity 58.3%."
+      "summary": "Seoul (Incheon) 2026-12-22: high 7.6°C (5.7–8.5), low 1.8°C (0.5–2.9), 39% chance of rain; max wind 9.8 kt, mean humidity 70.1%."
+    },
+    "ZSPD": {
+      "status": "ok",
+      "airport": "ZSPD",
+      "city": "Shanghai",
+      "country": "China",
+      "time_zone": "Asia/Shanghai",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 13.2,
+        "range_80pct": [
+          12.5,
+          14.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 13.4
+      },
+      "low": {
+        "best_guess": -0.4,
+        "range_80pct": [
+          -1.9,
+          0.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -1.2
+      },
+      "rain_chance": 0.0263,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.72,
+        "range_80pct": [
+          10.08,
+          15.22
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.4
+      },
+      "humidity_mean": {
+        "best_guess": 75.9,
+        "range_80pct": [
+          67.5,
+          77.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 71.0
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Shanghai 2026-12-22: high 13.2°C (12.5–14.8), low -0.4°C (-1.9–0.8), 3% chance of rain; max wind 12.72 kt, mean humidity 75.9%."
+    },
+    "ZGSZ": {
+      "status": "ok",
+      "airport": "ZGSZ",
+      "city": "Shenzhen",
+      "country": "China",
+      "time_zone": "Asia/Shanghai",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 19.3,
+        "range_80pct": [
+          17.3,
+          20.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 19.2
+      },
+      "low": {
+        "best_guess": 11.1,
+        "range_80pct": [
+          9.8,
+          11.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.6
+      },
+      "rain_chance": 0.0508,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.26,
+        "range_80pct": [
+          7.84,
+          12.04
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.18
+      },
+      "humidity_mean": {
+        "best_guess": 65.4,
+        "range_80pct": [
+          58.8,
+          69.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 67.7
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Shenzhen 2026-12-22: high 19.3°C (17.3–20.5), low 11.1°C (9.8–11.8), 5% chance of rain; max wind 10.26 kt, mean humidity 65.4%."
+    },
+    "WSSS": {
+      "status": "ok",
+      "airport": "WSSS",
+      "city": "Singapore",
+      "country": "Singapore",
+      "time_zone": "Asia/Singapore",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+08:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 30.9,
+        "range_80pct": [
+          30.2,
+          32.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 28.7
+      },
+      "low": {
+        "best_guess": 25.3,
+        "range_80pct": [
+          25.0,
+          26.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 24.3
+      },
+      "rain_chance": 0.9333,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 13.23,
+        "range_80pct": [
+          11.48,
+          16.35
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.15
+      },
+      "humidity_mean": {
+        "best_guess": 87.7,
+        "range_80pct": [
+          80.7,
+          90.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 91.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Singapore 2026-12-22: high 30.9°C (30.2–32.4), low 25.3°C (25.0–26.4), 93% chance of rain; max wind 13.23 kt, mean humidity 87.7%."
+    },
+    "LLBG": {
+      "status": "ok",
+      "airport": "LLBG",
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "time_zone": "Asia/Jerusalem",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+02:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 23.1,
+        "range_80pct": [
+          22.1,
+          24.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 22.8
+      },
+      "low": {
+        "best_guess": 8.9,
+        "range_80pct": [
+          8.2,
+          10.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 12.0
+      },
+      "rain_chance": 0.0037,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.14,
+        "range_80pct": [
+          9.2,
+          13.17
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.67
+      },
+      "humidity_mean": {
+        "best_guess": 53.9,
+        "range_80pct": [
+          47.1,
+          58.4
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 45.0
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Tel Aviv 2026-12-22: high 23.1°C (22.1–24.6), low 8.9°C (8.2–10.5), under 1% chance of rain; max wind 11.14 kt, mean humidity 53.9%."
     },
     "RJTT": {
-      "status": "error",
+      "status": "ok",
       "airport": "RJTT",
       "city": "Tokyo",
       "country": "Japan",
+      "time_zone": "Asia/Tokyo",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+09:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=RJTT&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FTokyo&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Tokyo: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=RJTT&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FTokyo&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 9.5,
+        "range_80pct": [
+          8.4,
+          11.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.0
+      },
+      "low": {
+        "best_guess": 2.3,
+        "range_80pct": [
+          1.4,
+          3.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -1.3
+      },
+      "rain_chance": 0.1099,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.03,
+        "range_80pct": [
+          8.73,
+          14.93
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 3.94
+      },
+      "humidity_mean": {
+        "best_guess": 66.6,
+        "range_80pct": [
+          57.7,
+          70.6
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 78.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Tokyo 2026-12-22: high 9.5°C (8.4–11.5), low 2.3°C (1.4–3.3), 11% chance of rain; max wind 12.03 kt, mean humidity 66.6%."
     },
     "CYYZ": {
       "status": "ok",
@@ -1719,51 +2468,51 @@
       "city": "Warsaw",
       "country": "Poland",
       "time_zone": "Europe/Warsaw",
-      "predicting_date": "2026-12-21",
-      "input_cutoff_local": "2026-12-20T18:00:00+01:00",
-      "run_at_utc": "2026-12-20T20:16:54+00:00",
+      "predicting_date": "2026-12-22",
+      "input_cutoff_local": "2026-12-21T18:00:00+01:00",
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
       "high": {
-        "best_guess": 9.4,
+        "best_guess": 6.7,
         "range_80pct": [
-          7.8,
-          10.5
+          5.1,
+          7.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.9
+        "raw_ecmwf": 6.2
       },
       "low": {
-        "best_guess": 5.9,
+        "best_guess": 5.6,
         "range_80pct": [
-          3.7,
-          7.1
+          3.5,
+          6.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.0
+        "raw_ecmwf": 4.5
       },
-      "rain_chance": 0.9469,
+      "rain_chance": 0.9769,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.51,
+        "best_guess": 6.66,
         "range_80pct": [
-          10.62,
-          14.67
+          4.77,
+          8.82
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.86
+        "raw_ecmwf": 4.32
       },
       "humidity_mean": {
-        "best_guess": 93.3,
+        "best_guess": 99.1,
         "range_80pct": [
-          89.0,
-          98.7
+          94.8,
+          100
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 93.2
+        "raw_ecmwf": 98.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1775,7 +2524,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Warsaw 2026-12-21: high 9.4°C (7.8–10.5), low 5.9°C (3.7–7.1), 95% chance of rain; max wind 12.51 kt, mean humidity 93.3%."
+      "summary": "Warsaw 2026-12-22: high 6.7°C (5.1–7.8), low 5.6°C (3.5–6.8), 98% chance of rain; max wind 6.66 kt, mean humidity 99.1%."
     },
     "NZWN": {
       "status": "ok",
@@ -1842,28 +2591,134 @@
       "summary": "Wellington 2026-12-22: high 17.4°C (16.5–18.8), low 12.7°C (12.0–13.5), 88% chance of rain; max wind 19.93 kt, mean humidity 65.8%."
     },
     "ZHHH": {
-      "status": "error",
+      "status": "ok",
       "airport": "ZHHH",
       "city": "Wuhan",
       "country": "China",
+      "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZHHH&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Wuhan: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZHHH&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 8.0,
+        "range_80pct": [
+          6.7,
+          10.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.4
+      },
+      "low": {
+        "best_guess": -1.0,
+        "range_80pct": [
+          -3.2,
+          0.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 0.3
+      },
+      "rain_chance": 0.0208,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 5.85,
+        "range_80pct": [
+          3.26,
+          9.76
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.59
+      },
+      "humidity_mean": {
+        "best_guess": 77.9,
+        "range_80pct": [
+          67.2,
+          82.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 71.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Wuhan 2026-12-22: high 8.0°C (6.7–10.1), low -1.0°C (-3.2–0.6), 2% chance of rain; max wind 5.85 kt, mean humidity 77.9%."
     },
     "ZHCC": {
-      "status": "error",
+      "status": "ok",
       "airport": "ZHCC",
       "city": "Zhengzhou",
       "country": "China",
+      "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-22",
       "input_cutoff_local": "2026-12-21T18:00:00+08:00",
-      "run_at_utc": "2026-12-21T16:08:15+00:00",
-      "error": "RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZHCC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "summary": "Zhengzhou: no prediction — RuntimeError: download failed after 6 tries (https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py): ConnectionError: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /cgi-bin/request/asos.py?station=ZHCC&data=tmpf&data=wxcodes&data=sknt&data=mslp&data=relh&year1=2026&month1=10&day1=15&year2=2026&month2=12&day2=22&tz=Asia%2FShanghai&format=onlycomma&missing=M&report_type=3&report_type=4 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "run_at_utc": "2026-12-21T23:15:02+00:00",
+      "high": {
+        "best_guess": 9.1,
+        "range_80pct": [
+          6.6,
+          10.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.6
+      },
+      "low": {
+        "best_guess": -1.8,
+        "range_80pct": [
+          -4.2,
+          0.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -1.0
+      },
+      "rain_chance": 0.078,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.47,
+        "range_80pct": [
+          4.55,
+          8.86
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.08
+      },
+      "humidity_mean": {
+        "best_guess": 76.2,
+        "range_80pct": [
+          67.3,
+          86.6
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 74.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Zhengzhou 2026-12-22: high 9.1°C (6.6–10.4), low -1.8°C (-4.2–0.0), 8% chance of rain; max wind 6.47 kt, mean humidity 76.2%."
     }
   },
-  "updated_at_utc": "2026-12-21T16:08:15+00:00",
+  "updated_at_utc": "2026-12-21T23:15:02+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
