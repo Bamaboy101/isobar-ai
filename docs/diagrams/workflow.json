@@ -1,0 +1,373 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "One hourly forecast run",
+    "locale": "en",
+    "output": "workflow.html",
+    "quality_profile": "showcase",
+    "visual_preset": "signal-flow",
+    "repository": {
+      "url": "https://github.com/Bamaboy101/isobar-ai.git",
+      "revision": "2e5ac3f4626d4a2dc89a4a1002c77bd8fac0ce44"
+    }
+  },
+  "lanes": [
+    {
+      "id": "check",
+      "label": "Check each city"
+    },
+    {
+      "id": "forecast",
+      "label": "Forecast"
+    },
+    {
+      "id": "publish",
+      "label": "Publish"
+    },
+    {
+      "id": "fail",
+      "label": "Failure",
+      "variant": "exception"
+    }
+  ],
+  "mainPath": [
+    "run",
+    "due",
+    "inputs",
+    "predict",
+    "guard",
+    "save",
+    "publish"
+  ],
+  "nodes": [
+    {
+      "id": "run",
+      "type": "cloud",
+      "label": "Hourly run",
+      "sublabel": "Scheduled or manual",
+      "sources": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 3,
+          "end_line": 7
+        }
+      ],
+      "lane": "check",
+      "col": 0
+    },
+    {
+      "id": "due",
+      "type": "backend",
+      "label": "City due?",
+      "sublabel": "Not yet predicted",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 253,
+          "end_line": 256
+        },
+        {
+          "path": "src/isobar/data.py",
+          "line": 58,
+          "end_line": 65
+        }
+      ],
+      "lane": "check",
+      "detail": "A city is skipped when it already has a successful forecast for the day after its latest cutoff. The cutoff counts as passed 30 minutes after 18:00 local.",
+      "col": 1
+    },
+    {
+      "id": "skip",
+      "type": "backend",
+      "label": "Skip city",
+      "sublabel": "Already done",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 255,
+          "end_line": 256
+        }
+      ],
+      "lane": "check",
+      "col": 2
+    },
+    {
+      "id": "inputs",
+      "type": "security",
+      "label": "Gather inputs",
+      "sublabel": "Cut off at 18:00",
+      "sources": [
+        {
+          "path": "src/isobar/data.py",
+          "line": 172,
+          "end_line": 188
+        },
+        {
+          "path": "src/isobar/data.py",
+          "line": 39,
+          "end_line": 55
+        }
+      ],
+      "lane": "forecast",
+      "detail": "Downloads retry a bounded number of times. Forecast runs and airport reports are limited to what existed by the cutoff.",
+      "col": 1
+    },
+    {
+      "id": "predict",
+      "type": "backend",
+      "label": "Predict",
+      "sublabel": "ECMWF error fix",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 69,
+          "end_line": 97
+        }
+      ],
+      "lane": "forecast",
+      "col": 2
+    },
+    {
+      "id": "guard",
+      "type": "security",
+      "label": "Range checks",
+      "sublabel": "30 past errors",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 100,
+          "end_line": 124
+        },
+        {
+          "path": "src/isobar/predict.py",
+          "line": 39,
+          "end_line": 53
+        }
+      ],
+      "lane": "forecast",
+      "detail": "The 80% range uses errors from the previous 60 days, ending two days before the target day. It needs at least 30 and must contain the best guess.",
+      "col": 3
+    },
+    {
+      "id": "save",
+      "type": "database",
+      "label": "Save results",
+      "sublabel": "Latest and live",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 273,
+          "end_line": 274
+        },
+        {
+          "path": "src/isobar/predict.py",
+          "line": 212,
+          "end_line": 221
+        }
+      ],
+      "lane": "publish",
+      "col": 3
+    },
+    {
+      "id": "publish",
+      "type": "frontend",
+      "label": "Build and deploy",
+      "sublabel": "Commit, then Pages",
+      "sources": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 28,
+          "end_line": 42
+        },
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 44,
+          "end_line": 52
+        }
+      ],
+      "lane": "publish",
+      "col": 4
+    },
+    {
+      "id": "error",
+      "type": "security",
+      "label": "City error",
+      "sublabel": "Recorded, loop goes on",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 260,
+          "end_line": 270
+        }
+      ],
+      "lane": "fail",
+      "col": 3
+    },
+    {
+      "id": "stop",
+      "type": "security",
+      "label": "Run fails",
+      "sublabel": "No commit or deploy",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 262,
+          "end_line": 263
+        },
+        {
+          "path": "src/isobar/predict.py",
+          "line": 276
+        }
+      ],
+      "lane": "fail",
+      "detail": "A best guess outside its range makes the program exit with code 1 after all cities, so the later workflow steps do not run.",
+      "col": 4
+    }
+  ],
+  "edges": [
+    {
+      "from": "run",
+      "to": "due",
+      "label": "Each city",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 251,
+          "end_line": 253
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "due",
+      "to": "skip",
+      "label": "No",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 255,
+          "end_line": 256
+        }
+      ]
+    },
+    {
+      "from": "due",
+      "to": "inputs",
+      "label": "Yes",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 257,
+          "end_line": 259
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "inputs",
+      "to": "predict",
+      "label": "Model inputs",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 131,
+          "end_line": 132
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "predict",
+      "to": "guard",
+      "label": "Best guess",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 147,
+          "end_line": 148
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "guard",
+      "to": "save",
+      "label": "Passed",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 188,
+          "end_line": 189
+        },
+        {
+          "path": "src/isobar/predict.py",
+          "line": 273
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "save",
+      "to": "publish",
+      "label": "After all cities",
+      "citations": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 27,
+          "end_line": 28
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "guard",
+      "to": "error",
+      "label": "Check fails",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 260,
+          "end_line": 261
+        }
+      ],
+      "variant": "security",
+      "role": "error"
+    },
+    {
+      "from": "error",
+      "to": "stop",
+      "label": "Range broken",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 262,
+          "end_line": 263
+        },
+        {
+          "path": "src/isobar/predict.py",
+          "line": 276
+        }
+      ],
+      "variant": "security",
+      "role": "error",
+      "detail": "Only a range containment failure ends the run with an error. Other city errors leave the run successful."
+    }
+  ],
+  "cards": [
+    {
+      "dot": "rose",
+      "title": "When a city fails",
+      "items": [
+        "Any city error is written to `latest.json` as an error and the other cities still run. It is not added to the live record."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "When the run fails",
+      "items": [
+        "Only a best guess outside its range stops the commit and the deploy."
+      ]
+    }
+  ]
+}

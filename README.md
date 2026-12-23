@@ -1,27 +1,178 @@
 # Isobar AI
 
-Isobar AI corrects major weather services' forecasts for **46 cities**. It uses only information available by **18:00 local time the evening before**, then predicts the next local day's temperature, rain, wind, humidity and—in nine cities—pressure.
+Isobar AI corrects the forecasts of major weather services for **46 cities**, using only information available by **18:00 local time the evening before** to predict the next local day's temperature, rain, wind, humidity and (in nine cities) air pressure.
 
-Built by **Faraz Malik**.
+[![Hourly city forecasts](https://github.com/Bamaboy101/isobar-ai/actions/workflows/forecast.yml/badge.svg)](https://github.com/Bamaboy101/isobar-ai/actions/workflows/forecast.yml)
 
-## What the results mean
+[Live forecast table](https://bamaboy101.github.io/isobar-ai/) · Built by **Faraz Malik**.
 
-Models were trained through 2025-11-30 and selected on data through 2026-05-31. Reported scores use the later, untouched test period **2026-06-01 through 2026-11-29**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/architecture-dark.svg">
+  <img src="docs/diagrams/architecture-light.svg" alt="Architecture diagram. An hourly GitHub Actions job runs the daily predictor, which reads inputs built with an 18:00 local cutoff from Open-Meteo and Iowa Environmental Mesonet, loads saved models, writes latest.json and history/live.csv, and the site builder publishes the table to GitHub Pages. Training is run by hand.">
+</picture>
+
+## Contents
+
+[What it does](#what-it-does) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Test results](#test-results) · [Project layout](#project-layout) · [Status and next steps](#status-and-next-steps) · [Licence and credits](#licence-and-credits)
+
+## What it does
+
+| Topic | Summary |
+|---|---|
+| Coverage | 46 cities, one airport station each, listed in `data/cities.csv` |
+| Targets | Daily high, daily low, chance of rain, maximum wind, mean humidity; mean pressure in nine cities |
+| Method | Gradient boosting models that correct the error of the raw ECMWF IFS forecast; a classifier for rain |
+| Uncertainty | 80% ranges from the errors of the previous 60 days |
+| Timing | Inputs stop at 18:00 local the evening before; forecast publication times are assumed from a fixed delay per model |
+| Delivery | An hourly GitHub Actions job commits the forecasts and publishes a static table |
+| Test result | Beat raw ECMWF IFS on both high and low at 46 of 50 airports, June to November 2026 (see [Test results](#test-results) for the conditions) |
+
+Weather forecasts are estimates, not safety advice. Past test scores do not guarantee future accuracy.
+
+## Quick start
+
+You need [uv](https://docs.astral.sh/uv/) and git. The project requires Python 3.13, which uv downloads for you. No API key is needed.
+
+These commands were run in a fresh clone with an empty home directory on macOS (Intel), and all exited successfully:
+
+```bash
+git clone https://github.com/Bamaboy101/isobar-ai.git
+cd isobar-ai
+uv sync --frozen
+# Run the tests (6 tests).
+uv run python -m unittest discover -s tests
+# Build the static website from the committed forecasts. No downloads.
+uv run python -m isobar.site
+# Fetch live data and predict one station. --all forces a run even if it is already predicted.
+uv run python -m isobar.predict --airport KLGA --all
+```
+
+Recompute the temperature wins for the 46 public airports from the committed test predictions. It printed `92 of 92 airport temperature targets beat raw ECMWF`:
+
+```bash
+uv run python -c "
+import pandas as pd
+d = pd.read_csv('history/test_predictions.csv')
+d = d[d.variable.isin(['high', 'low'])]
+d = d.assign(model=(d.best_guess - d.actual).abs(), ecmwf=(d.raw_ecmwf - d.actual).abs())
+m = d.groupby(['station', 'variable'])[['model', 'ecmwf']].mean()
+print((m.model < m.ecmwf).sum(), 'of', len(m), 'airport temperature targets beat raw ECMWF')
+"
+```
+
+Not verified in that run:
+
+```bash
+# Predict every city using its latest passed 18:00 local cutoff.
+uv run python -m isobar.predict --all
+# Predict only cities that are due.
+uv run python -m isobar.predict
+```
+
+Opening `site/index.html` in a browser was also not verified. The machine readable output is `forecasts/latest.json`. Open-Meteo's free API is for non commercial use.
+
+### Rebuild the models (not verified)
+
+Training is separate from daily prediction and is not run by the cloud workflow:
+
+```bash
+uv run python -m isobar.train --phase 6 --output-dir training-output
+uv run python -m isobar.train --phase 7 --output-dir training-output
+```
+
+Training downloads several years of data and takes much longer than prediction. CPU only Kaggle is suitable. The chronological split and model selection settings are in `src/isobar/train.py`.
+
+## How it works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/workflow-dark.svg">
+  <img src="docs/diagrams/workflow-light.svg" alt="Workflow diagram of one hourly run. Each due city gathers inputs cut off at 18:00, predicts, and passes range checks before results are saved, the site is built and deployed. A failing city is recorded as an error and the loop goes on; a best guess outside its range fails the run with no commit or deploy.">
+</picture>
+
+1. Open-Meteo supplies previous runs from **ECMWF IFS/AIFS, NOAA GFS and DWD ICON**.
+2. Each forecast hour uses the 24-hour-old run only if it was published by 18:00 local the day before. Otherwise it uses the 48-hour-old run.
+3. Airport observations from the Iowa Environmental Mesonet supply local-day targets and previous-day inputs up to 18:00.
+4. Histogram gradient-boosting models learn each airport's typical ECMWF error. Rain uses a classifier; the other targets use absolute-error regressors.
+5. The 80% ranges use the 10th–90th percentiles of the previous 60 days of out-of-sample errors, ending two days before the forecast day. Every range explicitly contains its best guess, and a hard validation check fails the run otherwise. Daily humidity predictions and range endpoints are clipped to the physical 0–100% interval.
+6. The daily program predicts only after a city's cutoff. It does not retrain the models.
+
+<details>
+<summary><b>Input cutoff and data sources (`src/isobar/data.py`)</b></summary>
+
+* Forecasts come from the Open-Meteo previous runs API for four models. A 24 hour old run is used for an hour only if its assumed publication time (initialisation plus a fixed delay per model) is no later than the cutoff.
+* Airport reports come from the Iowa Environmental Mesonet. A daily target needs reports in at least 20 distinct hours; inputs observed up to 18:00 need at least 15.
+* Downloads try up to six times and honour a numeric `Retry-After` header on rate limit responses.
+
+</details>
+
+<details>
+<summary><b>Daily predictor and models (`src/isobar/predict.py`, `models/`)</b></summary>
+
+* A city is skipped when `forecasts/latest.json` already holds a successful forecast for its next day. A cutoff counts as passed 30 minutes after 18:00 local.
+* Regression models predict the error of ECMWF IFS, which is then added back to the raw forecast.
+* The run stops for a city if a required ECMWF input is missing or fewer than 30 past errors are available for a range.
+* An error for one city is written to `forecasts/latest.json` and the other cities still run. Only a best guess outside its own range makes the program exit with a failure code.
+
+</details>
+
+<details>
+<summary><b>Forecast records (`forecasts/`, `history/`)</b></summary>
+
+* `forecasts/latest.json` is rewritten after each city through a temporary file.
+* `history/live.csv` gets one set of rows per city and forecast day. Failed forecasts are not added.
+
+</details>
+
+<details>
+<summary><b>Hourly workflow and website (`.github/workflows/forecast.yml`, `src/isobar/site.py`)</b></summary>
+
+`.github/workflows/forecast.yml` runs at minute 40 every hour and can also be started manually. A city downloads only when its latest 18:00 local cutoff has passed and its next day is not already predicted. The workflow:
+
+1. Updates `forecasts/latest.json`.
+2. Appends each newly predicted city-day to `history/live.csv`.
+3. Builds `site/index.html` and `site/forecasts/latest.json`.
+4. Commits changed forecasts and history to the repository.
+5. Deploys the static site with GitHub Pages.
+
+Estimated usage is **230 requests per day**: 184 Open-Meteo requests and 46 Iowa Environmental Mesonet requests, before limited retries. That is about **2.3% of 10,000 requests/day**. Phase 7 does not add separate daily calls because all forecast variables are fetched together.
+
+For a new GitHub repository, enable **Settings → Pages → Source: GitHub Actions**. The workflow needs the included contents/pages permissions; no weather API key is required.
+
+</details>
+
+<details>
+<summary><b>Training (`src/isobar/train.py`)</b></summary>
+
+* Settings are chosen by training on data through 30 November 2025 and scoring on 1 December 2025 to 31 May 2026.
+* Each final model is then refit on both periods (through 31 May 2026) and scored on 1 June to 29 November 2026.
+* Training writes model files to the directory you pass. No committed script copies them into `models/`.
+
+</details>
+
+## Test results
+
+### What the results mean
+
+Settings were chosen by training through 30 November 2025 and scoring through 31 May 2026. The final models were then refit on data through 31 May 2026. Reported scores use the later, untouched test period from **1 June to 29 November 2026**. "Raw ECMWF" means the ECMWF IFS forecast served by Open-Meteo for the airport coordinates, chosen under the same cutoff.
 
 - **MAE** means average absolute error: the typical size of a forecast miss. Lower is better.
 - **Brier score** measures squared rain-probability error. Lower is better.
 - **80% coverage** is the share of actual observations inside the forecast's 80% range.
-- Cells below show **raw ECMWF → Isobar model**. Improvement is the mean percentage error reduction; positive is better.
 
 The ranges are approximate. Many observed coverage values are below 80%, so the ranges often run **slightly narrow** and must not be read as guarantees.
 
-## Phase 6: temperature and rain
+The 46 public airports are exactly the ones that passed the temperature test on this same test period, so their scores are a selected set and future accuracy may be lower. The files in `history/` cover those 46 only. The figures for the four airports that failed appear only in the table below. For rain, raw ECMWF is a yes or no forecast while the model gives a probability, which favours the model on the Brier score.
+
+### Phase 6: temperature and rain
 
 **The model beat raw ECMWF on both daily high and low at 46 of 50 airports. Average improvement: 24.11%.**
 
 The four failures were Paris (low slightly worse), Houston (low worse), Qingdao (high worse), and Busan (both high and low worse). Rain does not decide the temperature pass/fail result.
 
 Rain evidence is too thin at **Dubai (0 test rain days), Jeddah (1), Tel Aviv (12) and Los Angeles (16)**. Their rain scores should not be treated as reliable evidence of rain skill.
+
+<details>
+<summary><b>Table of all 50 airports (temperature and rain)</b></summary>
 
 | Airport | City | High raw → model | Low raw → model | 80% coverage high / low | Rain Brier raw → model | Improvement | Rain days | Result |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -76,9 +227,11 @@ Rain evidence is too thin at **Dubai (0 test rain days), Jeddah (1), Tel Aviv (1
 | ZSQD | Qingdao | 1.112 → 1.180 °C | 1.420 → 1.213 °C | 80.2% / 76.4% | 0.1868 → 0.1119 | +4.21% | 51 | **FAIL** |
 | RKPK | Busan | 1.195 → 1.265 °C | 1.070 → 1.189 °C | 75.4% / 77.1% | 0.2849 → 0.1057 | −8.46% | 60 | **FAIL** |
 
+</details>
+
 Only the 46 passing airports are included in the public forecasting pipeline.
 
-## Phase 7: wind, pressure and humidity
+### Phase 7: wind, pressure and humidity
 
 - **Wind:** beat ECMWF at **46/46 airports**.
 - **Humidity:** beat ECMWF at **46/46 airports**.
@@ -88,6 +241,9 @@ Only the 46 passing airports are included in the public forecasting pipeline.
 Pressure observations were usable only at **11 North American airports**. There is no pressure model or pressure forecast for the other 35. New York and Chicago had pressure observations but their models did not beat ECMWF, so they also show N/A in the daily pipeline. No altimeter substitution was used.
 
 **Air quality is not included.** Open-Meteo supplies CAMS model output, not airport measurements. A consistent, honest observational target was not available.
+
+<details>
+<summary><b>Table of 46 airports (wind, pressure and humidity)</b></summary>
 
 | Airport | City | Wind kt (80%) | Pressure hPa (80%) | Humidity % (80%) | Improvement | Result |
 |---|---|---:|---:|---:|---:|---|
@@ -138,72 +294,9 @@ Pressure observations were usable only at **11 North American airports**. There 
 | MPMG | Panama City | 2.814 → 1.870 (78.2%) | N/A | 2.417 → 2.197 (76.4%) | +21.34% | INCOMPLETE |
 | OEJN | Jeddah | 1.852 → 1.534 (78.6%) | N/A | 4.553 → 4.057 (73.1%) | +14.05% | INCOMPLETE |
 
-## How it works
+</details>
 
-1. Open-Meteo supplies previous runs from **ECMWF IFS/AIFS, NOAA GFS and DWD ICON**.
-2. Each forecast hour uses the 24-hour-old run only if it was published by 18:00 local the day before. Otherwise it uses the 48-hour-old run.
-3. Airport observations from the Iowa Environmental Mesonet supply local-day targets and previous-day inputs up to 18:00.
-4. Histogram gradient-boosting models learn each airport's typical ECMWF error. Rain uses a classifier; the other targets use absolute-error regressors.
-5. The 80% ranges use the 10th–90th percentiles of the previous 60 days of out-of-sample errors, ending two days before the forecast day. Every range explicitly contains its best guess, and a hard validation check fails the run otherwise. Daily humidity predictions and range endpoints are clipped to the physical 0–100% interval.
-6. The daily program predicts only after a city's cutoff. It does not retrain the models.
-
-## Run it
-
-Install [uv](https://docs.astral.sh/uv/), then:
-
-```bash
-uv sync --frozen
-# Predict every city using its latest passed 18:00 local cutoff.
-uv run python -m isobar.predict --all
-# Build the static website.
-uv run python -m isobar.site
-```
-
-Open `site/index.html` in a browser. The machine-readable output is `forecasts/latest.json`.
-
-To predict only cities that are due, omit `--all`:
-
-```bash
-uv run python -m isobar.predict
-```
-
-To run one station for troubleshooting:
-
-```bash
-uv run python -m isobar.predict --airport KLGA
-```
-
-### Rebuild the models
-
-Training is separate from daily prediction and is not run by the cloud workflow:
-
-```bash
-uv run python -m isobar.train --phase 6 --output-dir training-output
-uv run python -m isobar.train --phase 7 --output-dir training-output
-```
-
-Training downloads several years of data and takes much longer than prediction. CPU-only Kaggle is suitable. The chronological split and model-selection settings are in `src/isobar/train.py`.
-
-## Hourly cloud forecasts and GitHub Pages
-
-`.github/workflows/forecast.yml` runs at minute 40 every hour and can also be started manually. A city downloads only when its latest 18:00 local cutoff has passed and its next day is not already predicted. The workflow:
-
-1. Updates `forecasts/latest.json`.
-2. Appends each newly predicted city-day to `history/live.csv`.
-3. Builds `site/index.html` and `site/forecasts/latest.json`.
-4. Commits changed forecasts and history to the repository.
-5. Deploys the static site with GitHub Pages.
-
-Estimated usage is **230 requests per day**: 184 Open-Meteo requests and 46 Iowa Environmental Mesonet requests, before limited retries. That is about **2.3% of 10,000 requests/day**. Phase 7 does not add separate daily calls because all forecast variables are fetched together.
-
-For a new GitHub repository, enable **Settings → Pages → Source: GitHub Actions**. The workflow needs the included contents/pages permissions; no weather API key is required.
-
-## Forecast history
-
-- `history/test_predictions.csv` — every scored Phase 6 and Phase 7 test-period prediction (2026-06-01 through 2026-11-29) for the 46 public cities, at full precision. Columns: `date` (local forecast day), `station`, `city`, `variable`, `unit`, `best_guess`, `low_80`, `high_80` (the 80% range exactly as scored), `raw_ecmwf`, `actual`. Pressure appears only for the 9 cities with a pressure model. For `rain`, `best_guess` is the rain probability, `raw_ecmwf` is 1 when ECMWF IFS forecast at least 0.1 mm and 0 otherwise, `actual` is 1 when rain was reported, and there is no range. These are the original test ranges, before the daily pipeline's containment and 0–100% humidity clipping were added, so 71 ranges exclude their best guess and some humidity ranges exceed 100%. Recomputing MAE, Brier score and 80% coverage from this file reproduces every score in the tables above. The original Phase 7 run scored wind at the 35 airports without pressure models but did not save those daily predictions; they were regenerated by rerunning the unchanged Phase 7 wind code, and the rerun's selected settings and test scores match the original run exactly.
-- `history/live.csv` — append-only record of daily forecasts as issued: one set of rows per city and forecast day, never rewritten by later runs. Columns: `date`, `station`, `city`, `variable`, `unit`, `best_guess`, `low_80`, `high_80`, `raw_ecmwf`, `issued_at_utc`, `input_cutoff_local`. Observed values are not added; compare against airport observations after the day ends.
-
-## Repository layout
+## Project layout
 
 - `data/cities.csv` — 46 cities with country, station, unit, time zone and coordinates.
 - `src/isobar/data.py` — downloads and cutoff-safe input construction.
@@ -216,6 +309,23 @@ For a new GitHub repository, enable **Settings → Pages → Source: GitHub Acti
 - `history/` — test-period predictions and the live forecast record.
 - `.github/workflows/forecast.yml` — hourly cloud run and Pages deployment.
 
+### Forecast history
+
+- `history/test_predictions.csv` — every scored Phase 6 and Phase 7 test-period prediction (2026-06-01 through 2026-11-29) for the 46 public cities, at full precision. Columns: `date` (local forecast day), `station`, `city`, `variable`, `unit`, `best_guess`, `low_80`, `high_80` (the 80% range exactly as scored), `raw_ecmwf`, `actual`. Pressure appears only for the 9 cities with a pressure model. For `rain`, `best_guess` is the rain probability, `raw_ecmwf` is 1 when ECMWF IFS forecast at least 0.1 mm and 0 otherwise, `actual` is 1 when rain was reported, and there is no range. These are the original test ranges, before the daily pipeline's containment and 0–100% humidity clipping were added, so 71 ranges exclude their best guess and some humidity ranges exceed 100%. Recomputing MAE, Brier score and 80% coverage from this file reproduces every score in the tables above. The original Phase 7 run scored wind at the 35 airports without pressure models but did not save those daily predictions; they were regenerated by rerunning the unchanged Phase 7 wind code, and the rerun's selected settings and test scores match the original run exactly.
+- `history/live.csv` — append-only record of daily forecasts as issued: one set of rows per city and forecast day, never rewritten by later runs. Columns: `date`, `station`, `city`, `variable`, `unit`, `best_guess`, `low_80`, `high_80`, `raw_ecmwf`, `issued_at_utc`, `input_cutoff_local`. Observed values are not added; compare against airport observations after the day ends.
+
+## Status and next steps
+
+The hourly pipeline and the public table are in place. Known limits:
+
+* Models are fixed. The daily job does not retrain them.
+* No committed code scores `history/live.csv` against observations, so the figures above are test period scores and not a live track record.
+* The tests cover range containment and the live record. The input cutoff logic has no test.
+* Pressure is forecast in nine cities only, and air quality is not included.
+* The 80% ranges often cover less than 80% of outcomes.
+
+Sensible next steps would be scoring the live record, adding tests for the cutoff logic and reviewing the range widths.
+
 ## Licence and credits
 
 **Code:** MIT License; see `LICENSE`.
@@ -225,7 +335,7 @@ For a new GitHub repository, enable **Settings → Pages → Source: GitHub Acti
 - [Open-Meteo](https://open-meteo.com/) — previous-run forecasts, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its free API is for **non-commercial use**.
 - [ECMWF](https://www.ecmwf.int/) — IFS and AIFS forecasts.
 - [NOAA GFS](https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast) — Global Forecast System forecasts.
-- [DWD ICON](https://www.dwd.de/EN/ourservices/nwp_forecast/nwp_forecast.html) — ICON forecasts.
+- [DWD ICON](https://www.dwd.de/EN/research/weatherforecasting/num_modelling/01_num_weather_prediction_modells/icon_description.html): ICON forecasts.
 - [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/) — airport METAR observations.
 
 Weather forecasts are estimates, not safety advice. **Built by Faraz Malik.**
