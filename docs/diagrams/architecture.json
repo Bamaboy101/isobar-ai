@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Isobar AI architecture",
+    "locale": "en",
+    "output": "architecture.html",
+    "quality_profile": "showcase",
+    "visual_preset": "signal-flow",
+    "repository": {
+      "url": "https://github.com/Bamaboy101/isobar-ai.git",
+      "revision": "2e5ac3f4626d4a2dc89a4a1002c77bd8fac0ce44"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "actions",
+      "type": "cloud",
+      "label": "GitHub Actions",
+      "sublabel": "Hourly at minute 40",
+      "sources": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 3,
+          "end_line": 7
+        }
+      ]
+    },
+    {
+      "id": "openmeteo",
+      "type": "external",
+      "label": "Open-Meteo",
+      "sublabel": "Previous model runs",
+      "sources": [
+        {
+          "path": "src/isobar/data.py",
+          "line": 23,
+          "end_line": 28
+        },
+        {
+          "path": "src/isobar/data.py",
+          "line": 36
+        }
+      ]
+    },
+    {
+      "id": "iem",
+      "type": "external",
+      "label": "Iowa Mesonet",
+      "sublabel": "Airport reports",
+      "sources": [
+        {
+          "path": "src/isobar/data.py",
+          "line": 68,
+          "end_line": 88
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "type": "security",
+      "label": "Input builder",
+      "sublabel": "18:00 local cutoff",
+      "sources": [
+        {
+          "path": "src/isobar/data.py",
+          "line": 172,
+          "end_line": 188
+        },
+        {
+          "path": "src/isobar/data.py",
+          "line": 213,
+          "end_line": 219
+        }
+      ]
+    },
+    {
+      "id": "predict",
+      "type": "backend",
+      "label": "Daily predictor",
+      "sublabel": "isobar.predict",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 127,
+          "end_line": 145
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "type": "database",
+      "label": "Saved models",
+      "sublabel": "One per airport target",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 56,
+          "end_line": 66
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "type": "backend",
+      "label": "Offline training",
+      "sublabel": "train.py, run by hand",
+      "sources": [
+        {
+          "path": "src/isobar/train.py",
+          "line": 219,
+          "end_line": 279
+        }
+      ]
+    },
+    {
+      "id": "latest",
+      "type": "database",
+      "label": "Latest forecasts",
+      "sublabel": "latest.json",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 199,
+          "end_line": 209
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "type": "database",
+      "label": "Live record",
+      "sublabel": "history/live.csv",
+      "sources": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 212,
+          "end_line": 238
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "type": "backend",
+      "label": "Site builder",
+      "sublabel": "isobar.site",
+      "sources": [
+        {
+          "path": "src/isobar/site.py",
+          "line": 35,
+          "end_line": 74
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "type": "frontend",
+      "label": "GitHub Pages",
+      "sublabel": "Forecast table",
+      "sources": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 40,
+          "end_line": 52
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "actions",
+      "to": "predict",
+      "label": "Runs hourly",
+      "citations": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 27
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "openmeteo",
+      "to": "data",
+      "label": "4 models",
+      "citations": [
+        {
+          "path": "src/isobar/data.py",
+          "line": 161,
+          "end_line": 166
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "iem",
+      "to": "data",
+      "label": "Observations",
+      "citations": [
+        {
+          "path": "src/isobar/data.py",
+          "line": 85,
+          "end_line": 86
+        }
+      ]
+    },
+    {
+      "from": "data",
+      "to": "predict",
+      "label": "Safe inputs",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 131
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "models",
+      "to": "predict",
+      "label": "Loads",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 130
+        },
+        {
+          "path": "src/isobar/predict.py",
+          "line": 56,
+          "end_line": 66
+        }
+      ]
+    },
+    {
+      "from": "train",
+      "to": "models",
+      "label": "Source of models",
+      "citations": [
+        {
+          "path": "src/isobar/train.py",
+          "line": 269,
+          "end_line": 279
+        }
+      ],
+      "variant": "dashed",
+      "detail": "Training writes joblib files to the chosen output directory. No committed step copies them into the models folder."
+    },
+    {
+      "from": "train",
+      "to": "data",
+      "label": "Shares builder",
+      "citations": [
+        {
+          "path": "src/isobar/train.py",
+          "line": 19
+        },
+        {
+          "path": "src/isobar/train.py",
+          "line": 408
+        }
+      ]
+    },
+    {
+      "from": "predict",
+      "to": "latest",
+      "label": "Writes",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 273
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "predict",
+      "to": "live",
+      "label": "Appends",
+      "citations": [
+        {
+          "path": "src/isobar/predict.py",
+          "line": 274
+        }
+      ]
+    },
+    {
+      "from": "latest",
+      "to": "site",
+      "label": "Reads",
+      "citations": [
+        {
+          "path": "src/isobar/site.py",
+          "line": 36,
+          "end_line": 37
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "site",
+      "to": "pages",
+      "label": "Publishes site/",
+      "citations": [
+        {
+          "path": ".github/workflows/forecast.yml",
+          "line": 40,
+          "end_line": 42
+        }
+      ],
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Cutoff rule",
+      "items": [
+        "A 24 hour old model run is used only if it was out by 18:00 local the day before. Otherwise the 48 hour old run is used."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Two separate jobs",
+      "items": [
+        "The hourly job only predicts. It never retrains a model."
+      ]
+    }
+  ]
+}
