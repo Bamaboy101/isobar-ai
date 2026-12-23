@@ -335,7 +335,7 @@ Sensible next steps would be scoring the live record, adding tests for the cutof
 - [Open-Meteo](https://open-meteo.com/) — previous-run forecasts, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its free API is for **non-commercial use**.
 - [ECMWF](https://www.ecmwf.int/) — IFS and AIFS forecasts.
 - [NOAA GFS](https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast) — Global Forecast System forecasts.
-- [DWD ICON](https://www.dwd.de/EN/research/weatherforecasting/num_modelling/01_num_weather_prediction_modells/icon_description.html) — ICON forecasts.
+- [DWD ICON](https://www.dwd.de/EN/research/weatherforecasting/num_modelling/01_num_weather_prediction_modells/icon_description.html): ICON forecasts.
 - [Iowa Environmental Mesonet](https://mesonet.agron.iastate.edu/) — airport METAR observations.
 
 Weather forecasts are estimates, not safety advice. **Built by Faraz Malik.**
