@@ -6,51 +6,51 @@
       "city": "Amsterdam",
       "country": "Netherlands",
       "time_zone": "Europe/Amsterdam",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+01:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+01:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 12.1,
+        "best_guess": 13.2,
         "range_80pct": [
-          11.3,
-          13.1
+          12.4,
+          14.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.7
+        "raw_ecmwf": 12.6
       },
       "low": {
-        "best_guess": 10.2,
+        "best_guess": 10.9,
         "range_80pct": [
-          8.0,
-          11.5
+          8.6,
+          12.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.8
+        "raw_ecmwf": 11.2
       },
-      "rain_chance": 0.9903,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.8672,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 22.64,
+        "best_guess": 13.31,
         "range_80pct": [
-          20.69,
-          24.77
+          11.42,
+          15.43
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 15.55
+        "raw_ecmwf": 9.88
       },
       "humidity_mean": {
-        "best_guess": 84.0,
+        "best_guess": 91.2,
         "range_80pct": [
-          82.2,
-          90.2
+          89.3,
+          97.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 83.3
+        "raw_ecmwf": 90.3
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -62,7 +62,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Amsterdam 2026-12-24: high 12.1°C (11.3–13.1), low 10.2°C (8.0–11.5), 99% chance of rain; max wind 22.64 kt, mean humidity 84.0%."
+      "summary": "Amsterdam 2026-12-25: high 13.2°C (12.4–14.2), low 10.9°C (8.6–12.2), 87% chance of rain; max wind 13.31 kt, mean humidity 91.2%."
     },
     "LTAC": {
       "status": "ok",
@@ -398,51 +398,51 @@
       "city": "Cape Town",
       "country": "South Africa",
       "time_zone": "Africa/Johannesburg",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+02:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+02:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 29.4,
+        "best_guess": 35.3,
         "range_80pct": [
-          27.3,
-          30.2
+          33.6,
+          36.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 30.1
+        "raw_ecmwf": 37.1
       },
       "low": {
-        "best_guess": 14.8,
+        "best_guess": 16.0,
         "range_80pct": [
-          12.9,
-          15.9
+          14.1,
+          17.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 15.0
+        "raw_ecmwf": 16.1
       },
       "rain_chance": 0.0183,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 17.38,
+        "best_guess": 13.05,
         "range_80pct": [
-          15.42,
-          21.53
+          11.09,
+          17.33
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.83
+        "raw_ecmwf": 4.97
       },
       "humidity_mean": {
-        "best_guess": 45.9,
+        "best_guess": 41.4,
         "range_80pct": [
-          39.7,
-          49.7
+          35.2,
+          45.2
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 47.8
+        "raw_ecmwf": 40.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -454,7 +454,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Cape Town 2026-12-24: high 29.4°C (27.3–30.2), low 14.8°C (12.9–15.9), 2% chance of rain; max wind 17.38 kt, mean humidity 45.9%."
+      "summary": "Cape Town 2026-12-25: high 35.3°C (33.6–36.1), low 16.0°C (14.1–17.1), 2% chance of rain; max wind 13.05 kt, mean humidity 41.4%."
     },
     "ZUUU": {
       "status": "ok",
@@ -916,51 +916,51 @@
       "city": "Helsinki",
       "country": "Finland",
       "time_zone": "Europe/Helsinki",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+02:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+02:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 3.2,
+        "best_guess": 3.8,
         "range_80pct": [
-          2.2,
-          3.8
+          2.8,
+          4.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.8
+        "raw_ecmwf": 3.3
       },
       "low": {
-        "best_guess": -0.6,
+        "best_guess": 1.8,
         "range_80pct": [
-          -1.7,
-          0.8
+          0.6,
+          3.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 0.1
+        "raw_ecmwf": 2.2
       },
-      "rain_chance": 0.8312,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.893,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 6.96,
+        "best_guess": 11.63,
         "range_80pct": [
-          5.14,
-          8.52
+          9.81,
+          13.16
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.67
+        "raw_ecmwf": 9.77
       },
       "humidity_mean": {
-        "best_guess": 99.5,
+        "best_guess": 94.1,
         "range_80pct": [
-          97.9,
-          100
+          92.6,
+          98.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 97.3
+        "raw_ecmwf": 93.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -972,7 +972,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Helsinki 2026-12-24: high 3.2°C (2.2–3.8), low -0.6°C (-1.7–0.8), 83% chance of rain; max wind 6.96 kt, mean humidity 99.5%."
+      "summary": "Helsinki 2026-12-25: high 3.8°C (2.8–4.4), low 1.8°C (0.6–3.2), 89% chance of rain; max wind 11.63 kt, mean humidity 94.1%."
     },
     "OPIS": {
       "status": "ok",
@@ -1362,51 +1362,51 @@
       "city": "London",
       "country": "United Kingdom",
       "time_zone": "Europe/London",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+00:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+00:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 14.7,
+        "best_guess": 14.2,
         "range_80pct": [
-          13.9,
-          15.6
+          13.3,
+          15.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.8
+        "raw_ecmwf": 13.3
       },
       "low": {
-        "best_guess": 9.5,
+        "best_guess": 12.1,
         "range_80pct": [
-          8.4,
-          10.5
+          11.0,
+          13.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.9
+        "raw_ecmwf": 11.6
       },
-      "rain_chance": 0.6985,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.4551,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.4,
+        "best_guess": 10.98,
         "range_80pct": [
-          11.19,
-          17.54
+          8.77,
+          14.52
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.4
+        "raw_ecmwf": 7.34
       },
       "humidity_mean": {
-        "best_guess": 79.5,
+        "best_guess": 83.9,
         "range_80pct": [
-          75.8,
-          83.0
+          80.2,
+          87.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 83.5
+        "raw_ecmwf": 88.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1418,7 +1418,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "London 2026-12-24: high 14.7°C (13.9–15.6), low 9.5°C (8.4–10.5), 70% chance of rain; max wind 13.4 kt, mean humidity 79.5%."
+      "summary": "London 2026-12-25: high 14.2°C (13.3–15.1), low 12.1°C (11.0–13.2), 46% chance of rain; max wind 10.98 kt, mean humidity 83.9%."
     },
     "KLAX": {
       "status": "ok",
@@ -1558,51 +1558,51 @@
       "city": "Madrid",
       "country": "Spain",
       "time_zone": "Europe/Madrid",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+01:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+01:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 13.1,
+        "best_guess": 15.0,
         "range_80pct": [
-          11.9,
-          14.5
+          13.7,
+          16.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 12.5
+        "raw_ecmwf": 14.0
       },
       "low": {
-        "best_guess": 0.8,
+        "best_guess": 0.4,
         "range_80pct": [
-          -1.0,
-          1.9
+          -1.4,
+          1.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.1
+        "raw_ecmwf": 0.8
       },
-      "rain_chance": 0.0216,
+      "rain_chance": 0.0272,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 4.71,
+        "best_guess": 4.99,
         "range_80pct": [
-          2.41,
-          9.17
+          2.56,
+          9.45
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.92
+        "raw_ecmwf": 4.0
       },
       "humidity_mean": {
-        "best_guess": 84.0,
+        "best_guess": 77.6,
         "range_80pct": [
-          77.8,
-          88.5
+          71.4,
+          82.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 84.8
+        "raw_ecmwf": 76.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1614,7 +1614,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Madrid 2026-12-24: high 13.1°C (11.9–14.5), low 0.8°C (-1.0–1.9), 2% chance of rain; max wind 4.71 kt, mean humidity 84.0%."
+      "summary": "Madrid 2026-12-25: high 15.0°C (13.7–16.4), low 0.4°C (-1.4–1.5), 3% chance of rain; max wind 4.99 kt, mean humidity 77.6%."
     },
     "RPLL": {
       "status": "ok",
@@ -1818,51 +1818,51 @@
       "city": "Milan",
       "country": "Italy",
       "time_zone": "Europe/Rome",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+01:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+01:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 10.7,
+        "best_guess": 13.4,
         "range_80pct": [
-          8.0,
-          11.8
+          10.6,
+          14.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.9
+        "raw_ecmwf": 11.5
       },
       "low": {
-        "best_guess": -2.2,
+        "best_guess": 1.7,
         "range_80pct": [
-          -4.0,
-          -1.3
+          0.1,
+          2.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.0
+        "raw_ecmwf": 3.6
       },
-      "rain_chance": 0.047,
+      "rain_chance": 0.0487,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 6.83,
+        "best_guess": 10.38,
         "range_80pct": [
-          5.44,
-          8.08
+          8.99,
+          11.56
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.54
+        "raw_ecmwf": 7.78
       },
       "humidity_mean": {
-        "best_guess": 85.3,
+        "best_guess": 79.9,
         "range_80pct": [
-          81.9,
-          91.7
+          76.5,
+          87.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 81.2
+        "raw_ecmwf": 73.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1874,7 +1874,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Milan 2026-12-24: high 10.7°C (8.0–11.8), low -2.2°C (-4.0–-1.3), 5% chance of rain; max wind 6.83 kt, mean humidity 85.3%."
+      "summary": "Milan 2026-12-25: high 13.4°C (10.6–14.5), low 1.7°C (0.1–2.7), 5% chance of rain; max wind 10.38 kt, mean humidity 79.9%."
     },
     "UUWW": {
       "status": "ok",
@@ -1946,51 +1946,51 @@
       "city": "Munich",
       "country": "Germany",
       "time_zone": "Europe/Berlin",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+01:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+01:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 7.7,
+        "best_guess": 8.9,
         "range_80pct": [
-          6.3,
-          9.3
+          7.4,
+          10.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.8
+        "raw_ecmwf": 7.7
       },
       "low": {
-        "best_guess": 4.0,
+        "best_guess": 4.3,
         "range_80pct": [
-          1.0,
-          5.8
+          1.4,
+          6.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.7
+        "raw_ecmwf": 4.2
       },
-      "rain_chance": 0.9786,
+      "rain_chance": 0.985,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 22.23,
+        "best_guess": 19.11,
         "range_80pct": [
-          19.99,
-          24.77
+          16.87,
+          21.65
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 15.33
+        "raw_ecmwf": 13.82
       },
       "humidity_mean": {
-        "best_guess": 87.1,
+        "best_guess": 94.6,
         "range_80pct": [
-          80.1,
-          88.9
+          87.5,
+          96.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 81.8
+        "raw_ecmwf": 94.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2002,7 +2002,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Munich 2026-12-24: high 7.7°C (6.3–9.3), low 4.0°C (1.0–5.8), 98% chance of rain; max wind 22.23 kt, mean humidity 87.1%."
+      "summary": "Munich 2026-12-25: high 8.9°C (7.4–10.4), low 4.3°C (1.4–6.1), 98% chance of rain; max wind 19.11 kt, mean humidity 94.6%."
     },
     "MPMG": {
       "status": "ok",
@@ -2530,51 +2530,51 @@
       "city": "Tel Aviv",
       "country": "Israel",
       "time_zone": "Asia/Jerusalem",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+02:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+02:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 28.1,
+        "best_guess": 25.1,
         "range_80pct": [
-          27.1,
-          29.5
+          24.2,
+          26.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 28.7
+        "raw_ecmwf": 25.6
       },
       "low": {
-        "best_guess": 14.9,
+        "best_guess": 12.9,
         "range_80pct": [
-          14.1,
-          16.5
+          12.0,
+          14.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.6
+        "raw_ecmwf": 15.5
       },
-      "rain_chance": 0.0057,
+      "rain_chance": 0.0456,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.25,
+        "best_guess": 13.07,
         "range_80pct": [
-          11.04,
-          15.28
+          10.84,
+          15.1
         ],
         "unit": "kt",
         "past_errors_used": 60,
         "raw_ecmwf": 12.69
       },
       "humidity_mean": {
-        "best_guess": 40.5,
+        "best_guess": 49.9,
         "range_80pct": [
-          33.8,
-          44.7
+          43.3,
+          54.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 35.1
+        "raw_ecmwf": 45.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2586,7 +2586,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Tel Aviv 2026-12-24: high 28.1°C (27.1–29.5), low 14.9°C (14.1–16.5), 1% chance of rain; max wind 13.25 kt, mean humidity 40.5%."
+      "summary": "Tel Aviv 2026-12-25: high 25.1°C (24.2–26.6), low 12.9°C (12.0–14.5), 5% chance of rain; max wind 13.07 kt, mean humidity 49.9%."
     },
     "RJTT": {
       "status": "ok",
@@ -2726,51 +2726,51 @@
       "city": "Warsaw",
       "country": "Poland",
       "time_zone": "Europe/Warsaw",
-      "predicting_date": "2026-12-24",
-      "input_cutoff_local": "2026-12-23T18:00:00+01:00",
-      "run_at_utc": "2026-12-23T20:17:47+00:00",
+      "predicting_date": "2026-12-25",
+      "input_cutoff_local": "2026-12-24T18:00:00+01:00",
+      "run_at_utc": "2026-12-24T21:28:38+00:00",
       "high": {
-        "best_guess": 4.8,
+        "best_guess": 5.4,
         "range_80pct": [
-          3.4,
-          6.1
+          4.1,
+          6.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.3
+        "raw_ecmwf": 5.0
       },
       "low": {
-        "best_guess": 3.3,
+        "best_guess": 3.9,
         "range_80pct": [
-          1.2,
-          4.5
+          1.7,
+          5.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.9
+        "raw_ecmwf": 3.4
       },
-      "rain_chance": 0.9563,
+      "rain_chance": 0.5681,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.77,
+        "best_guess": 7.0,
         "range_80pct": [
-          10.78,
-          14.93
+          5.01,
+          9.16
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.18
+        "raw_ecmwf": 4.75
       },
       "humidity_mean": {
-        "best_guess": 94.1,
+        "best_guess": 96.9,
         "range_80pct": [
-          88.8,
-          99.5
+          91.7,
+          100
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 95.0
+        "raw_ecmwf": 96.6
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2782,7 +2782,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Warsaw 2026-12-24: high 4.8°C (3.4–6.1), low 3.3°C (1.2–4.5), 96% chance of rain; max wind 12.77 kt, mean humidity 94.1%."
+      "summary": "Warsaw 2026-12-25: high 5.4°C (4.1–6.7), low 3.9°C (1.7–5.1), 57% chance of rain; max wind 7.0 kt, mean humidity 96.9%."
     },
     "NZWN": {
       "status": "ok",
@@ -2977,6 +2977,6 @@
       "summary": "Zhengzhou 2026-12-25: high 5.5°C (3.4–6.9), low -4.5°C (-6.9–-2.6), 8% chance of rain; max wind 20.49 kt, mean humidity 31.1%."
     }
   },
-  "updated_at_utc": "2026-12-24T15:54:56+00:00",
+  "updated_at_utc": "2026-12-24T21:28:38+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
