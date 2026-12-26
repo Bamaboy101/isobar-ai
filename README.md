@@ -326,6 +326,22 @@ The hourly pipeline and the public table are in place. Known limits:
 
 Sensible next steps would be scoring the live record, adding tests for the cutoff logic and reviewing the range widths.
 
+## Model size
+
+Isobar AI's learned parameters are decision tree splits (each a feature and a threshold) and leaf values, not neural network weights.
+
+| Variable | Models | Trees | Split nodes | Leaf values | Splits + leaves |
+|---|---:|---:|---:|---:|---:|
+| High | 46 | 5,100 | 35,841 | 40,941 | 76,782 |
+| Low | 46 | 5,100 | 30,887 | 35,987 | 66,874 |
+| Rain | 46 | 3,350 | 15,900 | 19,250 | 35,150 |
+| Wind | 46 | 3,750 | 19,317 | 23,067 | 42,384 |
+| Humidity | 46 | 6,600 | 39,616 | 46,216 | 85,832 |
+| Pressure | 9 | 850 | 4,800 | 5,650 | 10,450 |
+| **Total** | **239** | **24,750** | **146,361** | **171,111** | **317,472** |
+
+The average model has about 104 trees (103.56) and 716 leaf values (715.95). Counting each split's feature and threshold as two numbers gives 463,833 stored values. Each model also holds one starting value, 239 in all.
+
 ## Licence and credits
 
 **Code:** MIT License; see `LICENSE`.
