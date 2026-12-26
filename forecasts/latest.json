@@ -2790,51 +2790,51 @@
       "city": "Wellington",
       "country": "New Zealand",
       "time_zone": "Pacific/Auckland",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00+13:00",
-      "run_at_utc": "2026-12-25T09:28:24+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+13:00",
+      "run_at_utc": "2026-12-26T09:03:00+00:00",
       "high": {
-        "best_guess": 18.2,
+        "best_guess": 22.5,
         "range_80pct": [
-          17.3,
-          20.0
+          21.5,
+          24.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 16.8
+        "raw_ecmwf": 21.0
       },
       "low": {
-        "best_guess": 14.2,
+        "best_guess": 11.6,
         "range_80pct": [
-          13.1,
-          14.9
+          10.4,
+          12.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.8
+        "raw_ecmwf": 12.0
       },
-      "rain_chance": 0.405,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.06,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 20.42,
+        "best_guess": 14.09,
         "range_80pct": [
-          17.52,
-          22.74
+          11.19,
+          16.41
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.85
+        "raw_ecmwf": 8.8
       },
       "humidity_mean": {
-        "best_guess": 71.4,
+        "best_guess": 64.9,
         "range_80pct": [
-          66.6,
-          75.9
+          60.7,
+          69.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 74.2
+        "raw_ecmwf": 65.3
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2846,7 +2846,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Wellington 2026-12-26: high 18.2°C (17.3–20.0), low 14.2°C (13.1–14.9), 40% chance of rain; max wind 20.42 kt, mean humidity 71.4%."
+      "summary": "Wellington 2026-12-27: high 22.5°C (21.5–24.2), low 11.6°C (10.4–12.3), 6% chance of rain; max wind 14.09 kt, mean humidity 64.9%."
     },
     "ZHHH": {
       "status": "ok",
@@ -2977,6 +2977,6 @@
       "summary": "Zhengzhou 2026-12-26: high 2.8°C (0.7–4.2), low -5.4°C (-7.8–-3.5), 8% chance of rain; max wind 15.81 kt, mean humidity 33.1%."
     }
   },
-  "updated_at_utc": "2026-12-26T02:37:22+00:00",
+  "updated_at_utc": "2026-12-26T09:03:00+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
