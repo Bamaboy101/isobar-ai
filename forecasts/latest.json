@@ -202,67 +202,67 @@
       "city": "Austin",
       "country": "United States",
       "time_zone": "America/Chicago",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-06:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-06:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 72.6,
+        "best_guess": 62.2,
         "range_80pct": [
-          68.7,
-          75.0
+          58.5,
+          64.5
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 70.0
+        "raw_ecmwf": 60.4
       },
       "low": {
-        "best_guess": 39.3,
+        "best_guess": 38.4,
         "range_80pct": [
-          34.6,
-          42.2
+          33.7,
+          41.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 47.1
+        "raw_ecmwf": 44.6
       },
-      "rain_chance": 0.0447,
+      "rain_chance": 0.0382,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 17.73,
+        "best_guess": 15.26,
         "range_80pct": [
-          14.51,
-          19.28
+          12.04,
+          16.81
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.83
+        "raw_ecmwf": 9.02
       },
       "humidity_mean": {
-        "best_guess": 67.7,
+        "best_guess": 48.5,
         "range_80pct": [
-          62.6,
-          74.3
+          43.4,
+          55.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 65.2
+        "raw_ecmwf": 48.8
       },
       "pressure_mean": {
-        "best_guess": 1021.97,
+        "best_guess": 1028.11,
         "range_80pct": [
-          1021.44,
-          1022.62
+          1027.57,
+          1028.75
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1022.47
+        "raw_ecmwf": 1028.47
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Austin 2026-12-26: high 72.6°F (68.7–75.0), low 39.3°F (34.6–42.2), 4% chance of rain; max wind 17.73 kt, mean humidity 67.7%."
+      "summary": "Austin 2026-12-27: high 62.2°F (58.5–64.5), low 38.4°F (33.7–41.3), 4% chance of rain; max wind 15.26 kt, mean humidity 48.5%."
     },
     "ZBAA": {
       "status": "ok",
@@ -526,51 +526,51 @@
       "city": "Chicago",
       "country": "United States",
       "time_zone": "America/Chicago",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-06:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-06:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 41.2,
+        "best_guess": 41.3,
         "range_80pct": [
-          38.8,
-          44.6
+          38.9,
+          44.7
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 38.5
+        "raw_ecmwf": 39.6
       },
       "low": {
-        "best_guess": 34.6,
+        "best_guess": 31.7,
         "range_80pct": [
-          31.3,
-          36.6
+          28.5,
+          33.5
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 32.9
+        "raw_ecmwf": 28.8
       },
-      "rain_chance": 0.3058,
+      "rain_chance": 0.402,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.51,
+        "best_guess": 10.18,
         "range_80pct": [
-          11.31,
-          17.93
+          6.98,
+          13.36
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.77
+        "raw_ecmwf": 5.72
       },
       "humidity_mean": {
-        "best_guess": 71.8,
+        "best_guess": 76.2,
         "range_80pct": [
-          64.6,
-          77.2
+          69.0,
+          81.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 76.2
+        "raw_ecmwf": 87.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -580,7 +580,7 @@
         "temperature": [],
         "weather": []
       },
-      "summary": "Chicago 2026-12-26: high 41.2°F (38.8–44.6), low 34.6°F (31.3–36.6), 31% chance of rain; max wind 14.51 kt, mean humidity 71.8%."
+      "summary": "Chicago 2026-12-27: high 41.3°F (38.9–44.7), low 31.7°F (28.5–33.5), 40% chance of rain; max wind 10.18 kt, mean humidity 76.2%."
     },
     "ZUCK": {
       "status": "ok",
@@ -652,67 +652,67 @@
       "city": "Dallas",
       "country": "United States",
       "time_zone": "America/Chicago",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-06:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-06:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 68.5,
+        "best_guess": 57.8,
         "range_80pct": [
-          66.5,
-          71.9
+          55.8,
+          61.2
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 66.6
+        "raw_ecmwf": 56.5
       },
       "low": {
-        "best_guess": 46.3,
+        "best_guess": 41.6,
         "range_80pct": [
-          43.4,
-          49.6
+          38.6,
+          45.0
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 45.5
+        "raw_ecmwf": 42.4
       },
-      "rain_chance": 0.0363,
+      "rain_chance": 0.0369,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 17.16,
+        "best_guess": 14.67,
         "range_80pct": [
-          15.23,
-          20.33
+          12.73,
+          17.84
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.79
+        "raw_ecmwf": 10.48
       },
       "humidity_mean": {
-        "best_guess": 55.9,
+        "best_guess": 50.9,
         "range_80pct": [
-          47.5,
-          59.0
+          42.6,
+          54.0
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 56.8
+        "raw_ecmwf": 55.5
       },
       "pressure_mean": {
-        "best_guess": 1020.07,
+        "best_guess": 1027.94,
         "range_80pct": [
-          1019.23,
-          1020.64
+          1027.09,
+          1028.5
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1020.8
+        "raw_ecmwf": 1028.28
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Dallas 2026-12-26: high 68.5°F (66.5–71.9), low 46.3°F (43.4–49.6), 4% chance of rain; max wind 17.16 kt, mean humidity 55.9%."
+      "summary": "Dallas 2026-12-27: high 57.8°F (55.8–61.2), low 41.6°F (38.6–45.0), 4% chance of rain; max wind 14.67 kt, mean humidity 50.9%."
     },
     "KDEN": {
       "status": "ok",
@@ -720,67 +720,67 @@
       "city": "Denver",
       "country": "United States",
       "time_zone": "America/Denver",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-07:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-07:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 43.5,
+        "best_guess": 50.5,
         "range_80pct": [
-          40.0,
-          46.3
+          47.6,
+          53.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 39.7
+        "raw_ecmwf": 48.7
       },
       "low": {
-        "best_guess": 23.7,
+        "best_guess": 22.5,
         "range_80pct": [
-          19.4,
-          27.3
+          18.3,
+          26.4
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 27.1
+        "raw_ecmwf": 27.9
       },
-      "rain_chance": 0.0076,
+      "rain_chance": 0.0083,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 16.1,
+        "best_guess": 21.65,
         "range_80pct": [
-          12.62,
-          20.43
+          18.16,
+          25.98
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.23
+        "raw_ecmwf": 10.69
       },
       "humidity_mean": {
-        "best_guess": 45.2,
+        "best_guess": 33.5,
         "range_80pct": [
-          39.2,
-          54.8
+          26.8,
+          40.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 42.4
+        "raw_ecmwf": 31.4
       },
       "pressure_mean": {
-        "best_guess": 1024.59,
+        "best_guess": 1021.4,
         "range_80pct": [
-          1021.75,
-          1025.22
+          1018.57,
+          1022.02
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1024.11
+        "raw_ecmwf": 1021.58
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Denver 2026-12-26: high 43.5°F (40.0–46.3), low 23.7°F (19.4–27.3), 1% chance of rain; max wind 16.1 kt, mean humidity 45.2%."
+      "summary": "Denver 2026-12-27: high 50.5°F (47.6–53.3), low 22.5°F (18.3–26.4), 1% chance of rain; max wind 21.65 kt, mean humidity 33.5%."
     },
     "OMDB": {
       "status": "ok",
@@ -1426,67 +1426,67 @@
       "city": "Los Angeles",
       "country": "United States",
       "time_zone": "America/Los_Angeles",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-08:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-08:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 69.7,
+        "best_guess": 68.1,
         "range_80pct": [
-          68.7,
-          74.5
+          67.1,
+          72.9
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 69.3
+        "raw_ecmwf": 67.6
       },
       "low": {
-        "best_guess": 48.3,
+        "best_guess": 48.6,
         "range_80pct": [
-          47.7,
-          51.6
+          48.0,
+          51.9
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 43.0
+        "raw_ecmwf": 44.2
       },
       "rain_chance": 0.0244,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.52,
+        "best_guess": 9.36,
         "range_80pct": [
-          7.71,
-          15.29
+          5.54,
+          12.11
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.75
+        "raw_ecmwf": 2.43
       },
       "humidity_mean": {
-        "best_guess": 51.5,
+        "best_guess": 57.4,
         "range_80pct": [
-          35.3,
-          52.6
+          41.3,
+          59.2
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 63.2
+        "raw_ecmwf": 57.6
       },
       "pressure_mean": {
-        "best_guess": 1023.21,
+        "best_guess": 1021.09,
         "range_80pct": [
-          1022.5,
-          1023.4
+          1020.38,
+          1021.28
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1023.32
+        "raw_ecmwf": 1021.16
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Los Angeles 2026-12-26: high 69.7°F (68.7–74.5), low 48.3°F (47.7–51.6), 2% chance of rain; max wind 11.52 kt, mean humidity 51.5%."
+      "summary": "Los Angeles 2026-12-27: high 68.1°F (67.1–72.9), low 48.6°F (48.0–51.9), 2% chance of rain; max wind 9.36 kt, mean humidity 57.4%."
     },
     "VILK": {
       "status": "ok",
@@ -1686,51 +1686,51 @@
       "city": "Mexico City",
       "country": "Mexico",
       "time_zone": "America/Mexico_City",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-06:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-06:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 23.3,
+        "best_guess": 19.4,
         "range_80pct": [
-          21.4,
-          25.0
+          17.5,
+          21.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.0
+        "raw_ecmwf": 20.4
       },
       "low": {
-        "best_guess": 8.4,
+        "best_guess": 7.4,
         "range_80pct": [
-          6.4,
-          9.4
+          5.3,
+          8.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.0
+        "raw_ecmwf": 8.5
       },
       "rain_chance": 0.0493,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.31,
+        "best_guess": 11.96,
         "range_80pct": [
-          10.84,
-          16.93
+          9.49,
+          15.58
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.24
+        "raw_ecmwf": 7.29
       },
       "humidity_mean": {
-        "best_guess": 51.4,
+        "best_guess": 43.3,
         "range_80pct": [
-          46.2,
-          58.6
+          38.0,
+          50.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 55.8
+        "raw_ecmwf": 44.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1742,7 +1742,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Mexico City 2026-12-26: high 23.3°C (21.4–25.0), low 8.4°C (6.4–9.4), 5% chance of rain; max wind 13.31 kt, mean humidity 51.4%."
+      "summary": "Mexico City 2026-12-27: high 19.4°C (17.5–21.0), low 7.4°C (5.3–8.4), 5% chance of rain; max wind 11.96 kt, mean humidity 43.3%."
     },
     "KMIA": {
       "status": "ok",
@@ -2074,67 +2074,67 @@
       "city": "San Francisco",
       "country": "United States",
       "time_zone": "America/Los_Angeles",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-08:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-08:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 58.6,
+        "best_guess": 55.3,
         "range_80pct": [
-          56.5,
-          61.5
+          53.1,
+          58.2
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 57.6
+        "raw_ecmwf": 56.7
       },
       "low": {
-        "best_guess": 51.2,
+        "best_guess": 47.0,
         "range_80pct": [
-          48.3,
-          53.1
+          44.0,
+          48.6
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 50.2
+        "raw_ecmwf": 46.8
       },
-      "rain_chance": 0.9998,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.0021,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 22.58,
+        "best_guess": 12.28,
         "range_80pct": [
-          17.29,
-          25.14
+          6.99,
+          14.85
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.28
+        "raw_ecmwf": 4.97
       },
       "humidity_mean": {
-        "best_guess": 87.3,
+        "best_guess": 90.9,
         "range_80pct": [
-          81.0,
-          92.2
+          84.6,
+          95.8
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 89.3
+        "raw_ecmwf": 92.5
       },
       "pressure_mean": {
-        "best_guess": 1020.53,
+        "best_guess": 1022.41,
         "range_80pct": [
-          1019.8,
-          1020.82
+          1021.67,
+          1022.75
         ],
         "unit": "hPa",
         "past_errors_used": 59,
-        "raw_ecmwf": 1021.07
+        "raw_ecmwf": 1022.61
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "San Francisco 2026-12-26: high 58.6°F (56.5–61.5), low 51.2°F (48.3–53.1), 100% chance of rain; max wind 22.58 kt, mean humidity 87.3%."
+      "summary": "San Francisco 2026-12-27: high 55.3°F (53.1–58.2), low 47.0°F (44.0–48.6), under 1% chance of rain; max wind 12.28 kt, mean humidity 90.9%."
     },
     "SBGR": {
       "status": "ok",
@@ -2206,67 +2206,67 @@
       "city": "Seattle",
       "country": "United States",
       "time_zone": "America/Los_Angeles",
-      "predicting_date": "2026-12-26",
-      "input_cutoff_local": "2026-12-25T18:00:00-08:00",
-      "run_at_utc": "2026-12-26T02:37:22+00:00",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-08:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 47.4,
+        "best_guess": 48.5,
         "range_80pct": [
-          44.7,
-          50.2
+          45.7,
+          51.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 46.4
+        "raw_ecmwf": 46.9
       },
       "low": {
-        "best_guess": 41.0,
+        "best_guess": 40.5,
         "range_80pct": [
-          38.7,
-          43.1
+          38.2,
+          42.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 40.5
+        "raw_ecmwf": 39.0
       },
-      "rain_chance": 0.9934,
+      "rain_chance": 0.8009,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 19.67,
+        "best_guess": 17.86,
         "range_80pct": [
-          16.75,
-          22.27
+          14.94,
+          20.46
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.74
+        "raw_ecmwf": 13.44
       },
       "humidity_mean": {
-        "best_guess": 78.9,
+        "best_guess": 71.3,
         "range_80pct": [
-          72.1,
-          83.3
+          64.5,
+          75.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 75.3
+        "raw_ecmwf": 69.5
       },
       "pressure_mean": {
-        "best_guess": 1008.85,
+        "best_guess": 1019.25,
         "range_80pct": [
-          1008.02,
-          1009.33
+          1018.43,
+          1019.74
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1008.17
+        "raw_ecmwf": 1018.03
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Seattle 2026-12-26: high 47.4°F (44.7–50.2), low 41.0°F (38.7–43.1), 99% chance of rain; max wind 19.67 kt, mean humidity 78.9%."
+      "summary": "Seattle 2026-12-27: high 48.5°F (45.7–51.3), low 40.5°F (38.2–42.3), 80% chance of rain; max wind 17.86 kt, mean humidity 71.3%."
     },
     "RKSI": {
       "status": "ok",
@@ -2790,51 +2790,51 @@
       "city": "Wellington",
       "country": "New Zealand",
       "time_zone": "Pacific/Auckland",
-      "predicting_date": "2026-12-27",
-      "input_cutoff_local": "2026-12-26T18:00:00+13:00",
-      "run_at_utc": "2026-12-26T09:03:00+00:00",
+      "predicting_date": "2026-12-28",
+      "input_cutoff_local": "2026-12-27T18:00:00+13:00",
+      "run_at_utc": "2026-12-27T06:29:30+00:00",
       "high": {
-        "best_guess": 22.5,
+        "best_guess": 21.4,
         "range_80pct": [
-          21.5,
-          24.2
+          20.5,
+          23.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 21.0
+        "raw_ecmwf": 19.9
       },
       "low": {
-        "best_guess": 11.6,
+        "best_guess": 16.5,
         "range_80pct": [
-          10.4,
-          12.3
+          15.3,
+          17.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 12.0
+        "raw_ecmwf": 16.0
       },
-      "rain_chance": 0.06,
+      "rain_chance": 0.0734,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.09,
+        "best_guess": 25.9,
         "range_80pct": [
-          11.19,
-          16.41
+          23.0,
+          28.13
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.8
+        "raw_ecmwf": 20.68
       },
       "humidity_mean": {
-        "best_guess": 64.9,
+        "best_guess": 68.9,
         "range_80pct": [
-          60.7,
-          69.4
+          64.7,
+          73.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 65.3
+        "raw_ecmwf": 76.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2846,7 +2846,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Wellington 2026-12-27: high 22.5°C (21.5–24.2), low 11.6°C (10.4–12.3), 6% chance of rain; max wind 14.09 kt, mean humidity 64.9%."
+      "summary": "Wellington 2026-12-28: high 21.4°C (20.5–23.2), low 16.5°C (15.3–17.2), 7% chance of rain; max wind 25.9 kt, mean humidity 68.9%."
     },
     "ZHHH": {
       "status": "ok",
@@ -2977,6 +2977,6 @@
       "summary": "Zhengzhou 2026-12-27: high 8.5°C (6.4–9.8), low -3.0°C (-5.4–-1.0), 9% chance of rain; max wind 16.58 kt, mean humidity 27.6%."
     }
   },
-  "updated_at_utc": "2026-12-26T23:59:43+00:00",
+  "updated_at_utc": "2026-12-27T06:29:30+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
