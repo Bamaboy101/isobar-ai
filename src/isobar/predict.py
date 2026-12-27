@@ -1,4 +1,4 @@
-"""Daily local predictions for all 46 cities. No training happens here."""
+"""Daily local predictions for every city in data/cities.csv. No training happens here."""
 from __future__ import annotations
 
 import argparse
@@ -30,6 +30,7 @@ TARGETS = {
     "pressure_mean": ("weather", "hPa", 2),
     "humidity_mean": ("weather", "%", 1),
 }
+TARGET_NAMES = {"wind_max": "wind", "pressure_mean": "pressure", "humidity_mean": "humidity"}
 
 
 class RangeContainmentError(RuntimeError):
@@ -162,27 +163,34 @@ def predict_airport(city: City, now_utc):
         "rain_raw_ecmwf": float(temp_row["fc_precip_ifs"] >= RAIN_THRESHOLD_MM),
         "rain_definition": RAIN_DEFINITION,
     }
-    for question, artifact in models["weather"].items():
+    # Only models that beat raw ECMWF are published; other targets show as unavailable.
+    for question in ("wind_max", "humidity_mean", "pressure_mean"):
         _family, weather_unit, decimals = TARGETS[question]
-        bounds = (0, 100) if question == "humidity_mean" else None
-        entry[question] = range_for(question, weather.loc[day], weather, truth, window, weather_unit, decimals, bounds)
-    entry["pressure_mean"] = entry.get("pressure_mean", {
-        "status": "unavailable", "reason": "No qualifying pressure model for this airport."})
+        if question in models["weather"]:
+            bounds = (0, 100) if question == "humidity_mean" else None
+            entry[question] = range_for(
+                question, weather.loc[day], weather, truth, window, weather_unit, decimals, bounds)
+        else:
+            entry[question] = {"status": "unavailable",
+                               "reason": f"No qualifying {TARGET_NAMES[question]} model for this airport."}
 
-    missing = {
-        family: [column for column in models[family][question]["features"] if pd.isna(frame.loc[day, column])]
-        for family, frame, question in (
-            ("temperature", inputs["temperature"], "high"),
-            ("weather", inputs["weather"], "wind_max"),
-        )
-    }
+    missing = {"temperature": [column for column in models["temperature"]["high"]["features"]
+                               if pd.isna(temp_row[column])]}
+    if models["weather"]:
+        features = next(iter(models["weather"].values()))["features"]
+        missing["weather"] = [column for column in features if pd.isna(weather_row[column])]
     entry["inputs_missing_for_this_day"] = missing
     rain_text = "under 1%" if rain < 0.005 else f"{rain * 100:.0f}%"
+
+    def best(question, suffix):
+        target = entry[question]
+        return f"{target['best_guess']}{suffix}" if "best_guess" in target else "N/A"
+
     summary = (
         f"{city.city} {target.isoformat()}: high {high['best_guess']}{unit} "
         f"({high['range_80pct'][0]}–{high['range_80pct'][1]}), low {low['best_guess']}{unit} "
         f"({low['range_80pct'][0]}–{low['range_80pct'][1]}), {rain_text} chance of rain; "
-        f"max wind {entry['wind_max']['best_guess']} kt, mean humidity {entry['humidity_mean']['best_guess']}%."
+        f"max wind {best('wind_max', ' kt')}, mean humidity {best('humidity_mean', '%')}."
     )
     entry["summary"] = summary
     validate_entry(entry)

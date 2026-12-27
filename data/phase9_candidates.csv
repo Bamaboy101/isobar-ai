@@ -1,0 +1,112 @@
+priority,city,country,station_code,iem_network
+1,Delhi,India,VIDP,IN__ASOS
+2,Cairo,Egypt,HECA,EG__ASOS
+3,Mumbai,India,VABB,IN__ASOS
+4,Dhaka,Bangladesh,VGHS,BD__ASOS
+5,Kolkata,India,VECC,IN__ASOS
+6,Lagos,Nigeria,DNMM,NG__ASOS
+7,Kinshasa,DR Congo,FZAA,CD__ASOS
+8,Lahore,Pakistan,OPLA,PK__ASOS
+9,Bengaluru,India,VOBL,IN__ASOS
+10,Chennai,India,VOMM,IN__ASOS
+11,Rio de Janeiro,Brazil,SBGL,BR__ASOS
+12,Bogota,Colombia,SKBO,CO__ASOS
+13,Lima,Peru,SPJC,PE__ASOS
+14,Tehran,Iran,OIIE,IR__ASOS
+15,Hyderabad,India,VOHS,IN__ASOS
+16,Luanda,Angola,FNLU,AO__ASOS
+17,Ahmedabad,India,VAAH,IN__ASOS
+18,Baghdad,Iraq,ORBI,IQ__ASOS
+19,Santiago,Chile,SCEL,CL__ASOS
+20,Riyadh,Saudi Arabia,OERK,SA__ASOS
+21,Dar es Salaam,Tanzania,HTDA,TZ__ASOS
+22,Johannesburg,South Africa,FAOR,ZA__ASOS
+23,Belo Horizonte,Brazil,SBCF,BR__ASOS
+24,Pune,India,VAPO,IN__ASOS
+25,Khartoum,Sudan,HSSK,SD__ASOS
+26,Abidjan,Côte d'Ivoire,DIAP,CI__ASOS
+27,Alexandria,Egypt,HEBA,EG__ASOS
+28,Sydney,Australia,YSSY,AU__ASOS
+29,Melbourne,Australia,YMML,AU__ASOS
+30,Nairobi,Kenya,HKJK,KE__ASOS
+31,Addis Ababa,Ethiopia,HAAB,ET__ASOS
+32,Berlin,Germany,EDDB,DE__ASOS
+33,Kabul,Afghanistan,OAKB,AF__ASOS
+34,Casablanca,Morocco,GMMN,MA__ASOS
+35,Jaipur,India,VIJP,IN__ASOS
+36,Montreal,Canada,CYUL,CA_QC_ASOS
+37,Rome,Italy,LIRF,IT__ASOS
+38,Brasilia,Brazil,SBBR,BR__ASOS
+39,Accra,Ghana,DGAA,GH__ASOS
+40,Kano,Nigeria,DNKN,NG__ASOS
+41,Algiers,Algeria,DAAG,DZ__ASOS
+42,Recife,Brazil,SBRF,BR__ASOS
+43,Medellin,Colombia,SKRG,CO__ASOS
+44,Fortaleza,Brazil,SBFZ,BR__ASOS
+45,Salvador,Brazil,SBSV,BR__ASOS
+46,Porto Alegre,Brazil,SBPA,BR__ASOS
+47,Kuwait City,Kuwait,OKBK,KW__ASOS
+48,Barcelona,Spain,LEBL,ES__ASOS
+49,Kathmandu,Nepal,VNKT,NP__ASOS
+50,Caracas,Venezuela,SVMI,VE__ASOS
+51,Dakar,Senegal,GOBD,SN__ASOS
+52,Mashhad,Iran,OIMM,IR__ASOS
+53,Durban,South Africa,FALE,ZA__ASOS
+54,Brisbane,Australia,YBBN,AU__ASOS
+55,Perth,Australia,YPPH,AU__ASOS
+56,Vancouver,Canada,CYVR,CA_BC_ASOS
+57,Athens,Greece,LGAV,GR__ASOS
+58,Lisbon,Portugal,LPPT,PT__ASOS
+59,Vienna,Austria,LOWW,AT__ASOS
+60,Budapest,Hungary,LHBP,HU__ASOS
+61,Bucharest,Romania,LROP,RO__ASOS
+62,Hamburg,Germany,EDDH,DE__ASOS
+63,Manchester,United Kingdom,EGCC,GB__ASOS
+64,Kampala,Uganda,HUEN,UG__ASOS
+65,Colombo,Sri Lanka,VCBI,LK__ASOS
+66,Quito,Ecuador,SEQM,EC__ASOS
+67,Guayaquil,Ecuador,SEGU,EC__ASOS
+68,Amman,Jordan,OJAI,JO__ASOS
+69,Doha,Qatar,OTHH,QA__ASOS
+70,Abu Dhabi,United Arab Emirates,OMAA,AE__ASOS
+71,Muscat,Oman,OOMS,OM__ASOS
+72,Beirut,Lebanon,OLBA,LB__ASOS
+73,Dammam,Saudi Arabia,OEDF,SA__ASOS
+74,Izmir,Türkiye,LTBJ,TR__ASOS
+75,Tunis,Tunisia,DTTA,TN__ASOS
+76,Lusaka,Zambia,FLKK,ZM__ASOS
+77,Harare,Zimbabwe,FVRG,ZW__ASOS
+78,Adelaide,Australia,YPAD,AU__ASOS
+79,Calgary,Canada,CYYC,CA_AB_ASOS
+80,Ottawa,Canada,CYOW,CA_ON_ASOS
+81,Edmonton,Canada,CYEG,CA_AB_ASOS
+82,Montevideo,Uruguay,SUMU,UY__ASOS
+83,Asuncion,Paraguay,SGAS,PY__ASOS
+84,Cordoba,Argentina,SACO,AR__ASOS
+85,La Paz,Bolivia,SLLP,BO__ASOS
+86,Prague,Czechia,LKPR,CZ__ASOS
+87,Brussels,Belgium,EBBR,BE__ASOS
+88,Stockholm,Sweden,ESSA,SE__ASOS
+89,Copenhagen,Denmark,EKCH,DK__ASOS
+90,Dublin,Ireland,EIDW,IE__ASOS
+91,Oslo,Norway,ENGM,NO__ASOS
+92,Zurich,Switzerland,LSZH,CH__ASOS
+93,Frankfurt,Germany,EDDF,DE__ASOS
+94,Sofia,Bulgaria,LBSF,BG__ASOS
+95,Belgrade,Serbia,LYBE,RS__ASOS
+96,Saint Petersburg,Russia,ULLI,RU__ASOS
+97,Winnipeg,Canada,CYWG,CA_MB_ASOS
+98,Halifax,Canada,CYHZ,CA_NS_ASOS
+99,Auckland,New Zealand,NZAA,NZ__ASOS
+100,Peshawar,Pakistan,OPPS,PK__ASOS
+101,Manama,Bahrain,OBBI,BH__ASOS
+102,Maputo,Mozambique,FQMA,MZ__ASOS
+103,Antananarivo,Madagascar,FMMI,MG__ASOS
+104,Port Louis,Mauritius,FIMP,MU__ASOS
+105,Bangkok,Thailand,VTBS,TH__ASOS
+106,Jakarta,Indonesia,WIII,ID__ASOS
+107,Hong Kong,Hong Kong,VHHH,HK__ASOS
+108,Taipei,Taiwan,RCTP,TW__ASOS
+109,Ho Chi Minh City,Vietnam,VVTS,VN__ASOS
+110,Hanoi,Vietnam,VVNB,VN__ASOS
+111,Osaka,Japan,RJBB,JP__ASOS

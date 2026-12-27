@@ -59,7 +59,7 @@ def build_site():
 <body><h1>Isobar AI</h1><p class="meta">Airport forecasts corrected from major weather services · Updated {updated}</p>
 <p class="note">Each city uses information available by 18:00 local time the evening before.
 Temperature, wind, humidity and available pressure cells show the best guess with the 80% range in parentheses.
-Pressure is available only at nine airports where the model beat ECMWF. Air quality is not included.</p>
+Pressure (14 airports) and humidity (99 airports) are shown only where the model beat ECMWF. Air quality is not included.</p>
 <div class="table-wrap"><table><thead><tr><th>City</th><th>Date</th><th>High (80%)</th><th>Low (80%)</th>
 <th>Rain chance</th><th>Max wind (80%)</th><th>Mean pressure (80%)</th><th>Mean humidity (80%)</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>

@@ -65,6 +65,16 @@ def target_day(city: City, now_utc: datetime, grace_min=30):
     return cutoff_day + timedelta(days=1), cutoff
 
 
+def cutoff_utc(local_day: pd.Series, time_zone: str) -> pd.Series:
+    """18:00 local on the day before each local day, in UTC.
+
+    Built from the local calendar date, so it also works where daylight saving
+    time starts at local midnight (that midnight does not exist).
+    """
+    evening_before = local_day - pd.Timedelta(hours=24 - CUTOFF_HOUR)
+    return evening_before.dt.tz_localize(time_zone, ambiguous=False, nonexistent="shift_forward").dt.tz_convert("UTC")
+
+
 def fetch_metar(city: City, start: date, end_exclusive: date):
     """Fetch routine and special airport reports, using six-month chunks for training."""
     frames = []
@@ -169,7 +179,7 @@ def fetch_forecast(city: City, model_key: str, start: date, end: date):
     valid_utc = pd.to_datetime(h["time"]).dt.tz_localize("UTC")
     local = valid_utc.dt.tz_convert(city.time_zone)
     local_day = local.dt.tz_localize(None).dt.normalize()
-    cutoff = (local.dt.normalize() - pd.Timedelta(hours=24 - CUTOFF_HOUR)).dt.tz_convert("UTC")
+    cutoff = cutoff_utc(local_day, city.time_zone)
     initialisation = (valid_utc - pd.Timedelta(hours=24)).dt.floor("6h")
     day1_ok = (initialisation + pd.Timedelta(hours=model["delay_h"])) <= cutoff
 

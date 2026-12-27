@@ -7,6 +7,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
+EXPECTED_CITIES = 103
 
 
 @dataclass(frozen=True)
@@ -25,7 +26,7 @@ class City:
         return ZoneInfo(self.time_zone)
 
 
-def load_cities(path: Path | None = None) -> dict[str, City]:
+def load_cities(path: Path | None = None, expected: int | None = EXPECTED_CITIES) -> dict[str, City]:
     source = path or ROOT / "data" / "cities.csv"
     cities = {}
     with source.open(newline="", encoding="utf-8") as handle:
@@ -46,8 +47,8 @@ def load_cities(path: Path | None = None) -> dict[str, City]:
                 raise ValueError(f"unsupported unit at {city.code}: {city.unit}")
             city.tz  # Validate the IANA time-zone name at startup.
             cities[city.code] = city
-    if len(cities) != 46:
-        raise ValueError(f"expected 46 cities, found {len(cities)} in {source}")
+    if expected is not None and len(cities) != expected:
+        raise ValueError(f"expected {expected} cities, found {len(cities)} in {source}")
     return cities
 
 

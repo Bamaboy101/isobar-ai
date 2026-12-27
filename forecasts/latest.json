@@ -8,7 +8,7 @@
       "time_zone": "Europe/Amsterdam",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+01:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 11.0,
         "range_80pct": [
@@ -72,16 +72,16 @@
       "time_zone": "Europe/Istanbul",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+03:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
-        "best_guess": 5.1,
+        "best_guess": 5.3,
         "range_80pct": [
-          3.6,
-          6.4
+          3.8,
+          6.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.6
+        "raw_ecmwf": 4.8
       },
       "low": {
         "best_guess": 3.7,
@@ -97,20 +97,20 @@
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.34,
+        "best_guess": 11.45,
         "range_80pct": [
-          8.16,
-          14.38
+          8.27,
+          14.49
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.26
+        "raw_ecmwf": 8.37
       },
       "humidity_mean": {
-        "best_guess": 88.9,
+        "best_guess": 89.1,
         "range_80pct": [
-          88.4,
-          99.4
+          88.6,
+          99.6
         ],
         "unit": "%",
         "past_errors_used": 60,
@@ -126,7 +126,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Ankara 2026-12-27: high 5.1°C (3.6–6.4), low 3.7°C (0.9–5.1), 97% chance of rain; max wind 11.34 kt, mean humidity 88.9%."
+      "summary": "Ankara 2026-12-27: high 5.3°C (3.8–6.6), low 3.7°C (0.9–5.1), 97% chance of rain; max wind 11.45 kt, mean humidity 89.1%."
     },
     "KATL": {
       "status": "ok",
@@ -136,12 +136,12 @@
       "time_zone": "America/New_York",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-05:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
-        "best_guess": 44.0,
+        "best_guess": 44.2,
         "range_80pct": [
-          40.8,
-          46.1
+          41.0,
+          46.2
         ],
         "unit": "°F",
         "past_errors_used": 60,
@@ -171,19 +171,19 @@
         "raw_ecmwf": 8.26
       },
       "humidity_mean": {
-        "best_guess": 80.1,
+        "best_guess": 80.3,
         "range_80pct": [
-          76.0,
-          87.8
+          76.2,
+          88.0
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 83.7
+        "raw_ecmwf": 83.9
       },
       "pressure_mean": {
         "best_guess": 1021.02,
         "range_80pct": [
-          1020.2,
+          1020.21,
           1021.51
         ],
         "unit": "hPa",
@@ -194,7 +194,7 @@
         "temperature": [],
         "weather": []
       },
-      "summary": "Atlanta 2026-12-27: high 44.0°F (40.8–46.1), low 39.1°F (35.7–40.3), 97% chance of rain; max wind 12.32 kt, mean humidity 80.1%."
+      "summary": "Atlanta 2026-12-27: high 44.2°F (41.0–46.2), low 39.1°F (35.7–40.3), 97% chance of rain; max wind 12.32 kt, mean humidity 80.3%."
     },
     "KAUS": {
       "status": "ok",
@@ -204,7 +204,7 @@
       "time_zone": "America/Chicago",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-06:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 62.2,
         "range_80pct": [
@@ -272,7 +272,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 2.1,
         "range_80pct": [
@@ -336,7 +336,7 @@
       "time_zone": "America/Argentina/Buenos_Aires",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-03:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 28.6,
         "range_80pct": [
@@ -400,7 +400,7 @@
       "time_zone": "Africa/Johannesburg",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+02:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 28.4,
         "range_80pct": [
@@ -464,7 +464,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 10.4,
         "range_80pct": [
@@ -528,7 +528,7 @@
       "time_zone": "America/Chicago",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-06:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 41.3,
         "range_80pct": [
@@ -590,7 +590,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 11.4,
         "range_80pct": [
@@ -654,7 +654,7 @@
       "time_zone": "America/Chicago",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-06:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 57.8,
         "range_80pct": [
@@ -722,7 +722,7 @@
       "time_zone": "America/Denver",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-07:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 50.5,
         "range_80pct": [
@@ -790,7 +790,7 @@
       "time_zone": "Asia/Dubai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+04:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 24.5,
         "range_80pct": [
@@ -854,7 +854,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 14.4,
         "range_80pct": [
@@ -918,7 +918,7 @@
       "time_zone": "Europe/Helsinki",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+02:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 6.7,
         "range_80pct": [
@@ -982,7 +982,7 @@
       "time_zone": "Asia/Karachi",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+05:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 14.0,
         "range_80pct": [
@@ -1046,7 +1046,7 @@
       "time_zone": "Europe/Istanbul",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+03:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 7.0,
         "range_80pct": [
@@ -1071,24 +1071,24 @@
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 19.03,
+        "best_guess": 19.35,
         "range_80pct": [
-          16.33,
-          22.14
+          16.66,
+          22.46
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.39
+        "raw_ecmwf": 11.72
       },
       "humidity_mean": {
-        "best_guess": 81.6,
+        "best_guess": 81.4,
         "range_80pct": [
-          77.1,
-          87.4
+          76.9,
+          87.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 82.9
+        "raw_ecmwf": 82.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1100,7 +1100,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Istanbul 2026-12-27: high 7.0°C (6.0–7.8), low 5.7°C (4.6–6.9), 97% chance of rain; max wind 19.03 kt, mean humidity 81.6%."
+      "summary": "Istanbul 2026-12-27: high 7.0°C (6.0–7.8), low 5.7°C (4.6–6.9), 97% chance of rain; max wind 19.35 kt, mean humidity 81.4%."
     },
     "OEJN": {
       "status": "ok",
@@ -1110,16 +1110,16 @@
       "time_zone": "Asia/Riyadh",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+03:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
-        "best_guess": 31.5,
+        "best_guess": 31.9,
         "range_80pct": [
-          30.4,
-          32.7
+          30.8,
+          33.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.7
+        "raw_ecmwf": 32.0
       },
       "low": {
         "best_guess": 25.0,
@@ -1145,14 +1145,14 @@
         "raw_ecmwf": 7.94
       },
       "humidity_mean": {
-        "best_guess": 64.9,
+        "best_guess": 64.7,
         "range_80pct": [
-          56.8,
-          70.4
+          56.7,
+          70.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 67.4
+        "raw_ecmwf": 67.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1164,7 +1164,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Jeddah 2026-12-27: high 31.5°C (30.4–32.7), low 25.0°C (23.8–26.0), under 1% chance of rain; max wind 9.21 kt, mean humidity 64.9%."
+      "summary": "Jeddah 2026-12-27: high 31.9°C (30.8–33.1), low 25.0°C (23.8–26.0), under 1% chance of rain; max wind 9.21 kt, mean humidity 64.7%."
     },
     "KLGA": {
       "status": "ok",
@@ -1174,7 +1174,7 @@
       "time_zone": "America/New_York",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-05:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 45.4,
         "range_80pct": [
@@ -1236,7 +1236,7 @@
       "time_zone": "Asia/Karachi",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+05:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 22.3,
         "range_80pct": [
@@ -1300,7 +1300,7 @@
       "time_zone": "Asia/Kuala_Lumpur",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 28.1,
         "range_80pct": [
@@ -1364,7 +1364,7 @@
       "time_zone": "Europe/London",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+00:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 12.4,
         "range_80pct": [
@@ -1428,7 +1428,7 @@
       "time_zone": "America/Los_Angeles",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-08:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 68.1,
         "range_80pct": [
@@ -1496,7 +1496,7 @@
       "time_zone": "Asia/Kolkata",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+05:30",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 21.3,
         "range_80pct": [
@@ -1560,7 +1560,7 @@
       "time_zone": "Europe/Madrid",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+01:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 14.7,
         "range_80pct": [
@@ -1624,7 +1624,7 @@
       "time_zone": "Asia/Manila",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 30.8,
         "range_80pct": [
@@ -1688,7 +1688,7 @@
       "time_zone": "America/Mexico_City",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-06:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 19.4,
         "range_80pct": [
@@ -1752,11 +1752,11 @@
       "time_zone": "America/New_York",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-05:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 79.0,
         "range_80pct": [
-          76.6,
+          76.7,
           80.1
         ],
         "unit": "°F",
@@ -1773,7 +1773,7 @@
         "past_errors_used": 60,
         "raw_ecmwf": 66.9
       },
-      "rain_chance": 0.4906,
+      "rain_chance": 0.4128,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
@@ -1787,14 +1787,14 @@
         "raw_ecmwf": 7.78
       },
       "humidity_mean": {
-        "best_guess": 80.1,
+        "best_guess": 80.2,
         "range_80pct": [
-          74.2,
-          81.9
+          74.3,
+          82.0
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 84.0
+        "raw_ecmwf": 84.1
       },
       "pressure_mean": {
         "best_guess": 1017.93,
@@ -1810,7 +1810,7 @@
         "temperature": [],
         "weather": []
       },
-      "summary": "Miami 2026-12-27: high 79.0°F (76.6–80.1), low 66.7°F (64.6–68.9), 49% chance of rain; max wind 11.32 kt, mean humidity 80.1%."
+      "summary": "Miami 2026-12-27: high 79.0°F (76.7–80.1), low 66.7°F (64.6–68.9), 41% chance of rain; max wind 11.32 kt, mean humidity 80.2%."
     },
     "LIMC": {
       "status": "ok",
@@ -1820,7 +1820,7 @@
       "time_zone": "Europe/Rome",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+01:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 12.3,
         "range_80pct": [
@@ -1884,7 +1884,7 @@
       "time_zone": "Europe/Moscow",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+03:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": -0.4,
         "range_80pct": [
@@ -1919,14 +1919,14 @@
         "raw_ecmwf": 5.67
       },
       "humidity_mean": {
-        "best_guess": 95.1,
+        "best_guess": 94.9,
         "range_80pct": [
-          89.3,
-          98.0
+          89.2,
+          97.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 94.0
+        "raw_ecmwf": 93.9
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1938,7 +1938,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Moscow 2026-12-27: high -0.4°C (-1.0–1.2), low -2.8°C (-4.0–-1.1), 29% chance of rain; max wind 9.11 kt, mean humidity 95.1%."
+      "summary": "Moscow 2026-12-27: high -0.4°C (-1.0–1.2), low -2.8°C (-4.0–-1.1), 29% chance of rain; max wind 9.11 kt, mean humidity 94.9%."
     },
     "EDDM": {
       "status": "ok",
@@ -1948,7 +1948,7 @@
       "time_zone": "Europe/Berlin",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+01:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 6.6,
         "range_80pct": [
@@ -2012,7 +2012,7 @@
       "time_zone": "America/Panama",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-05:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 33.3,
         "range_80pct": [
@@ -2076,7 +2076,7 @@
       "time_zone": "America/Los_Angeles",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-08:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 55.3,
         "range_80pct": [
@@ -2144,7 +2144,7 @@
       "time_zone": "America/Sao_Paulo",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-03:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 34.8,
         "range_80pct": [
@@ -2179,14 +2179,14 @@
         "raw_ecmwf": 7.07
       },
       "humidity_mean": {
-        "best_guess": 64.5,
+        "best_guess": 64.6,
         "range_80pct": [
           61.2,
           71.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 60.9
+        "raw_ecmwf": 61.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2198,7 +2198,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Sao Paulo 2026-12-27: high 34.8°C (32.6–36.8), low 23.6°C (22.6–25.1), 81% chance of rain; max wind 11.16 kt, mean humidity 64.5%."
+      "summary": "Sao Paulo 2026-12-27: high 34.8°C (32.6–36.8), low 23.6°C (22.6–25.1), 81% chance of rain; max wind 11.16 kt, mean humidity 64.6%."
     },
     "KSEA": {
       "status": "ok",
@@ -2208,7 +2208,7 @@
       "time_zone": "America/Los_Angeles",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-08:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 48.5,
         "range_80pct": [
@@ -2276,7 +2276,7 @@
       "time_zone": "Asia/Seoul",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+09:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 2.2,
         "range_80pct": [
@@ -2340,7 +2340,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 4.3,
         "range_80pct": [
@@ -2404,7 +2404,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 13.9,
         "range_80pct": [
@@ -2468,7 +2468,7 @@
       "time_zone": "Asia/Singapore",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 27.3,
         "range_80pct": [
@@ -2532,7 +2532,7 @@
       "time_zone": "Asia/Jerusalem",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+02:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 19.6,
         "range_80pct": [
@@ -2596,7 +2596,7 @@
       "time_zone": "Asia/Tokyo",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+09:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 6.9,
         "range_80pct": [
@@ -2660,22 +2660,22 @@
       "time_zone": "America/Toronto",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00-05:00",
-      "run_at_utc": "2026-12-26T23:59:43+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
-        "best_guess": 4.1,
+        "best_guess": 4.5,
         "range_80pct": [
-          2.9,
-          6.1
+          3.3,
+          6.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.2
+        "raw_ecmwf": 2.9
       },
       "low": {
-        "best_guess": 0.3,
+        "best_guess": 0.1,
         "range_80pct": [
-          -1.4,
-          1.7
+          -1.6,
+          1.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
@@ -2695,30 +2695,30 @@
         "raw_ecmwf": 7.24
       },
       "humidity_mean": {
-        "best_guess": 85.2,
+        "best_guess": 84.9,
         "range_80pct": [
-          80.4,
-          91.1
+          80.0,
+          90.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 91.0
+        "raw_ecmwf": 90.6
       },
       "pressure_mean": {
-        "best_guess": 1024.31,
+        "best_guess": 1024.32,
         "range_80pct": [
-          1023.05,
-          1025.03
+          1023.06,
+          1025.04
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1024.69
+        "raw_ecmwf": 1024.7
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Toronto 2026-12-27: high 4.1°C (2.9–6.1), low 0.3°C (-1.4–1.7), 65% chance of rain; max wind 11.6 kt, mean humidity 85.2%."
+      "summary": "Toronto 2026-12-27: high 4.5°C (3.3–6.6), low 0.1°C (-1.6–1.5), 65% chance of rain; max wind 11.6 kt, mean humidity 84.9%."
     },
     "EPWA": {
       "status": "ok",
@@ -2728,7 +2728,7 @@
       "time_zone": "Europe/Warsaw",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+01:00",
-      "run_at_utc": "2026-12-26T20:24:54+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 5.2,
         "range_80pct": [
@@ -2792,7 +2792,7 @@
       "time_zone": "Pacific/Auckland",
       "predicting_date": "2026-12-28",
       "input_cutoff_local": "2026-12-27T18:00:00+13:00",
-      "run_at_utc": "2026-12-27T06:29:30+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 21.4,
         "range_80pct": [
@@ -2817,24 +2817,24 @@
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 25.9,
+        "best_guess": 26.06,
         "range_80pct": [
-          23.0,
-          28.13
+          23.16,
+          28.29
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 20.68
+        "raw_ecmwf": 20.41
       },
       "humidity_mean": {
         "best_guess": 68.9,
         "range_80pct": [
-          64.7,
-          73.4
+          64.8,
+          73.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 76.8
+        "raw_ecmwf": 77.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2846,7 +2846,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Wellington 2026-12-28: high 21.4°C (20.5–23.2), low 16.5°C (15.3–17.2), 7% chance of rain; max wind 25.9 kt, mean humidity 68.9%."
+      "summary": "Wellington 2026-12-28: high 21.4°C (20.5–23.2), low 16.5°C (15.3–17.2), 7% chance of rain; max wind 26.06 kt, mean humidity 68.9%."
     },
     "ZHHH": {
       "status": "ok",
@@ -2856,7 +2856,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 7.1,
         "range_80pct": [
@@ -2920,7 +2920,7 @@
       "time_zone": "Asia/Shanghai",
       "predicting_date": "2026-12-27",
       "input_cutoff_local": "2026-12-26T18:00:00+08:00",
-      "run_at_utc": "2026-12-26T15:53:06+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
       "high": {
         "best_guess": 8.5,
         "range_80pct": [
@@ -2975,8 +2975,3652 @@
         ]
       },
       "summary": "Zhengzhou 2026-12-27: high 8.5°C (6.4–9.8), low -3.0°C (-5.4–-1.0), 9% chance of rain; max wind 16.58 kt, mean humidity 27.6%."
+    },
+    "DIAP": {
+      "status": "ok",
+      "airport": "DIAP",
+      "city": "Abidjan",
+      "country": "Côte d'Ivoire",
+      "time_zone": "Africa/Abidjan",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 32.0,
+        "range_80pct": [
+          31.1,
+          33.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 30.3
+      },
+      "low": {
+        "best_guess": 28.1,
+        "range_80pct": [
+          26.1,
+          29.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 26.8
+      },
+      "rain_chance": 0.0934,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.37,
+        "range_80pct": [
+          10.4,
+          13.66
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.56
+      },
+      "humidity_mean": {
+        "best_guess": 83.2,
+        "range_80pct": [
+          80.7,
+          86.0
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 81.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Abidjan 2026-12-27: high 32.0°C (31.1–33.0), low 28.1°C (26.1–29.5), 9% chance of rain; max wind 12.37 kt, mean humidity 83.2%."
+    },
+    "YPAD": {
+      "status": "ok",
+      "airport": "YPAD",
+      "city": "Adelaide",
+      "country": "Australia",
+      "time_zone": "Australia/Adelaide",
+      "predicting_date": "2026-12-28",
+      "input_cutoff_local": "2026-12-27T18:00:00+10:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 35.1,
+        "range_80pct": [
+          33.2,
+          36.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 29.8
+      },
+      "low": {
+        "best_guess": 14.1,
+        "range_80pct": [
+          11.7,
+          15.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 18.2
+      },
+      "rain_chance": 0.0296,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.55,
+        "range_80pct": [
+          8.14,
+          14.27
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.48
+      },
+      "humidity_mean": {
+        "best_guess": 52.0,
+        "range_80pct": [
+          48.6,
+          58.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 59.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Adelaide 2026-12-28: high 35.1°C (33.2–36.6), low 14.1°C (11.7–15.5), 3% chance of rain; max wind 10.55 kt, mean humidity 52.0%."
+    },
+    "DAAG": {
+      "status": "ok",
+      "airport": "DAAG",
+      "city": "Algiers",
+      "country": "Algeria",
+      "time_zone": "Africa/Algiers",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 18.5,
+        "range_80pct": [
+          17.4,
+          19.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 17.0
+      },
+      "low": {
+        "best_guess": 6.6,
+        "range_80pct": [
+          4.4,
+          7.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.6
+      },
+      "rain_chance": 0.0127,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 8.87,
+        "range_80pct": [
+          6.16,
+          10.7
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.67
+      },
+      "humidity_mean": {
+        "best_guess": 73.4,
+        "range_80pct": [
+          67.4,
+          78.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 73.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Algiers 2026-12-27: high 18.5°C (17.4–19.9), low 6.6°C (4.4–7.7), 1% chance of rain; max wind 8.87 kt, mean humidity 73.4%."
+    },
+    "OJAI": {
+      "status": "ok",
+      "airport": "OJAI",
+      "city": "Amman",
+      "country": "Jordan",
+      "time_zone": "Asia/Amman",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 18.3,
+        "range_80pct": [
+          17.3,
+          19.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 51,
+        "raw_ecmwf": 17.7
+      },
+      "low": {
+        "best_guess": 7.9,
+        "range_80pct": [
+          5.8,
+          9.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 51,
+        "raw_ecmwf": 8.4
+      },
+      "rain_chance": 0.0257,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 8.42,
+        "range_80pct": [
+          4.21,
+          9.93
+        ],
+        "unit": "kt",
+        "past_errors_used": 51,
+        "raw_ecmwf": 5.67
+      },
+      "humidity_mean": {
+        "best_guess": 77.8,
+        "range_80pct": [
+          72.1,
+          83.0
+        ],
+        "unit": "%",
+        "past_errors_used": 51,
+        "raw_ecmwf": 81.0
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Amman 2026-12-27: high 18.3°C (17.3–19.8), low 7.9°C (5.8–9.1), 3% chance of rain; max wind 8.42 kt, mean humidity 77.8%."
+    },
+    "SGAS": {
+      "status": "ok",
+      "airport": "SGAS",
+      "city": "Asuncion",
+      "country": "Paraguay",
+      "time_zone": "America/Asuncion",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 33.7,
+        "range_80pct": [
+          29.6,
+          35.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 58,
+        "raw_ecmwf": 32.9
+      },
+      "low": {
+        "best_guess": 24.1,
+        "range_80pct": [
+          22.3,
+          26.2
+        ],
+        "unit": "°C",
+        "past_errors_used": 58,
+        "raw_ecmwf": 24.1
+      },
+      "rain_chance": 0.9284,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 14.28,
+        "range_80pct": [
+          11.47,
+          22.52
+        ],
+        "unit": "kt",
+        "past_errors_used": 59,
+        "raw_ecmwf": 8.75
+      },
+      "humidity_mean": {
+        "best_guess": 85.0,
+        "range_80pct": [
+          76.1,
+          89.0
+        ],
+        "unit": "%",
+        "past_errors_used": 58,
+        "raw_ecmwf": 86.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Asuncion 2026-12-27: high 33.7°C (29.6–35.8), low 24.1°C (22.3–26.2), 93% chance of rain; max wind 14.28 kt, mean humidity 85.0%."
+    },
+    "LGAV": {
+      "status": "ok",
+      "airport": "LGAV",
+      "city": "Athens",
+      "country": "Greece",
+      "time_zone": "Europe/Athens",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+02:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 11.0,
+        "range_80pct": [
+          9.6,
+          12.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.9
+      },
+      "low": {
+        "best_guess": 7.4,
+        "range_80pct": [
+          5.9,
+          10.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.1
+      },
+      "rain_chance": 0.8583,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 24.3,
+        "range_80pct": [
+          21.85,
+          28.21
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 21.54
+      },
+      "humidity_mean": {
+        "best_guess": 71.0,
+        "range_80pct": [
+          63.4,
+          75.7
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 79.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Athens 2026-12-27: high 11.0°C (9.6–12.0), low 7.4°C (5.9–10.0), 86% chance of rain; max wind 24.3 kt, mean humidity 71.0%."
+    },
+    "ORBI": {
+      "status": "ok",
+      "airport": "ORBI",
+      "city": "Baghdad",
+      "country": "Iraq",
+      "time_zone": "Asia/Baghdad",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 20.4,
+        "range_80pct": [
+          19.0,
+          22.2
+        ],
+        "unit": "°C",
+        "past_errors_used": 52,
+        "raw_ecmwf": 20.7
+      },
+      "low": {
+        "best_guess": 8.8,
+        "range_80pct": [
+          7.7,
+          11.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 52,
+        "raw_ecmwf": 10.5
+      },
+      "rain_chance": 0.0426,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 19.46,
+        "range_80pct": [
+          17.72,
+          21.13
+        ],
+        "unit": "kt",
+        "past_errors_used": 52,
+        "raw_ecmwf": 12.47
+      },
+      "humidity_mean": {
+        "best_guess": 61.1,
+        "range_80pct": [
+          52.5,
+          65.8
+        ],
+        "unit": "%",
+        "past_errors_used": 52,
+        "raw_ecmwf": 61.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Baghdad 2026-12-27: high 20.4°C (19.0–22.2), low 8.8°C (7.7–11.4), 4% chance of rain; max wind 19.46 kt, mean humidity 61.1%."
+    },
+    "LEBL": {
+      "status": "ok",
+      "airport": "LEBL",
+      "city": "Barcelona",
+      "country": "Spain",
+      "time_zone": "Europe/Madrid",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 14.6,
+        "range_80pct": [
+          14.0,
+          16.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 14.3
+      },
+      "low": {
+        "best_guess": 7.5,
+        "range_80pct": [
+          6.0,
+          8.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.5
+      },
+      "rain_chance": 0.0338,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 13.09,
+        "range_80pct": [
+          10.7,
+          17.47
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.32
+      },
+      "humidity_mean": {
+        "best_guess": 72.9,
+        "range_80pct": [
+          64.0,
+          74.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 75.3
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Barcelona 2026-12-27: high 14.6°C (14.0–16.5), low 7.5°C (6.0–8.7), 3% chance of rain; max wind 13.09 kt, mean humidity 72.9%."
+    },
+    "SBCF": {
+      "status": "ok",
+      "airport": "SBCF",
+      "city": "Belo Horizonte",
+      "country": "Brazil",
+      "time_zone": "America/Sao_Paulo",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 34.7,
+        "range_80pct": [
+          32.9,
+          36.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 34.7
+      },
+      "low": {
+        "best_guess": 22.5,
+        "range_80pct": [
+          20.8,
+          23.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 22.7
+      },
+      "rain_chance": 0.0821,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 9.32,
+        "range_80pct": [
+          6.76,
+          18.3
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.56
+      },
+      "humidity_mean": {
+        "best_guess": 46.1,
+        "range_80pct": [
+          41.6,
+          53.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 44.3
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Belo Horizonte 2026-12-27: high 34.7°C (32.9–36.5), low 22.5°C (20.8–23.1), 8% chance of rain; max wind 9.32 kt, mean humidity 46.1%."
+    },
+    "VOBL": {
+      "status": "ok",
+      "airport": "VOBL",
+      "city": "Bengaluru",
+      "country": "India",
+      "time_zone": "Asia/Kolkata",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 26.5,
+        "range_80pct": [
+          25.4,
+          28.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 26.5
+      },
+      "low": {
+        "best_guess": 17.3,
+        "range_80pct": [
+          15.4,
+          17.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 16.5
+      },
+      "rain_chance": 0.1035,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.41,
+        "range_80pct": [
+          9.19,
+          12.74
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.4
+      },
+      "humidity_mean": {
+        "best_guess": 72.6,
+        "range_80pct": [
+          64.8,
+          72.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 71.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Bengaluru 2026-12-27: high 26.5°C (25.4–28.0), low 17.3°C (15.4–17.7), 10% chance of rain; max wind 10.41 kt, mean humidity 72.6%."
+    },
+    "EDDB": {
+      "status": "ok",
+      "airport": "EDDB",
+      "city": "Berlin",
+      "country": "Germany",
+      "time_zone": "Europe/Berlin",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 8.2,
+        "range_80pct": [
+          6.3,
+          9.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.7
+      },
+      "low": {
+        "best_guess": 4.0,
+        "range_80pct": [
+          2.3,
+          6.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.4
+      },
+      "rain_chance": 0.7422,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 17.04,
+        "range_80pct": [
+          14.81,
+          18.84
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.5
+      },
+      "humidity_mean": {
+        "best_guess": 83.8,
+        "range_80pct": [
+          78.6,
+          87.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 83.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Berlin 2026-12-27: high 8.2°C (6.3–9.4), low 4.0°C (2.3–6.4), 74% chance of rain; max wind 17.04 kt, mean humidity 83.8%."
+    },
+    "SKBO": {
+      "status": "ok",
+      "airport": "SKBO",
+      "city": "Bogota",
+      "country": "Colombia",
+      "time_zone": "America/Bogota",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 20.2,
+        "range_80pct": [
+          18.8,
+          21.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 19.6
+      },
+      "low": {
+        "best_guess": 12.9,
+        "range_80pct": [
+          9.6,
+          13.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 13.3
+      },
+      "rain_chance": 0.6993,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.43,
+        "range_80pct": [
+          9.56,
+          14.45
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.78
+      },
+      "humidity_mean": {
+        "best_guess": 85.9,
+        "range_80pct": [
+          80.1,
+          88.4
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 88.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Bogota 2026-12-27: high 20.2°C (18.8–21.7), low 12.9°C (9.6–13.9), 70% chance of rain; max wind 12.43 kt, mean humidity 85.9%."
+    },
+    "SBBR": {
+      "status": "ok",
+      "airport": "SBBR",
+      "city": "Brasilia",
+      "country": "Brazil",
+      "time_zone": "America/Sao_Paulo",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 33.1,
+        "range_80pct": [
+          31.3,
+          34.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 33.6
+      },
+      "low": {
+        "best_guess": 19.1,
+        "range_80pct": [
+          18.2,
+          20.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 20.2
+      },
+      "rain_chance": 0.0378,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.58,
+        "range_80pct": [
+          9.04,
+          15.95
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.18
+      },
+      "humidity_mean": {
+        "best_guess": 54.8,
+        "range_80pct": [
+          46.1,
+          61.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 48.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Brasilia 2026-12-27: high 33.1°C (31.3–34.5), low 19.1°C (18.2–20.4), 4% chance of rain; max wind 10.58 kt, mean humidity 54.8%."
+    },
+    "YBBN": {
+      "status": "ok",
+      "airport": "YBBN",
+      "city": "Brisbane",
+      "country": "Australia",
+      "time_zone": "Australia/Brisbane",
+      "predicting_date": "2026-12-28",
+      "input_cutoff_local": "2026-12-27T18:00:00+10:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 29.5,
+        "range_80pct": [
+          28.4,
+          30.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 30.2
+      },
+      "low": {
+        "best_guess": 24.3,
+        "range_80pct": [
+          23.3,
+          26.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 23.5
+      },
+      "rain_chance": 0.8895,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 15.01,
+        "range_80pct": [
+          11.9,
+          19.47
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.69
+      },
+      "humidity_mean": {
+        "best_guess": 84.7,
+        "range_80pct": [
+          80.7,
+          89.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 83.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Brisbane 2026-12-28: high 29.5°C (28.4–30.7), low 24.3°C (23.3–26.3), 89% chance of rain; max wind 15.01 kt, mean humidity 84.7%."
+    },
+    "LROP": {
+      "status": "ok",
+      "airport": "LROP",
+      "city": "Bucharest",
+      "country": "Romania",
+      "time_zone": "Europe/Bucharest",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+02:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 4.1,
+        "range_80pct": [
+          2.2,
+          6.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.7
+      },
+      "low": {
+        "best_guess": 3.2,
+        "range_80pct": [
+          1.5,
+          4.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.8
+      },
+      "rain_chance": 0.963,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 9.59,
+        "range_80pct": [
+          6.73,
+          12.6
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.7
+      },
+      "humidity_mean": {
+        "best_guess": 100,
+        "range_80pct": [
+          96.9,
+          100
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 94.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Bucharest 2026-12-27: high 4.1°C (2.2–6.6), low 3.2°C (1.5–4.7), 96% chance of rain; max wind 9.59 kt, mean humidity 100%."
+    },
+    "LHBP": {
+      "status": "ok",
+      "airport": "LHBP",
+      "city": "Budapest",
+      "country": "Hungary",
+      "time_zone": "Europe/Budapest",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 1.5,
+        "range_80pct": [
+          -1.1,
+          2.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1.2
+      },
+      "low": {
+        "best_guess": -2.2,
+        "range_80pct": [
+          -4.4,
+          0.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -1.6
+      },
+      "rain_chance": 0.5601,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 4.91,
+        "range_80pct": [
+          1.88,
+          8.57
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.38
+      },
+      "humidity_mean": {
+        "best_guess": 98.0,
+        "range_80pct": [
+          92.6,
+          100
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 98.7
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Budapest 2026-12-27: high 1.5°C (-1.1–2.9), low -2.2°C (-4.4–0.5), 56% chance of rain; max wind 4.91 kt, mean humidity 98.0%."
+    },
+    "HECA": {
+      "status": "ok",
+      "airport": "HECA",
+      "city": "Cairo",
+      "country": "Egypt",
+      "time_zone": "Africa/Cairo",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+02:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 19.8,
+        "range_80pct": [
+          18.9,
+          20.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 55,
+        "raw_ecmwf": 18.3
+      },
+      "low": {
+        "best_guess": 11.6,
+        "range_80pct": [
+          9.5,
+          12.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 55,
+        "raw_ecmwf": 10.9
+      },
+      "rain_chance": 0.0336,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 16.88,
+        "range_80pct": [
+          14.49,
+          19.11
+        ],
+        "unit": "kt",
+        "past_errors_used": 55,
+        "raw_ecmwf": 15.82
+      },
+      "humidity_mean": {
+        "best_guess": 46.7,
+        "range_80pct": [
+          39.1,
+          53.2
+        ],
+        "unit": "%",
+        "past_errors_used": 55,
+        "raw_ecmwf": 55.3
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Cairo 2026-12-27: high 19.8°C (18.9–20.6), low 11.6°C (9.5–12.8), 3% chance of rain; max wind 16.88 kt, mean humidity 46.7%."
+    },
+    "CYYC": {
+      "status": "ok",
+      "airport": "CYYC",
+      "city": "Calgary",
+      "country": "Canada",
+      "time_zone": "America/Edmonton",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-06:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 4.3,
+        "range_80pct": [
+          2.8,
+          7.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 0.1
+      },
+      "low": {
+        "best_guess": -10.0,
+        "range_80pct": [
+          -10.6,
+          -6.2
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -11.3
+      },
+      "rain_chance": 0.0031,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 20.6,
+        "range_80pct": [
+          16.15,
+          23.74
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 12.58
+      },
+      "humidity_mean": {
+        "best_guess": 53.6,
+        "range_80pct": [
+          40.7,
+          60.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 68.6
+      },
+      "pressure_mean": {
+        "best_guess": 1016.25,
+        "range_80pct": [
+          1014.34,
+          1017.21
+        ],
+        "unit": "hPa",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1014.95
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": []
+      },
+      "summary": "Calgary 2026-12-27: high 4.3°C (2.8–7.0), low -10.0°C (-10.6–-6.2), under 1% chance of rain; max wind 20.6 kt, mean humidity 53.6%."
+    },
+    "GMMN": {
+      "status": "ok",
+      "airport": "GMMN",
+      "city": "Casablanca",
+      "country": "Morocco",
+      "time_zone": "Africa/Casablanca",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 19.8,
+        "range_80pct": [
+          18.6,
+          21.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 19.8
+      },
+      "low": {
+        "best_guess": 5.4,
+        "range_80pct": [
+          3.1,
+          6.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.4
+      },
+      "rain_chance": 0.0071,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.14,
+        "range_80pct": [
+          9.6,
+          12.98
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.8
+      },
+      "humidity_mean": {
+        "best_guess": 79.7,
+        "range_80pct": [
+          76.7,
+          85.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 78.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Casablanca 2026-12-27: high 19.8°C (18.6–21.3), low 5.4°C (3.1–6.1), 1% chance of rain; max wind 11.14 kt, mean humidity 79.7%."
+    },
+    "VOMM": {
+      "status": "ok",
+      "airport": "VOMM",
+      "city": "Chennai",
+      "country": "India",
+      "time_zone": "Asia/Kolkata",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 31.2,
+        "range_80pct": [
+          29.7,
+          32.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 30.0
+      },
+      "low": {
+        "best_guess": 24.7,
+        "range_80pct": [
+          23.4,
+          25.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 24.3
+      },
+      "rain_chance": 0.1371,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.83,
+        "range_80pct": [
+          8.23,
+          12.35
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.72
+      },
+      "humidity_mean": {
+        "best_guess": 75.4,
+        "range_80pct": [
+          75.4,
+          81.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 60.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Chennai 2026-12-27: high 31.2°C (29.7–32.0), low 24.7°C (23.4–25.1), 14% chance of rain; max wind 10.83 kt, mean humidity 75.4%."
+    },
+    "VCBI": {
+      "status": "ok",
+      "airport": "VCBI",
+      "city": "Colombo",
+      "country": "Sri Lanka",
+      "time_zone": "Asia/Colombo",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 31.7,
+        "range_80pct": [
+          30.3,
+          32.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 58,
+        "raw_ecmwf": 30.5
+      },
+      "low": {
+        "best_guess": 24.7,
+        "range_80pct": [
+          23.7,
+          24.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 58,
+        "raw_ecmwf": 23.3
+      },
+      "rain_chance": 0.0756,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.9,
+        "range_80pct": [
+          10.2,
+          15.02
+        ],
+        "unit": "kt",
+        "past_errors_used": 58,
+        "raw_ecmwf": 9.94
+      },
+      "humidity_mean": {
+        "best_guess": 83.4,
+        "range_80pct": [
+          77.4,
+          84.9
+        ],
+        "unit": "%",
+        "past_errors_used": 58,
+        "raw_ecmwf": 83.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Colombo 2026-12-27: high 31.7°C (30.3–32.9), low 24.7°C (23.7–24.9), 8% chance of rain; max wind 11.9 kt, mean humidity 83.4%."
+    },
+    "SACO": {
+      "status": "ok",
+      "airport": "SACO",
+      "city": "Cordoba",
+      "country": "Argentina",
+      "time_zone": "America/Argentina/Cordoba",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 25.9,
+        "range_80pct": [
+          24.1,
+          27.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.7
+      },
+      "low": {
+        "best_guess": 14.5,
+        "range_80pct": [
+          13.0,
+          16.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 15.8
+      },
+      "rain_chance": 0.0234,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.83,
+        "range_80pct": [
+          8.32,
+          17.11
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.16
+      },
+      "humidity_mean": {
+        "best_guess": 62.2,
+        "range_80pct": [
+          53.5,
+          68.0
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 61.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Cordoba 2026-12-27: high 25.9°C (24.1–27.7), low 14.5°C (13.0–16.0), 2% chance of rain; max wind 10.83 kt, mean humidity 62.2%."
+    },
+    "GOBD": {
+      "status": "ok",
+      "airport": "GOBD",
+      "city": "Dakar",
+      "country": "Senegal",
+      "time_zone": "Africa/Dakar",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 31.4,
+        "range_80pct": [
+          29.7,
+          33.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 29.6
+      },
+      "low": {
+        "best_guess": 19.4,
+        "range_80pct": [
+          18.1,
+          20.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 18.5
+      },
+      "rain_chance": 0.006,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 14.88,
+        "range_80pct": [
+          12.3,
+          17.55
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.96
+      },
+      "humidity_mean": {
+        "best_guess": 32.3,
+        "range_80pct": [
+          22.1,
+          41.0
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 31.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Dakar 2026-12-27: high 31.4°C (29.7–33.6), low 19.4°C (18.1–20.6), 1% chance of rain; max wind 14.88 kt, mean humidity 32.3%."
+    },
+    "OEDF": {
+      "status": "ok",
+      "airport": "OEDF",
+      "city": "Dammam",
+      "country": "Saudi Arabia",
+      "time_zone": "Asia/Riyadh",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 24.3,
+        "range_80pct": [
+          23.1,
+          26.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 22.6
+      },
+      "low": {
+        "best_guess": 11.4,
+        "range_80pct": [
+          10.2,
+          12.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.8
+      },
+      "rain_chance": 0.0129,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.29,
+        "range_80pct": [
+          10.29,
+          14.3
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.56
+      },
+      "humidity_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying humidity model for this airport."
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Dammam 2026-12-27: high 24.3°C (23.1–26.4), low 11.4°C (10.2–12.9), 1% chance of rain; max wind 10.29 kt, mean humidity N/A."
+    },
+    "VIDP": {
+      "status": "ok",
+      "airport": "VIDP",
+      "city": "Delhi",
+      "country": "India",
+      "time_zone": "Asia/Kolkata",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 22.1,
+        "range_80pct": [
+          20.7,
+          23.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 21.8
+      },
+      "low": {
+        "best_guess": 16.9,
+        "range_80pct": [
+          15.4,
+          17.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 16.1
+      },
+      "rain_chance": 0.9215,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 7.8,
+        "range_80pct": [
+          7.44,
+          10.92
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.24
+      },
+      "humidity_mean": {
+        "best_guess": 86.2,
+        "range_80pct": [
+          79.1,
+          90.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 89.3
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Delhi 2026-12-27: high 22.1°C (20.7–23.1), low 16.9°C (15.4–17.5), 92% chance of rain; max wind 7.8 kt, mean humidity 86.2%."
+    },
+    "VGHS": {
+      "status": "ok",
+      "airport": "VGHS",
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "time_zone": "Asia/Dhaka",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+06:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 24.8,
+        "range_80pct": [
+          23.9,
+          27.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.7
+      },
+      "low": {
+        "best_guess": 16.8,
+        "range_80pct": [
+          15.4,
+          17.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 15.6
+      },
+      "rain_chance": 0.0246,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.0,
+        "range_80pct": [
+          4.19,
+          8.37
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.7
+      },
+      "humidity_mean": {
+        "best_guess": 76.5,
+        "range_80pct": [
+          67.9,
+          80.7
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 81.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Dhaka 2026-12-27: high 24.8°C (23.9–27.4), low 16.8°C (15.4–17.3), 2% chance of rain; max wind 6.0 kt, mean humidity 76.5%."
+    },
+    "OTHH": {
+      "status": "ok",
+      "airport": "OTHH",
+      "city": "Doha",
+      "country": "Qatar",
+      "time_zone": "Asia/Qatar",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 22.7,
+        "range_80pct": [
+          21.8,
+          24.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 22.9
+      },
+      "low": {
+        "best_guess": 16.6,
+        "range_80pct": [
+          14.9,
+          17.2
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 14.2
+      },
+      "rain_chance": 0.0041,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.29,
+        "range_80pct": [
+          8.22,
+          13.09
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.83
+      },
+      "humidity_mean": {
+        "best_guess": 53.6,
+        "range_80pct": [
+          48.6,
+          56.7
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 55.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Doha 2026-12-27: high 22.7°C (21.8–24.0), low 16.6°C (14.9–17.2), under 1% chance of rain; max wind 11.29 kt, mean humidity 53.6%."
+    },
+    "CYEG": {
+      "status": "ok",
+      "airport": "CYEG",
+      "city": "Edmonton",
+      "country": "Canada",
+      "time_zone": "America/Edmonton",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-06:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 1.0,
+        "range_80pct": [
+          -1.8,
+          3.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 0.8
+      },
+      "low": {
+        "best_guess": -7.8,
+        "range_80pct": [
+          -10.5,
+          -5.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -5.3
+      },
+      "rain_chance": 0.0806,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.11,
+        "range_80pct": [
+          8.4,
+          14.58
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.37
+      },
+      "humidity_mean": {
+        "best_guess": 67.9,
+        "range_80pct": [
+          64.0,
+          77.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 66.9
+      },
+      "pressure_mean": {
+        "best_guess": 1012.49,
+        "range_80pct": [
+          1011.33,
+          1013.72
+        ],
+        "unit": "hPa",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1012.41
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": []
+      },
+      "summary": "Edmonton 2026-12-27: high 1.0°C (-1.8–3.0), low -7.8°C (-10.5–-5.7), 8% chance of rain; max wind 11.11 kt, mean humidity 67.9%."
+    },
+    "SBFZ": {
+      "status": "ok",
+      "airport": "SBFZ",
+      "city": "Fortaleza",
+      "country": "Brazil",
+      "time_zone": "America/Fortaleza",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 31.9,
+        "range_80pct": [
+          31.8,
+          33.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 30.7
+      },
+      "low": {
+        "best_guess": 25.9,
+        "range_80pct": [
+          25.1,
+          26.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 24.6
+      },
+      "rain_chance": 0.3345,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 15.69,
+        "range_80pct": [
+          14.22,
+          17.69
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.37
+      },
+      "humidity_mean": {
+        "best_guess": 73.3,
+        "range_80pct": [
+          71.6,
+          75.7
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 75.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Fortaleza 2026-12-27: high 31.9°C (31.8–33.0), low 25.9°C (25.1–26.3), 33% chance of rain; max wind 15.69 kt, mean humidity 73.3%."
+    },
+    "SEGU": {
+      "status": "ok",
+      "airport": "SEGU",
+      "city": "Guayaquil",
+      "country": "Ecuador",
+      "time_zone": "America/Guayaquil",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 33.5,
+        "range_80pct": [
+          31.3,
+          34.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 32.7
+      },
+      "low": {
+        "best_guess": 26.3,
+        "range_80pct": [
+          25.9,
+          28.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.3
+      },
+      "rain_chance": 0.4487,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.24,
+        "range_80pct": [
+          8.03,
+          12.46
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.24
+      },
+      "humidity_mean": {
+        "best_guess": 82.5,
+        "range_80pct": [
+          76.6,
+          83.9
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 86.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Guayaquil 2026-12-27: high 33.5°C (31.3–34.5), low 26.3°C (25.9–28.0), 45% chance of rain; max wind 10.24 kt, mean humidity 82.5%."
+    },
+    "EDDH": {
+      "status": "ok",
+      "airport": "EDDH",
+      "city": "Hamburg",
+      "country": "Germany",
+      "time_zone": "Europe/Berlin",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 8.7,
+        "range_80pct": [
+          7.4,
+          9.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.0
+      },
+      "low": {
+        "best_guess": 4.9,
+        "range_80pct": [
+          3.9,
+          7.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.7
+      },
+      "rain_chance": 0.9884,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 17.53,
+        "range_80pct": [
+          15.25,
+          19.49
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 15.01
+      },
+      "humidity_mean": {
+        "best_guess": 86.5,
+        "range_80pct": [
+          82.7,
+          88.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 87.2
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Hamburg 2026-12-27: high 8.7°C (7.4–9.6), low 4.9°C (3.9–7.0), 99% chance of rain; max wind 17.53 kt, mean humidity 86.5%."
+    },
+    "LTBJ": {
+      "status": "ok",
+      "airport": "LTBJ",
+      "city": "Izmir",
+      "country": "Türkiye",
+      "time_zone": "Europe/Istanbul",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 9.3,
+        "range_80pct": [
+          8.0,
+          11.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.2
+      },
+      "low": {
+        "best_guess": 7.3,
+        "range_80pct": [
+          5.7,
+          9.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.0
+      },
+      "rain_chance": 0.9929,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.05,
+        "range_80pct": [
+          7.3,
+          16.07
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.45
+      },
+      "humidity_mean": {
+        "best_guess": 90.7,
+        "range_80pct": [
+          86.3,
+          97.0
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 91.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Izmir 2026-12-27: high 9.3°C (8.0–11.0), low 7.3°C (5.7–9.1), 99% chance of rain; max wind 12.05 kt, mean humidity 90.7%."
+    },
+    "VNKT": {
+      "status": "ok",
+      "airport": "VNKT",
+      "city": "Kathmandu",
+      "country": "Nepal",
+      "time_zone": "Asia/Kathmandu",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:45",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 20.4,
+        "range_80pct": [
+          19.1,
+          21.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 18.8
+      },
+      "low": {
+        "best_guess": 12.3,
+        "range_80pct": [
+          8.9,
+          13.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 12.8
+      },
+      "rain_chance": 0.0078,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 6.7,
+        "range_80pct": [
+          5.14,
+          9.22
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.0
+      },
+      "humidity_mean": {
+        "best_guess": 66.8,
+        "range_80pct": [
+          60.6,
+          74.0
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 56.1
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Kathmandu 2026-12-27: high 20.4°C (19.1–21.3), low 12.3°C (8.9–13.9), 1% chance of rain; max wind 6.7 kt, mean humidity 66.8%."
+    },
+    "VECC": {
+      "status": "ok",
+      "airport": "VECC",
+      "city": "Kolkata",
+      "country": "India",
+      "time_zone": "Asia/Kolkata",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 26.4,
+        "range_80pct": [
+          25.4,
+          27.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.6
+      },
+      "low": {
+        "best_guess": 16.7,
+        "range_80pct": [
+          15.4,
+          17.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 14.1
+      },
+      "rain_chance": 0.0411,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 7.33,
+        "range_80pct": [
+          4.9,
+          8.53
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.75
+      },
+      "humidity_mean": {
+        "best_guess": 77.1,
+        "range_80pct": [
+          72.7,
+          82.3
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 84.1
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Kolkata 2026-12-27: high 26.4°C (25.4–27.8), low 16.7°C (15.4–17.3), 4% chance of rain; max wind 7.33 kt, mean humidity 77.1%."
+    },
+    "SLLP": {
+      "status": "ok",
+      "airport": "SLLP",
+      "city": "La Paz",
+      "country": "Bolivia",
+      "time_zone": "America/La_Paz",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-04:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 16.4,
+        "range_80pct": [
+          14.6,
+          17.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 16.4
+      },
+      "low": {
+        "best_guess": 6.2,
+        "range_80pct": [
+          4.9,
+          8.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.9
+      },
+      "rain_chance": 0.4836,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.67,
+        "range_80pct": [
+          10.76,
+          17.12
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.72
+      },
+      "humidity_mean": {
+        "best_guess": 70.3,
+        "range_80pct": [
+          61.2,
+          78.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 67.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "La Paz 2026-12-27: high 16.4°C (14.6–17.8), low 6.2°C (4.9–8.7), 48% chance of rain; max wind 12.67 kt, mean humidity 70.3%."
+    },
+    "OPLA": {
+      "status": "ok",
+      "airport": "OPLA",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "time_zone": "Asia/Karachi",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 17.7,
+        "range_80pct": [
+          15.8,
+          18.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 58,
+        "raw_ecmwf": 17.6
+      },
+      "low": {
+        "best_guess": 9.0,
+        "range_80pct": [
+          6.5,
+          9.2
+        ],
+        "unit": "°C",
+        "past_errors_used": 58,
+        "raw_ecmwf": 8.8
+      },
+      "rain_chance": 0.0319,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 7.84,
+        "range_80pct": [
+          4.15,
+          8.68
+        ],
+        "unit": "kt",
+        "past_errors_used": 58,
+        "raw_ecmwf": 4.32
+      },
+      "humidity_mean": {
+        "best_guess": 74.9,
+        "range_80pct": [
+          72.9,
+          84.3
+        ],
+        "unit": "%",
+        "past_errors_used": 58,
+        "raw_ecmwf": 78.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Lahore 2026-12-27: high 17.7°C (15.8–18.6), low 9.0°C (6.5–9.2), 3% chance of rain; max wind 7.84 kt, mean humidity 74.9%."
+    },
+    "LPPT": {
+      "status": "ok",
+      "airport": "LPPT",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "time_zone": "Europe/Lisbon",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 15.7,
+        "range_80pct": [
+          14.3,
+          16.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 15.2
+      },
+      "low": {
+        "best_guess": 10.1,
+        "range_80pct": [
+          7.4,
+          10.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.8
+      },
+      "rain_chance": 0.057,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 16.05,
+        "range_80pct": [
+          12.94,
+          18.81
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.93
+      },
+      "humidity_mean": {
+        "best_guess": 89.5,
+        "range_80pct": [
+          85.9,
+          96.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 87.3
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Lisbon 2026-12-27: high 15.7°C (14.3–16.7), low 10.1°C (7.4–10.9), 6% chance of rain; max wind 16.05 kt, mean humidity 89.5%."
+    },
+    "EGCC": {
+      "status": "ok",
+      "airport": "EGCC",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "time_zone": "Europe/London",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+00:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 11.3,
+        "range_80pct": [
+          10.3,
+          12.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.5
+      },
+      "low": {
+        "best_guess": 3.5,
+        "range_80pct": [
+          0.6,
+          4.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 3.6
+      },
+      "rain_chance": 0.9377,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 17.2,
+        "range_80pct": [
+          13.06,
+          20.34
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 15.98
+      },
+      "humidity_mean": {
+        "best_guess": 81.8,
+        "range_80pct": [
+          81.2,
+          90.3
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 89.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Manchester 2026-12-27: high 11.3°C (10.3–12.1), low 3.5°C (0.6–4.6), 94% chance of rain; max wind 17.2 kt, mean humidity 81.8%."
+    },
+    "SKRG": {
+      "status": "ok",
+      "airport": "SKRG",
+      "city": "Medellin",
+      "country": "Colombia",
+      "time_zone": "America/Bogota",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 23.3,
+        "range_80pct": [
+          22.3,
+          24.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 24.2
+      },
+      "low": {
+        "best_guess": 15.0,
+        "range_80pct": [
+          13.1,
+          16.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 14.8
+      },
+      "rain_chance": 0.614,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 5.55,
+        "range_80pct": [
+          3.72,
+          7.08
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 4.86
+      },
+      "humidity_mean": {
+        "best_guess": 85.6,
+        "range_80pct": [
+          80.5,
+          86.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 83.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Medellin 2026-12-27: high 23.3°C (22.3–24.7), low 15.0°C (13.1–16.6), 61% chance of rain; max wind 5.55 kt, mean humidity 85.6%."
+    },
+    "YMML": {
+      "status": "ok",
+      "airport": "YMML",
+      "city": "Melbourne",
+      "country": "Australia",
+      "time_zone": "Australia/Melbourne",
+      "predicting_date": "2026-12-28",
+      "input_cutoff_local": "2026-12-27T18:00:00+11:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 35.2,
+        "range_80pct": [
+          33.4,
+          36.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 33.1
+      },
+      "low": {
+        "best_guess": 15.6,
+        "range_80pct": [
+          14.7,
+          17.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 16.0
+      },
+      "rain_chance": 0.0823,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 14.9,
+        "range_80pct": [
+          11.43,
+          16.93
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.83
+      },
+      "humidity_mean": {
+        "best_guess": 60.6,
+        "range_80pct": [
+          58.2,
+          68.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 68.8
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Melbourne 2026-12-28: high 35.2°C (33.4–36.6), low 15.6°C (14.7–17.0), 8% chance of rain; max wind 14.9 kt, mean humidity 60.6%."
+    },
+    "SUMU": {
+      "status": "ok",
+      "airport": "SUMU",
+      "city": "Montevideo",
+      "country": "Uruguay",
+      "time_zone": "America/Montevideo",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 24.0,
+        "range_80pct": [
+          22.4,
+          24.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 23.4
+      },
+      "low": {
+        "best_guess": 16.8,
+        "range_80pct": [
+          15.1,
+          18.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 16.0
+      },
+      "rain_chance": 0.0823,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.85,
+        "range_80pct": [
+          8.94,
+          16.69
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.4
+      },
+      "humidity_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying humidity model for this airport."
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Montevideo 2026-12-27: high 24.0°C (22.4–24.8), low 16.8°C (15.1–18.7), 8% chance of rain; max wind 10.85 kt, mean humidity N/A."
+    },
+    "CYUL": {
+      "status": "ok",
+      "airport": "CYUL",
+      "city": "Montreal",
+      "country": "Canada",
+      "time_zone": "America/Montreal",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 4.8,
+        "range_80pct": [
+          3.3,
+          7.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 3.7
+      },
+      "low": {
+        "best_guess": -0.5,
+        "range_80pct": [
+          -2.5,
+          1.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 0.2
+      },
+      "rain_chance": 0.0703,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 15.81,
+        "range_80pct": [
+          12.14,
+          17.36
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.96
+      },
+      "humidity_mean": {
+        "best_guess": 81.7,
+        "range_80pct": [
+          73.2,
+          86.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 85.6
+      },
+      "pressure_mean": {
+        "best_guess": 1025.7,
+        "range_80pct": [
+          1024.8,
+          1026.55
+        ],
+        "unit": "hPa",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1025.73
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": []
+      },
+      "summary": "Montreal 2026-12-27: high 4.8°C (3.3–7.3), low -0.5°C (-2.5–1.6), 7% chance of rain; max wind 15.81 kt, mean humidity 81.7%."
+    },
+    "VABB": {
+      "status": "ok",
+      "airport": "VABB",
+      "city": "Mumbai",
+      "country": "India",
+      "time_zone": "Asia/Kolkata",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+05:30",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 29.1,
+        "range_80pct": [
+          28.7,
+          30.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 29.5
+      },
+      "low": {
+        "best_guess": 23.7,
+        "range_80pct": [
+          22.4,
+          25.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 22.1
+      },
+      "rain_chance": 0.0282,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 10.59,
+        "range_80pct": [
+          9.38,
+          12.63
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.56
+      },
+      "humidity_mean": {
+        "best_guess": 41.1,
+        "range_80pct": [
+          36.6,
+          46.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 40.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Mumbai 2026-12-27: high 29.1°C (28.7–30.7), low 23.7°C (22.4–25.1), 3% chance of rain; max wind 10.59 kt, mean humidity 41.1%."
+    },
+    "OOMS": {
+      "status": "ok",
+      "airport": "OOMS",
+      "city": "Muscat",
+      "country": "Oman",
+      "time_zone": "Asia/Muscat",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+04:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 22.2,
+        "range_80pct": [
+          21.2,
+          23.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 59,
+        "raw_ecmwf": 22.2
+      },
+      "low": {
+        "best_guess": 14.0,
+        "range_80pct": [
+          12.3,
+          14.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 59,
+        "raw_ecmwf": 12.9
+      },
+      "rain_chance": 0.0047,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.55,
+        "range_80pct": [
+          9.9,
+          13.88
+        ],
+        "unit": "kt",
+        "past_errors_used": 59,
+        "raw_ecmwf": 10.31
+      },
+      "humidity_mean": {
+        "best_guess": 46.9,
+        "range_80pct": [
+          41.7,
+          56.9
+        ],
+        "unit": "%",
+        "past_errors_used": 59,
+        "raw_ecmwf": 41.5
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Muscat 2026-12-27: high 22.2°C (21.2–23.3), low 14.0°C (12.3–14.7), under 1% chance of rain; max wind 11.55 kt, mean humidity 46.9%."
+    },
+    "CYOW": {
+      "status": "ok",
+      "airport": "CYOW",
+      "city": "Ottawa",
+      "country": "Canada",
+      "time_zone": "America/Toronto",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 4.1,
+        "range_80pct": [
+          2.7,
+          5.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 3.5
+      },
+      "low": {
+        "best_guess": -2.8,
+        "range_80pct": [
+          -5.2,
+          -1.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": -2.5
+      },
+      "rain_chance": 0.0615,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 14.27,
+        "range_80pct": [
+          11.92,
+          16.39
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.94
+      },
+      "humidity_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying humidity model for this airport."
+      },
+      "pressure_mean": {
+        "best_guess": 1025.23,
+        "range_80pct": [
+          1024.45,
+          1026.01
+        ],
+        "unit": "hPa",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1025.5
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": []
+      },
+      "summary": "Ottawa 2026-12-27: high 4.1°C (2.7–5.8), low -2.8°C (-5.2–-1.3), 6% chance of rain; max wind 14.27 kt, mean humidity N/A."
+    },
+    "YPPH": {
+      "status": "ok",
+      "airport": "YPPH",
+      "city": "Perth",
+      "country": "Australia",
+      "time_zone": "Australia/Perth",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+08:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 32.3,
+        "range_80pct": [
+          30.6,
+          33.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 33.1
+      },
+      "low": {
+        "best_guess": 16.4,
+        "range_80pct": [
+          15.6,
+          18.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 17.1
+      },
+      "rain_chance": 0.0138,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 19.78,
+        "range_80pct": [
+          17.75,
+          23.31
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 12.26
+      },
+      "humidity_mean": {
+        "best_guess": 46.4,
+        "range_80pct": [
+          42.2,
+          51.2
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 44.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Perth 2026-12-27: high 32.3°C (30.6–33.0), low 16.4°C (15.6–18.8), 1% chance of rain; max wind 19.78 kt, mean humidity 46.4%."
+    },
+    "LKPR": {
+      "status": "ok",
+      "airport": "LKPR",
+      "city": "Prague",
+      "country": "Czechia",
+      "time_zone": "Europe/Prague",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 7.3,
+        "range_80pct": [
+          5.7,
+          8.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.3
+      },
+      "low": {
+        "best_guess": 1.1,
+        "range_80pct": [
+          -0.0,
+          2.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1.0
+      },
+      "rain_chance": 0.8707,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 13.86,
+        "range_80pct": [
+          12.72,
+          16.15
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.34
+      },
+      "humidity_mean": {
+        "best_guess": 90.8,
+        "range_80pct": [
+          84.1,
+          94.7
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 86.3
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Prague 2026-12-27: high 7.3°C (5.7–8.6), low 1.1°C (-0.0–2.8), 87% chance of rain; max wind 13.86 kt, mean humidity 90.8%."
+    },
+    "SEQM": {
+      "status": "ok",
+      "airport": "SEQM",
+      "city": "Quito",
+      "country": "Ecuador",
+      "time_zone": "America/Guayaquil",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-05:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 22.8,
+        "range_80pct": [
+          21.4,
+          24.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 20.6
+      },
+      "low": {
+        "best_guess": 13.7,
+        "range_80pct": [
+          11.6,
+          15.3
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 15.4
+      },
+      "rain_chance": 0.2826,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.99,
+        "range_80pct": [
+          8.38,
+          15.98
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 2.38
+      },
+      "humidity_mean": {
+        "best_guess": 80.2,
+        "range_80pct": [
+          75.2,
+          84.0
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 87.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Quito 2026-12-27: high 22.8°C (21.4–24.8), low 13.7°C (11.6–15.3), 28% chance of rain; max wind 12.99 kt, mean humidity 80.2%."
+    },
+    "SBRF": {
+      "status": "ok",
+      "airport": "SBRF",
+      "city": "Recife",
+      "country": "Brazil",
+      "time_zone": "America/Recife",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 31.0,
+        "range_80pct": [
+          30.4,
+          31.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 29.6
+      },
+      "low": {
+        "best_guess": 27.3,
+        "range_80pct": [
+          25.3,
+          27.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.6
+      },
+      "rain_chance": 0.4705,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 16.0,
+        "range_80pct": [
+          14.28,
+          17.19
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 14.2
+      },
+      "humidity_mean": {
+        "best_guess": 74.3,
+        "range_80pct": [
+          73.3,
+          78.6
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 78.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Recife 2026-12-27: high 31.0°C (30.4–31.9), low 27.3°C (25.3–27.9), 47% chance of rain; max wind 16.0 kt, mean humidity 74.3%."
+    },
+    "SBGL": {
+      "status": "ok",
+      "airport": "SBGL",
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "time_zone": "America/Sao_Paulo",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 36.9,
+        "range_80pct": [
+          35.8,
+          39.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 36.0
+      },
+      "low": {
+        "best_guess": 26.5,
+        "range_80pct": [
+          25.4,
+          27.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 25.0
+      },
+      "rain_chance": 0.152,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 12.94,
+        "range_80pct": [
+          9.58,
+          16.09
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.18
+      },
+      "humidity_mean": {
+        "best_guess": 64.6,
+        "range_80pct": [
+          61.2,
+          70.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 73.4
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Rio de Janeiro 2026-12-27: high 36.9°C (35.8–39.7), low 26.5°C (25.4–27.7), 15% chance of rain; max wind 12.94 kt, mean humidity 64.6%."
+    },
+    "OERK": {
+      "status": "ok",
+      "airport": "OERK",
+      "city": "Riyadh",
+      "country": "Saudi Arabia",
+      "time_zone": "Asia/Riyadh",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 21.4,
+        "range_80pct": [
+          20.1,
+          22.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 20.8
+      },
+      "low": {
+        "best_guess": 10.6,
+        "range_80pct": [
+          8.3,
+          12.0
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 9.5
+      },
+      "rain_chance": 0.0201,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 9.92,
+        "range_80pct": [
+          7.84,
+          12.15
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.12
+      },
+      "humidity_mean": {
+        "best_guess": 23.6,
+        "range_80pct": [
+          23.0,
+          31.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 29.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Riyadh 2026-12-27: high 21.4°C (20.1–22.0), low 10.6°C (8.3–12.0), 2% chance of rain; max wind 9.92 kt, mean humidity 23.6%."
+    },
+    "LIRF": {
+      "status": "ok",
+      "airport": "LIRF",
+      "city": "Rome",
+      "country": "Italy",
+      "time_zone": "Europe/Rome",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 13.3,
+        "range_80pct": [
+          12.1,
+          14.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 11.8
+      },
+      "low": {
+        "best_guess": 3.6,
+        "range_80pct": [
+          1.6,
+          5.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 5.1
+      },
+      "rain_chance": 0.9423,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 11.07,
+        "range_80pct": [
+          8.44,
+          13.93
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.21
+      },
+      "humidity_mean": {
+        "best_guess": 78.6,
+        "range_80pct": [
+          72.0,
+          84.5
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 81.6
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Rome 2026-12-27: high 13.3°C (12.1–14.1), low 3.6°C (1.6–5.1), 94% chance of rain; max wind 11.07 kt, mean humidity 78.6%."
+    },
+    "SBSV": {
+      "status": "ok",
+      "airport": "SBSV",
+      "city": "Salvador",
+      "country": "Brazil",
+      "time_zone": "America/Bahia",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 30.5,
+        "range_80pct": [
+          29.9,
+          31.5
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 31.1
+      },
+      "low": {
+        "best_guess": 25.4,
+        "range_80pct": [
+          24.4,
+          26.2
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 24.4
+      },
+      "rain_chance": 0.451,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 14.5,
+        "range_80pct": [
+          13.44,
+          16.91
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.37
+      },
+      "humidity_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying humidity model for this airport."
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Salvador 2026-12-27: high 30.5°C (29.9–31.5), low 25.4°C (24.4–26.2), 45% chance of rain; max wind 14.5 kt, mean humidity N/A."
+    },
+    "SCEL": {
+      "status": "ok",
+      "airport": "SCEL",
+      "city": "Santiago",
+      "country": "Chile",
+      "time_zone": "America/Santiago",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-03:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 32.7,
+        "range_80pct": [
+          29.7,
+          34.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 32.8
+      },
+      "low": {
+        "best_guess": 14.8,
+        "range_80pct": [
+          13.8,
+          16.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 17.7
+      },
+      "rain_chance": 0.0193,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 17.91,
+        "range_80pct": [
+          15.53,
+          21.16
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.64
+      },
+      "humidity_mean": {
+        "best_guess": 43.0,
+        "range_80pct": [
+          36.2,
+          50.8
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 40.9
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Santiago 2026-12-27: high 32.7°C (29.7–34.6), low 14.8°C (13.8–16.6), 2% chance of rain; max wind 17.91 kt, mean humidity 43.0%."
+    },
+    "YSSY": {
+      "status": "ok",
+      "airport": "YSSY",
+      "city": "Sydney",
+      "country": "Australia",
+      "time_zone": "Australia/Sydney",
+      "predicting_date": "2026-12-28",
+      "input_cutoff_local": "2026-12-27T18:00:00+11:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 30.4,
+        "range_80pct": [
+          27.9,
+          32.1
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 31.8
+      },
+      "low": {
+        "best_guess": 20.4,
+        "range_80pct": [
+          19.2,
+          21.7
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 17.9
+      },
+      "rain_chance": 0.1044,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 15.11,
+        "range_80pct": [
+          11.65,
+          18.84
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.48
+      },
+      "humidity_mean": {
+        "best_guess": 61.6,
+        "range_80pct": [
+          55.1,
+          72.1
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 69.1
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Sydney 2026-12-28: high 30.4°C (27.9–32.1), low 20.4°C (19.2–21.7), 10% chance of rain; max wind 15.11 kt, mean humidity 61.6%."
+    },
+    "CYVR": {
+      "status": "ok",
+      "airport": "CYVR",
+      "city": "Vancouver",
+      "country": "Canada",
+      "time_zone": "America/Vancouver",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00-07:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 8.4,
+        "range_80pct": [
+          6.9,
+          9.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 7.5
+      },
+      "low": {
+        "best_guess": 4.5,
+        "range_80pct": [
+          3.2,
+          5.6
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 3.9
+      },
+      "rain_chance": 0.9767,
+      "rain_raw_ecmwf": 1.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 15.08,
+        "range_80pct": [
+          12.75,
+          21.09
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.91
+      },
+      "humidity_mean": {
+        "best_guess": 86.4,
+        "range_80pct": [
+          81.9,
+          92.3
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 83.4
+      },
+      "pressure_mean": {
+        "best_guess": 1017.13,
+        "range_80pct": [
+          1016.22,
+          1017.68
+        ],
+        "unit": "hPa",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1017.38
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": []
+      },
+      "summary": "Vancouver 2026-12-27: high 8.4°C (6.9–9.4), low 4.5°C (3.2–5.6), 98% chance of rain; max wind 15.08 kt, mean humidity 86.4%."
+    },
+    "LOWW": {
+      "status": "ok",
+      "airport": "LOWW",
+      "city": "Vienna",
+      "country": "Austria",
+      "time_zone": "Europe/Vienna",
+      "predicting_date": "2026-12-27",
+      "input_cutoff_local": "2026-12-26T18:00:00+01:00",
+      "run_at_utc": "2026-12-27T09:00:50+00:00",
+      "high": {
+        "best_guess": 8.0,
+        "range_80pct": [
+          7.2,
+          10.9
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 8.0
+      },
+      "low": {
+        "best_guess": 1.3,
+        "range_80pct": [
+          -0.1,
+          3.8
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 1.0
+      },
+      "rain_chance": 0.7595,
+      "rain_raw_ecmwf": 0.0,
+      "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
+      "wind_max": {
+        "best_guess": 15.85,
+        "range_80pct": [
+          13.47,
+          19.57
+        ],
+        "unit": "kt",
+        "past_errors_used": 60,
+        "raw_ecmwf": 10.26
+      },
+      "humidity_mean": {
+        "best_guess": 86.0,
+        "range_80pct": [
+          79.0,
+          90.6
+        ],
+        "unit": "%",
+        "past_errors_used": 60,
+        "raw_ecmwf": 84.6
+      },
+      "pressure_mean": {
+        "status": "unavailable",
+        "reason": "No qualifying pressure model for this airport."
+      },
+      "inputs_missing_for_this_day": {
+        "temperature": [],
+        "weather": [
+          "obs_pressure_mean"
+        ]
+      },
+      "summary": "Vienna 2026-12-27: high 8.0°C (7.2–10.9), low 1.3°C (-0.1–3.8), 76% chance of rain; max wind 15.85 kt, mean humidity 86.0%."
     }
   },
-  "updated_at_utc": "2026-12-27T06:29:30+00:00",
+  "updated_at_utc": "2026-12-27T09:00:50+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }

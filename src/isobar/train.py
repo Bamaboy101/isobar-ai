@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
 
-from .cities import CITIES, City
+from .cities import CITIES, City, load_cities
 from .data import build_inputs
 
 FIRST_DAY = date(2024, 2, 6)
@@ -54,18 +54,26 @@ QUESTIONS = {
         },
     },
     7: {
-        "wind_max": {"kind": "reg", "raw": "fc_wind_max_ifs", "observation": "obs_wind_max", "unit": "kt"},
+        "wind_max": {
+            "kind": "reg",
+            "raw": "fc_wind_max_ifs",
+            "observation": "obs_wind_max",
+            "unit": "kt",
+            "definition": "daily maximum sustained wind",
+        },
         "pressure_mean": {
             "kind": "reg",
             "raw": "fc_pressure_mean_ifs",
             "observation": "obs_pressure_mean",
             "unit": "hPa",
+            "definition": "daily mean sea-level pressure",
         },
         "humidity_mean": {
             "kind": "reg",
             "raw": "fc_humidity_mean_ifs",
             "observation": "obs_humidity_mean",
             "unit": "%",
+            "definition": "daily mean relative humidity",
         },
     },
 }
@@ -274,6 +282,7 @@ def fit_and_score(
         "question": question,
         "unit": city.unit if phase == 6 else spec["unit"],
         "target": "error of ECMWF IFS" if kind == "reg" else "rain reported",
+        **({"definition": spec["definition"]} if "definition" in spec else {}),
         "trained_on": f"{fit_dates.min().date()}..{fit_dates.max().date()}",
     }
     joblib.dump(artifact, output_dir / f"phase{phase}_{city.code}_{question}.joblib")
@@ -394,8 +403,12 @@ def fit_and_score(
     return record
 
 
-def train_airport(phase: int, city: City, output_dir: Path) -> dict[str, Any]:
-    """Train all available targets for one airport and save partial progress."""
+def train_airport(phase: int, city: City, output_dir: Path, data=None) -> dict[str, Any]:
+    """Train all available targets for one airport and save partial progress.
+
+    `data` is an already built (inputs, truth) pair, so several phases can share
+    one download; it is built here when omitted.
+    """
     started = time.monotonic()
     station: dict[str, Any] = {
         "city": city.city,
@@ -406,7 +419,7 @@ def train_airport(phase: int, city: City, output_dir: Path) -> dict[str, Any]:
     }
     if phase == 6:
         station["unit"] = city.unit
-    inputs, truth = build_inputs(city, DATA_FIRST_DAY, END, training=True)
+    inputs, truth = data or build_inputs(city, DATA_FIRST_DAY, END, training=True)
     X = inputs[FAMILIES[phase]]
     if not isinstance(X.index, pd.DatetimeIndex):
         raise TypeError(f"{FAMILIES[phase]} inputs must have a DatetimeIndex")
@@ -435,15 +448,8 @@ def train_airport(phase: int, city: City, output_dir: Path) -> dict[str, Any]:
     return station
 
 
-def run(phase: int, output_dir: Path, airports: list[str] | None = None) -> dict[str, Any]:
-    output_dir.mkdir(parents=True, exist_ok=True)
-    requested = airports or list(CITIES)
-    unknown = sorted(set(requested) - set(CITIES))
-    if unknown:
-        raise ValueError(f"unknown airport code(s): {', '.join(unknown)}")
-    # Preserve command-line order while avoiding accidental duplicate training.
-    codes = list(dict.fromkeys(requested))
-    report: dict[str, Any] = {
+def new_report(phase: int) -> dict[str, Any]:
+    return {
         "method": f"Phase {phase}: fixed chronological selection and rolling-range protocol",
         "stations": {},
         "failures": {},
@@ -455,40 +461,102 @@ def run(phase: int, output_dir: Path, airports: list[str] | None = None) -> dict
         },
         "pass_rule": "full-precision model score below raw ECMWF IFS score for every phase target",
     }
-    checkpoint(report, output_dir, phase)
+
+
+def load_report(phase: int, output_dir: Path, resume: bool) -> dict[str, Any]:
+    path = output_dir / f"phase{phase}_metrics.json"
+    if resume and path.exists():
+        report = json.loads(path.read_text(encoding="utf-8"))
+        report.pop("summary", None)
+        return report
+    return new_report(phase)
+
+
+def record_error(phase: int, city: City, report: dict[str, Any], output_dir: Path, exc: Exception) -> None:
+    report["failures"][city.code] = {"type": type(exc).__name__, "message": str(exc)}
+    station = {
+        "city": city.city,
+        "country": city.country,
+        "time_zone": city.time_zone,
+        "questions": {},
+        "question_errors": {},
+        "error": report["failures"][city.code],
+    }
+    report["stations"][city.code] = station
+    write_json(output_dir / f"phase{phase}_{city.code}_metrics.json", station)
+    print(f"ERROR {city.code} phase {phase}: {type(exc).__name__}: {exc}; continuing", flush=True)
+    traceback.print_exc()
+
+
+def run(
+    phases: list[int],
+    output_dir: Path,
+    airports: list[str] | None = None,
+    cities: dict[str, City] | None = None,
+    resume: bool = False,
+) -> dict[int, dict[str, Any]]:
+    """Train every phase for each airport, downloading each airport's data once.
+
+    With `resume`, airports already trained without an error in an existing
+    phase report are skipped; the report is saved after every airport.
+    """
+    cities = cities or CITIES
+    output_dir.mkdir(parents=True, exist_ok=True)
+    phases = sorted(set(phases))
+    requested = airports or list(cities)
+    unknown = sorted(set(requested) - set(cities))
+    if unknown:
+        raise ValueError(f"unknown airport code(s): {', '.join(unknown)}")
+    # Preserve command-line order while avoiding accidental duplicate training.
+    codes = list(dict.fromkeys(requested))
+    reports = {phase: load_report(phase, output_dir, resume) for phase in phases}
+    for phase in phases:
+        checkpoint(reports[phase], output_dir, phase)
     for number, code in enumerate(codes, 1):
-        city = CITIES[code]
+        city = cities[code]
+        todo = [
+            phase for phase in phases
+            if not (resume and code in reports[phase]["stations"]
+                    and "error" not in reports[phase]["stations"][code])
+        ]
+        if not todo:
+            print(f"already trained: {code}", flush=True)
+            continue
         print(f"\n===== {number}/{len(codes)} {code} {city.city} =====", flush=True)
         try:
-            station = train_airport(phase, city, output_dir)
-            report["stations"][code] = station
-            if station["question_errors"]:
-                report["failures"][code] = {
-                    "type": "DataUnavailable",
-                    "message": station["question_errors"],
-                }
+            data = build_inputs(city, DATA_FIRST_DAY, END, training=True)
         except Exception as exc:
-            report["failures"][code] = {"type": type(exc).__name__, "message": str(exc)}
-            station = {
-                "city": city.city,
-                "country": city.country,
-                "time_zone": city.time_zone,
-                "questions": {},
-                "question_errors": {},
-                "error": report["failures"][code],
-            }
-            report["stations"][code] = station
-            write_json(output_dir / f"phase{phase}_{code}_metrics.json", station)
-            print(f"ERROR {code}: {type(exc).__name__}: {exc}; continuing", flush=True)
-            traceback.print_exc()
-        checkpoint(report, output_dir, phase)
-    return report
+            for phase in todo:
+                record_error(phase, city, reports[phase], output_dir, exc)
+                checkpoint(reports[phase], output_dir, phase)
+            continue
+        for phase in todo:
+            report = reports[phase]
+            report["failures"].pop(code, None)
+            try:
+                station = train_airport(phase, city, output_dir, data)
+                report["stations"][code] = station
+                if station["question_errors"]:
+                    report["failures"][code] = {
+                        "type": "DataUnavailable",
+                        "message": station["question_errors"],
+                    }
+            except Exception as exc:
+                record_error(phase, city, report, output_dir, exc)
+            checkpoint(report, output_dir, phase)
+    return reports
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--phase", type=int, required=True, choices=(6, 7))
+    parser.add_argument(
+        "--phase", type=int, action="append", required=True, choices=(6, 7),
+        help="phase to train; repeat to train both from one download per airport",
+    )
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--cities", type=Path, help="city list CSV (default: data/cities.csv)")
+    parser.add_argument("--resume", action="store_true",
+                        help="skip airports already trained without error in the output directory")
     parser.add_argument(
         "--airport",
         action="append",
@@ -500,7 +568,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> None:
     args = parse_args(argv)
-    run(args.phase, args.output_dir, args.airport)
+    cities = load_cities(args.cities, expected=None) if args.cities else None
+    run(args.phase, args.output_dir, args.airport, cities, args.resume)
 
 
 if __name__ == "__main__":

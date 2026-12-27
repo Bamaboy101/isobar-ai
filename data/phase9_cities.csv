@@ -1,0 +1,61 @@
+city,country,station_code,iem_id,unit,time_zone,latitude,longitude
+Delhi,India,VIDP,VIDP,C,Asia/Kolkata,28.5667,77.1167
+Cairo,Egypt,HECA,HECA,C,Africa/Cairo,30.1114,31.4139
+Mumbai,India,VABB,VABB,C,Asia/Kolkata,19.1005,72.8585
+Dhaka,Bangladesh,VGHS,VGHS,C,Asia/Dhaka,23.8433,90.3978
+Kolkata,India,VECC,VECC,C,Asia/Kolkata,22.6547,88.4467
+Lahore,Pakistan,OPLA,OPLA,C,Asia/Karachi,31.5216,74.4036
+Bengaluru,India,VOBL,VOBL,C,Asia/Kolkata,13.1979,77.7063
+Chennai,India,VOMM,VOMM,C,Asia/Kolkata,12.9944,80.1805
+Rio de Janeiro,Brazil,SBGL,SBGL,C,America/Sao_Paulo,-22.8089,-43.2436
+Bogota,Colombia,SKBO,SKBO,C,America/Bogota,4.7016,-74.147
+Lima,Peru,SPJC,SPJC,C,America/Lima,-12.0233,-77.108
+Hyderabad,India,VOHS,VOHS,C,Asia/Kolkata,17.2406,78.4289
+Baghdad,Iraq,ORBI,ORBI,C,Asia/Baghdad,33.2625,44.2346
+Santiago,Chile,SCEL,SCEL,C,America/Santiago,-33.3917,-70.7942
+Riyadh,Saudi Arabia,OERK,OERK,C,Asia/Riyadh,24.9252,46.7213
+Belo Horizonte,Brazil,SBCF,SBCF,C,America/Sao_Paulo,-19.9345,-43.9356
+Abidjan,Côte d'Ivoire,DIAP,DIAP,C,Africa/Abidjan,5.2614,-3.9263
+Sydney,Australia,YSSY,YSSY,C,Australia/Sydney,-33.9465,151.1731
+Melbourne,Australia,YMML,YMML,C,Australia/Melbourne,-37.6655,144.8321
+Berlin,Germany,EDDB,EDDB,C,Europe/Berlin,52.3822,13.5325
+Casablanca,Morocco,GMMN,GMMN,C,Africa/Casablanca,33.3675,-7.59
+Montreal,Canada,CYUL,CYUL,C,America/Montreal,45.4683,-73.7414
+Rome,Italy,LIRF,LIRF,C,Europe/Rome,41.8003,12.2389
+Brasilia,Brazil,SBBR,SBBR,C,America/Sao_Paulo,-15.8667,-47.9333
+Algiers,Algeria,DAAG,DAAG,C,Africa/Algiers,36.691,3.2154
+Recife,Brazil,SBRF,SBRF,C,America/Recife,-8.126,-34.9233
+Medellin,Colombia,SKRG,SKRG,C,America/Bogota,6.1333,-75.4333
+Fortaleza,Brazil,SBFZ,SBFZ,C,America/Fortaleza,-3.7763,-38.5326
+Salvador,Brazil,SBSV,SBSV,C,America/Bahia,-12.911,-38.331
+Barcelona,Spain,LEBL,LEBL,C,Europe/Madrid,41.2928,2.07
+Kathmandu,Nepal,VNKT,VNKT,C,Asia/Kathmandu,27.6966,85.3591
+Dakar,Senegal,GOBD,GOBD,C,Africa/Dakar,14.6711,-17.0669
+Brisbane,Australia,YBBN,YBBN,C,Australia/Brisbane,-27.3917,153.1292
+Perth,Australia,YPPH,YPPH,C,Australia/Perth,-31.9275,115.9761
+Vancouver,Canada,CYVR,CYVR,C,America/Vancouver,49.183,-123.1682
+Athens,Greece,LGAV,LGAV,C,Europe/Athens,37.9364,23.9445
+Lisbon,Portugal,LPPT,LPPT,C,Europe/Lisbon,38.7813,-9.1359
+Vienna,Austria,LOWW,LOWW,C,Europe/Vienna,48.1108,16.5708
+Budapest,Hungary,LHBP,LHBP,C,Europe/Budapest,47.4369,19.2556
+Bucharest,Romania,LROP,LROP,C,Europe/Bucharest,44.5722,26.1022
+Hamburg,Germany,EDDH,EDDH,C,Europe/Berlin,53.635,9.99
+Manchester,United Kingdom,EGCC,EGCC,C,Europe/London,53.3537,-2.275
+Colombo,Sri Lanka,VCBI,VCBI,C,Asia/Colombo,7.1808,79.8841
+Quito,Ecuador,SEQM,SEQM,C,America/Guayaquil,-0.1242,-78.3544
+Guayaquil,Ecuador,SEGU,SEGU,C,America/Guayaquil,-2.1581,-79.8839
+Amman,Jordan,OJAI,OJAI,C,Asia/Amman,31.7226,35.9932
+Doha,Qatar,OTHH,OTHH,C,Asia/Qatar,25.2746,51.6084
+Muscat,Oman,OOMS,OOMS,C,Asia/Muscat,23.5933,58.2844
+Dammam,Saudi Arabia,OEDF,OEDF,C,Asia/Riyadh,26.4333,49.8
+Izmir,Türkiye,LTBJ,LTBJ,C,Europe/Istanbul,38.2667,27.15
+Tunis,Tunisia,DTTA,DTTA,C,Africa/Tunis,36.8439,10.2278
+Adelaide,Australia,YPAD,YPAD,C,Australia/Adelaide,-34.9524,138.5204
+Calgary,Canada,CYYC,CYYC,C,America/Edmonton,51.1139,-114.0203
+Ottawa,Canada,CYOW,CYOW,C,America/Toronto,45.3225,-75.6692
+Edmonton,Canada,CYEG,CYEG,C,America/Edmonton,53.3097,-113.5797
+Montevideo,Uruguay,SUMU,SUMU,C,America/Montevideo,-34.8333,-56.0117
+Asuncion,Paraguay,SGAS,SGAS,C,America/Asuncion,-25.2667,-57.6333
+Cordoba,Argentina,SACO,SACO,C,America/Argentina/Cordoba,-31.3236,-64.208
+La Paz,Bolivia,SLLP,SLLP,C,America/La_Paz,-16.5133,-68.1923
+Prague,Czechia,LKPR,LKPR,C,Europe/Prague,50.1008,14.2578

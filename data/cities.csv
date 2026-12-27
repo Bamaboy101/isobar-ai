@@ -1,46 +1,103 @@
 city,country,station_code,iem_id,unit,time_zone,latitude,longitude
+Abidjan,Côte d'Ivoire,DIAP,DIAP,C,Africa/Abidjan,5.2614,-3.9263
+Adelaide,Australia,YPAD,YPAD,C,Australia/Adelaide,-34.9524,138.5204
+Algiers,Algeria,DAAG,DAAG,C,Africa/Algiers,36.691,3.2154
+Amman,Jordan,OJAI,OJAI,C,Asia/Amman,31.7226,35.9932
 Amsterdam,Netherlands,EHAM,EHAM,C,Europe/Amsterdam,52.31541,4.79016
 Ankara,Türkiye,LTAC,LTAC,C,Europe/Istanbul,40.12808,32.99508
+Asuncion,Paraguay,SGAS,SGAS,C,America/Asuncion,-25.2667,-57.6333
+Athens,Greece,LGAV,LGAV,C,Europe/Athens,37.9364,23.9445
 Atlanta,United States,KATL,ATL,F,America/New_York,33.6301,-84.4418
 Austin,United States,KAUS,AUS,F,America/Chicago,30.18304,-97.67987
+Baghdad,Iraq,ORBI,ORBI,C,Asia/Baghdad,33.2625,44.2346
+Barcelona,Spain,LEBL,LEBL,C,Europe/Madrid,41.2928,2.07
 Beijing,China,ZBAA,ZBAA,C,Asia/Shanghai,40.07413,116.587
+Belo Horizonte,Brazil,SBCF,SBCF,C,America/Sao_Paulo,-19.9345,-43.9356
+Bengaluru,India,VOBL,VOBL,C,Asia/Kolkata,13.1979,77.7063
+Berlin,Germany,EDDB,EDDB,C,Europe/Berlin,52.3822,13.5325
+Bogota,Colombia,SKBO,SKBO,C,America/Bogota,4.7016,-74.147
+Brasilia,Brazil,SBBR,SBBR,C,America/Sao_Paulo,-15.8667,-47.9333
+Brisbane,Australia,YBBN,YBBN,C,Australia/Brisbane,-27.3917,153.1292
+Bucharest,Romania,LROP,LROP,C,Europe/Bucharest,44.5722,26.1022
+Budapest,Hungary,LHBP,LHBP,C,Europe/Budapest,47.4369,19.2556
 Buenos Aires,Argentina,SAEZ,SAEZ,C,America/Argentina/Buenos_Aires,-34.82222,-58.53583
+Cairo,Egypt,HECA,HECA,C,Africa/Cairo,30.1114,31.4139
+Calgary,Canada,CYYC,CYYC,C,America/Edmonton,51.1139,-114.0203
 Cape Town,South Africa,FACT,FACT,C,Africa/Johannesburg,-33.9666666667,18.6
+Casablanca,Morocco,GMMN,GMMN,C,Africa/Casablanca,33.3675,-7.59
 Chengdu,China,ZUUU,ZUUU,C,Asia/Shanghai,30.6666666667,104.016666667
+Chennai,India,VOMM,VOMM,C,Asia/Kolkata,12.9944,80.1805
 Chicago,United States,KORD,ORD,F,America/Chicago,41.9602,-87.9316
 Chongqing,China,ZUCK,ZUCK,C,Asia/Shanghai,29.52,106.48
+Colombo,Sri Lanka,VCBI,VCBI,C,Asia/Colombo,7.1808,79.8841
+Cordoba,Argentina,SACO,SACO,C,America/Argentina/Cordoba,-31.3236,-64.208
+Dakar,Senegal,GOBD,GOBD,C,Africa/Dakar,14.6711,-17.0669
 Dallas,United States,KDAL,DAL,F,America/Chicago,32.84711,-96.85178
+Dammam,Saudi Arabia,OEDF,OEDF,C,Asia/Riyadh,26.4333,49.8
+Delhi,India,VIDP,VIDP,C,Asia/Kolkata,28.5667,77.1167
 Denver,United States,KDEN,DEN,F,America/Denver,39.8328,-104.6575
+Dhaka,Bangladesh,VGHS,VGHS,C,Asia/Dhaka,23.8433,90.3978
+Doha,Qatar,OTHH,OTHH,C,Asia/Qatar,25.2746,51.6084
 Dubai,United Arab Emirates,OMDB,OMDB,C,Asia/Dubai,25.2539,55.3656
+Edmonton,Canada,CYEG,CYEG,C,America/Edmonton,53.3097,-113.5797
+Fortaleza,Brazil,SBFZ,SBFZ,C,America/Fortaleza,-3.7763,-38.5326
 Guangzhou,China,ZGGG,ZGGG,C,Asia/Shanghai,23.39639,113.30083
+Guayaquil,Ecuador,SEGU,SEGU,C,America/Guayaquil,-2.1581,-79.8839
+Hamburg,Germany,EDDH,EDDH,C,Europe/Berlin,53.635,9.99
 Helsinki,Finland,EFHK,EFHK,C,Europe/Helsinki,60.31722,24.96333
 Islamabad,Pakistan,OPIS,OPIS,C,Asia/Karachi,33.5491,72.8256
 Istanbul,Türkiye,LTFM,LTFM,C,Europe/Istanbul,41.2629,28.7413
+Izmir,Türkiye,LTBJ,LTBJ,C,Europe/Istanbul,38.2667,27.15
 Jeddah,Saudi Arabia,OEJN,OEJN,C,Asia/Riyadh,21.65983127,39.12220782
 Karachi,Pakistan,OPKC,OPKC,C,Asia/Karachi,24.84558,67.16137
+Kathmandu,Nepal,VNKT,VNKT,C,Asia/Kathmandu,27.6966,85.3591
+Kolkata,India,VECC,VECC,C,Asia/Kolkata,22.6547,88.4467
 Kuala Lumpur,Malaysia,WMKK,WMKK,C,Asia/Kuala_Lumpur,2.71667,101.7
+La Paz,Bolivia,SLLP,SLLP,C,America/La_Paz,-16.5133,-68.1923
+Lahore,Pakistan,OPLA,OPLA,C,Asia/Karachi,31.5216,74.4036
+Lisbon,Portugal,LPPT,LPPT,C,Europe/Lisbon,38.7813,-9.1359
 London,United Kingdom,EGLC,EGLC,C,Europe/London,51.5053,0.0553
 Los Angeles,United States,KLAX,LAX,F,America/Los_Angeles,33.93816,-118.38653
 Lucknow,India,VILK,VILK,C,Asia/Kolkata,26.76059,80.88934
 Madrid,Spain,LEMD,LEMD,C,Europe/Madrid,40.46667,-3.55556
+Manchester,United Kingdom,EGCC,EGCC,C,Europe/London,53.3537,-2.275
 Manila,Philippines,RPLL,RPLL,C,Asia/Manila,14.5069,121.0042
+Medellin,Colombia,SKRG,SKRG,C,America/Bogota,6.1333,-75.4333
+Melbourne,Australia,YMML,YMML,C,Australia/Melbourne,-37.6655,144.8321
 Mexico City,Mexico,MMMX,MMMX,C,America/Mexico_City,19.4363,-99.0721
 Miami,United States,KMIA,MIA,F,America/New_York,25.78805,-80.31693
 Milan,Italy,LIMC,LIMC,C,Europe/Rome,45.63,8.72306
+Montevideo,Uruguay,SUMU,SUMU,C,America/Montevideo,-34.8333,-56.0117
+Montreal,Canada,CYUL,CYUL,C,America/Montreal,45.4683,-73.7414
 Moscow,Russia,UUWW,UUWW,C,Europe/Moscow,55.5915,37.2615
+Mumbai,India,VABB,VABB,C,Asia/Kolkata,19.1005,72.8585
 Munich,Germany,EDDM,EDDM,C,Europe/Berlin,48.35833,11.80917
+Muscat,Oman,OOMS,OOMS,C,Asia/Muscat,23.5933,58.2844
 New York City,United States,KLGA,LGA,F,America/New_York,40.7794,-73.8803
+Ottawa,Canada,CYOW,CYOW,C,America/Toronto,45.3225,-75.6692
 Panama City,Panama,MPMG,MPMG,C,America/Panama,8.9833333333,-79.5166666667
+Perth,Australia,YPPH,YPPH,C,Australia/Perth,-31.9275,115.9761
+Prague,Czechia,LKPR,LKPR,C,Europe/Prague,50.1008,14.2578
+Quito,Ecuador,SEQM,SEQM,C,America/Guayaquil,-0.1242,-78.3544
+Recife,Brazil,SBRF,SBRF,C,America/Recife,-8.126,-34.9233
+Rio de Janeiro,Brazil,SBGL,SBGL,C,America/Sao_Paulo,-22.8089,-43.2436
+Riyadh,Saudi Arabia,OERK,OERK,C,Asia/Riyadh,24.9252,46.7213
+Rome,Italy,LIRF,LIRF,C,Europe/Rome,41.8003,12.2389
+Salvador,Brazil,SBSV,SBSV,C,America/Bahia,-12.911,-38.331
 San Francisco,United States,KSFO,SFO,F,America/Los_Angeles,37.61897,-122.37489
+Santiago,Chile,SCEL,SCEL,C,America/Santiago,-33.3917,-70.7942
 Sao Paulo,Brazil,SBGR,SBGR,C,America/Sao_Paulo,-23.43208,-46.46951
 Seattle,United States,KSEA,SEA,F,America/Los_Angeles,47.44469,-122.31437
 Seoul (Incheon),South Korea,RKSI,RKSI,C,Asia/Seoul,37.4666666667,126.45
 Shanghai,China,ZSPD,ZSPD,C,Asia/Shanghai,31.1166666667,121.766666667
 Shenzhen,China,ZGSZ,ZGSZ,C,Asia/Shanghai,22.63232493,113.8055854
 Singapore,Singapore,WSSS,WSSS,C,Asia/Singapore,1.36667,103.98333
+Sydney,Australia,YSSY,YSSY,C,Australia/Sydney,-33.9465,151.1731
 Tel Aviv,Israel,LLBG,LLBG,C,Asia/Jerusalem,32.01139,34.88667
 Tokyo,Japan,RJTT,RJTT,C,Asia/Tokyo,35.55333,139.78111
 Toronto,Canada,CYYZ,CYYZ,C,America/Toronto,43.67722,-79.63056
+Vancouver,Canada,CYVR,CYVR,C,America/Vancouver,49.183,-123.1682
+Vienna,Austria,LOWW,LOWW,C,Europe/Vienna,48.1108,16.5708
 Warsaw,Poland,EPWA,EPWA,C,Europe/Warsaw,52.16278,20.96111
 Wellington,New Zealand,NZWN,NZWN,C,Pacific/Auckland,-41.3272,174.8053
 Wuhan,China,ZHHH,ZHHH,C,Asia/Shanghai,30.62,114.13

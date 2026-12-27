@@ -1,0 +1,15 @@
+{
+  "id": "bamaboy101/isobar-phase9-training",
+  "title": "isobar-phase9-training",
+  "code_file": "isobar-phase9-training.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
