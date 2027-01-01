@@ -270,51 +270,51 @@
       "city": "Beijing",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": -0.3,
+        "best_guess": 5.6,
         "range_80pct": [
-          -1.5,
-          1.5
+          4.4,
+          7.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -2.2
+        "raw_ecmwf": 3.3
       },
       "low": {
-        "best_guess": -14.5,
+        "best_guess": -6.9,
         "range_80pct": [
-          -16.8,
-          -12.2
+          -9.1,
+          -4.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -12.8
+        "raw_ecmwf": -4.2
       },
-      "rain_chance": 0.0047,
+      "rain_chance": 0.0039,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.44,
+        "best_guess": 16.49,
         "range_80pct": [
-          10.1,
-          16.53
+          13.15,
+          19.58
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.75
+        "raw_ecmwf": 8.96
       },
       "humidity_mean": {
-        "best_guess": 30.3,
+        "best_guess": 39.4,
         "range_80pct": [
-          20.4,
-          32.3
+          29.6,
+          41.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 20.6
+        "raw_ecmwf": 25.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -326,7 +326,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Beijing 2027-01-01: high -0.3°C (-1.5–1.5), low -14.5°C (-16.8–-12.2), under 1% chance of rain; max wind 13.44 kt, mean humidity 30.3%."
+      "summary": "Beijing 2027-01-02: high 5.6°C (4.4–7.4), low -6.9°C (-9.1–-4.6), under 1% chance of rain; max wind 16.49 kt, mean humidity 39.4%."
     },
     "SAEZ": {
       "status": "ok",
@@ -462,51 +462,51 @@
       "city": "Chengdu",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 10.5,
+        "best_guess": 12.4,
         "range_80pct": [
-          8.1,
-          13.1
+          9.9,
+          14.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.2
+        "raw_ecmwf": 10.8
       },
       "low": {
-        "best_guess": 4.7,
+        "best_guess": 2.9,
         "range_80pct": [
-          3.2,
-          7.3
+          1.4,
+          5.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.1
+        "raw_ecmwf": 1.3
       },
-      "rain_chance": 0.3121,
+      "rain_chance": 0.1132,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.57,
+        "best_guess": 6.09,
         "range_80pct": [
-          9.65,
-          14.56
+          4.17,
+          9.2
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.99
+        "raw_ecmwf": 4.21
       },
       "humidity_mean": {
-        "best_guess": 61.1,
+        "best_guess": 65.5,
         "range_80pct": [
-          54.0,
-          71.0
+          58.1,
+          75.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 60.3
+        "raw_ecmwf": 69.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -518,7 +518,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Chengdu 2027-01-01: high 10.5°C (8.1–13.1), low 4.7°C (3.2–7.3), 31% chance of rain; max wind 11.57 kt, mean humidity 61.1%."
+      "summary": "Chengdu 2027-01-02: high 12.4°C (9.9–14.9), low 2.9°C (1.4–5.5), 11% chance of rain; max wind 6.09 kt, mean humidity 65.5%."
     },
     "KORD": {
       "status": "ok",
@@ -588,51 +588,51 @@
       "city": "Chongqing",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 9.0,
-        "range_80pct": [
-          6.9,
-          9.8
-        ],
-        "unit": "°C",
-        "past_errors_used": 60,
-        "raw_ecmwf": 10.3
-      },
-      "low": {
         "best_guess": 7.8,
         "range_80pct": [
-          6.3,
-          8.9
+          5.7,
+          8.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.0
+        "raw_ecmwf": 8.6
       },
-      "rain_chance": 0.9497,
+      "low": {
+        "best_guess": 6.2,
+        "range_80pct": [
+          4.7,
+          7.4
+        ],
+        "unit": "°C",
+        "past_errors_used": 60,
+        "raw_ecmwf": 6.8
+      },
+      "rain_chance": 0.9437,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 7.55,
+        "best_guess": 8.51,
         "range_80pct": [
-          5.19,
-          11.04
+          6.16,
+          12.01
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.13
+        "raw_ecmwf": 3.94
       },
       "humidity_mean": {
-        "best_guess": 73.7,
+        "best_guess": 91.8,
         "range_80pct": [
-          67.6,
-          82.9
+          85.7,
+          100
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 72.0
+        "raw_ecmwf": 86.6
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -644,7 +644,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Chongqing 2027-01-01: high 9.0°C (6.9–9.8), low 7.8°C (6.3–8.9), 95% chance of rain; max wind 7.55 kt, mean humidity 73.7%."
+      "summary": "Chongqing 2027-01-02: high 7.8°C (5.7–8.7), low 6.2°C (4.7–7.4), 94% chance of rain; max wind 8.51 kt, mean humidity 91.8%."
     },
     "KDAL": {
       "status": "ok",
@@ -852,51 +852,51 @@
       "city": "Guangzhou",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 15.7,
+        "best_guess": 16.0,
         "range_80pct": [
-          13.7,
-          17.8
+          14.0,
+          18.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 16.2
+        "raw_ecmwf": 16.9
       },
       "low": {
-        "best_guess": 12.4,
+        "best_guess": 10.9,
         "range_80pct": [
-          11.3,
-          13.5
+          9.7,
+          11.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.4
+        "raw_ecmwf": 10.2
       },
-      "rain_chance": 0.0616,
+      "rain_chance": 0.044,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 17.89,
+        "best_guess": 14.25,
         "range_80pct": [
-          14.9,
-          19.35
+          11.26,
+          15.73
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.17
+        "raw_ecmwf": 9.77
       },
       "humidity_mean": {
-        "best_guess": 51.5,
+        "best_guess": 42.4,
         "range_80pct": [
-          46.3,
-          57.4
+          37.0,
+          48.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 49.5
+        "raw_ecmwf": 43.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -908,7 +908,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Guangzhou 2027-01-01: high 15.7°C (13.7–17.8), low 12.4°C (11.3–13.5), 6% chance of rain; max wind 17.89 kt, mean humidity 51.5%."
+      "summary": "Guangzhou 2027-01-02: high 16.0°C (14.0–18.1), low 10.9°C (9.7–11.9), 4% chance of rain; max wind 14.25 kt, mean humidity 42.4%."
     },
     "EFHK": {
       "status": "ok",
@@ -1298,51 +1298,51 @@
       "city": "Kuala Lumpur",
       "country": "Malaysia",
       "time_zone": "Asia/Kuala_Lumpur",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 32.6,
+        "best_guess": 33.9,
         "range_80pct": [
-          32.6,
-          35.2
+          33.9,
+          36.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 32.0
+        "raw_ecmwf": 32.5
       },
       "low": {
-        "best_guess": 25.1,
+        "best_guess": 25.0,
         "range_80pct": [
-          24.3,
+          24.2,
           26.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.3
+        "raw_ecmwf": 24.0
       },
-      "rain_chance": 0.7653,
+      "rain_chance": 0.2615,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 8.19,
+        "best_guess": 11.65,
         "range_80pct": [
-          6.38,
-          11.42
+          9.91,
+          15.72
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.97
+        "raw_ecmwf": 7.4
       },
       "humidity_mean": {
-        "best_guess": 82.6,
+        "best_guess": 77.0,
         "range_80pct": [
-          77.2,
-          84.9
+          71.7,
+          79.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 89.7
+        "raw_ecmwf": 84.9
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1354,7 +1354,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Kuala Lumpur 2027-01-01: high 32.6°C (32.6–35.2), low 25.1°C (24.3–26.1), 77% chance of rain; max wind 8.19 kt, mean humidity 82.6%."
+      "summary": "Kuala Lumpur 2027-01-02: high 33.9°C (33.9–36.5), low 25.0°C (24.2–26.1), 26% chance of rain; max wind 11.65 kt, mean humidity 77.0%."
     },
     "EGLC": {
       "status": "ok",
@@ -1622,51 +1622,51 @@
       "city": "Manila",
       "country": "Philippines",
       "time_zone": "Asia/Manila",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 32.9,
+        "best_guess": 32.6,
         "range_80pct": [
-          31.2,
-          33.4
+          31.0,
+          33.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.1
+        "raw_ecmwf": 30.9
       },
       "low": {
-        "best_guess": 25.8,
+        "best_guess": 26.5,
         "range_80pct": [
-          23.8,
-          25.8
+          24.5,
+          26.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 25.3
+        "raw_ecmwf": 25.8
       },
-      "rain_chance": 0.0433,
+      "rain_chance": 0.2734,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.62,
+        "best_guess": 9.0,
         "range_80pct": [
-          9.01,
-          13.35
+          6.4,
+          10.73
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.83
+        "raw_ecmwf": 7.07
       },
       "humidity_mean": {
-        "best_guess": 69.1,
+        "best_guess": 67.8,
         "range_80pct": [
-          68.0,
-          77.5
+          66.7,
+          76.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 73.2
+        "raw_ecmwf": 71.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1678,7 +1678,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Manila 2027-01-01: high 32.9°C (31.2–33.4), low 25.8°C (23.8–25.8), 4% chance of rain; max wind 11.62 kt, mean humidity 69.1%."
+      "summary": "Manila 2027-01-02: high 32.6°C (31.0–33.2), low 26.5°C (24.5–26.5), 27% chance of rain; max wind 9.0 kt, mean humidity 67.8%."
     },
     "MMMX": {
       "status": "ok",
@@ -2274,51 +2274,51 @@
       "city": "Seoul (Incheon)",
       "country": "South Korea",
       "time_zone": "Asia/Seoul",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+09:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+09:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": -4.7,
+        "best_guess": -3.1,
         "range_80pct": [
-          -6.2,
-          -3.8
+          -4.6,
+          -2.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -5.5
+        "raw_ecmwf": -3.4
       },
       "low": {
-        "best_guess": -10.9,
+        "best_guess": -7.7,
         "range_80pct": [
-          -12.1,
-          -9.7
+          -8.9,
+          -6.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -11.2
+        "raw_ecmwf": -7.9
       },
-      "rain_chance": 0.0199,
+      "rain_chance": 0.0683,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 23.13,
+        "best_guess": 16.97,
         "range_80pct": [
-          20.44,
-          25.57
+          14.85,
+          19.47
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 20.63
+        "raw_ecmwf": 14.2
       },
       "humidity_mean": {
-        "best_guess": 60.6,
+        "best_guess": 58.8,
         "range_80pct": [
-          54.6,
-          66.4
+          52.9,
+          64.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 56.5
+        "raw_ecmwf": 56.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2330,7 +2330,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Seoul (Incheon) 2027-01-01: high -4.7°C (-6.2–-3.8), low -10.9°C (-12.1–-9.7), 2% chance of rain; max wind 23.13 kt, mean humidity 60.6%."
+      "summary": "Seoul (Incheon) 2027-01-02: high -3.1°C (-4.6–-2.3), low -7.7°C (-8.9–-6.5), 7% chance of rain; max wind 16.97 kt, mean humidity 58.8%."
     },
     "ZSPD": {
       "status": "ok",
@@ -2338,51 +2338,51 @@
       "city": "Shanghai",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 4.7,
+        "best_guess": 6.2,
         "range_80pct": [
-          3.8,
-          6.3
+          5.1,
+          7.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.9
+        "raw_ecmwf": 5.8
       },
       "low": {
-        "best_guess": -0.4,
+        "best_guess": -1.7,
         "range_80pct": [
-          -2.1,
-          0.8
+          -3.4,
+          -0.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -1.9
+        "raw_ecmwf": -3.5
       },
-      "rain_chance": 0.0853,
+      "rain_chance": 0.0298,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 22.28,
+        "best_guess": 12.94,
         "range_80pct": [
-          19.64,
-          24.9
+          10.3,
+          15.56
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.66
+        "raw_ecmwf": 7.83
       },
       "humidity_mean": {
-        "best_guess": 58.6,
+        "best_guess": 45.8,
         "range_80pct": [
-          50.3,
-          60.0
+          37.5,
+          47.2
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 57.2
+        "raw_ecmwf": 50.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2394,7 +2394,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Shanghai 2027-01-01: high 4.7°C (3.8–6.3), low -0.4°C (-2.1–0.8), 9% chance of rain; max wind 22.28 kt, mean humidity 58.6%."
+      "summary": "Shanghai 2027-01-02: high 6.2°C (5.1–7.7), low -1.7°C (-3.4–-0.4), 3% chance of rain; max wind 12.94 kt, mean humidity 45.8%."
     },
     "ZGSZ": {
       "status": "ok",
@@ -2402,51 +2402,51 @@
       "city": "Shenzhen",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 17.6,
+        "best_guess": 17.1,
         "range_80pct": [
-          15.4,
-          18.8
+          14.8,
+          18.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 17.2
+        "raw_ecmwf": 17.3
       },
       "low": {
-        "best_guess": 14.8,
+        "best_guess": 13.5,
         "range_80pct": [
-          13.3,
-          15.7
+          12.0,
+          14.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.1
+        "raw_ecmwf": 12.0
       },
       "rain_chance": 0.0508,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 15.7,
+        "best_guess": 13.33,
         "range_80pct": [
-          13.35,
-          18.05
+          10.99,
+          15.68
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.34
+        "raw_ecmwf": 8.8
       },
       "humidity_mean": {
-        "best_guess": 54.4,
+        "best_guess": 48.5,
         "range_80pct": [
-          46.5,
-          57.9
+          40.6,
+          52.0
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 55.2
+        "raw_ecmwf": 51.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2458,7 +2458,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Shenzhen 2027-01-01: high 17.6°C (15.4–18.8), low 14.8°C (13.3–15.7), 5% chance of rain; max wind 15.7 kt, mean humidity 54.4%."
+      "summary": "Shenzhen 2027-01-02: high 17.1°C (14.8–18.3), low 13.5°C (12.0–14.4), 5% chance of rain; max wind 13.33 kt, mean humidity 48.5%."
     },
     "WSSS": {
       "status": "ok",
@@ -2466,51 +2466,51 @@
       "city": "Singapore",
       "country": "Singapore",
       "time_zone": "Asia/Singapore",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 29.2,
+        "best_guess": 31.2,
         "range_80pct": [
-          28.0,
-          30.7
+          29.9,
+          32.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 27.6
+        "raw_ecmwf": 29.3
       },
       "low": {
-        "best_guess": 24.7,
+        "best_guess": 25.2,
         "range_80pct": [
-          24.4,
-          25.8
+          24.8,
+          26.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.4
+        "raw_ecmwf": 25.2
       },
-      "rain_chance": 0.9725,
+      "rain_chance": 0.7145,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.81,
+        "best_guess": 15.19,
         "range_80pct": [
-          9.05,
-          13.48
+          13.43,
+          18.3
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.94
+        "raw_ecmwf": 9.07
       },
       "humidity_mean": {
-        "best_guess": 91.9,
+        "best_guess": 82.9,
         "range_80pct": [
-          85.3,
-          94.5
+          76.3,
+          85.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 94.3
+        "raw_ecmwf": 87.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2522,7 +2522,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Singapore 2027-01-01: high 29.2°C (28.0–30.7), low 24.7°C (24.4–25.8), 97% chance of rain; max wind 10.81 kt, mean humidity 91.9%."
+      "summary": "Singapore 2027-01-02: high 31.2°C (29.9–32.7), low 25.2°C (24.8–26.3), 71% chance of rain; max wind 15.19 kt, mean humidity 82.9%."
     },
     "LLBG": {
       "status": "ok",
@@ -2594,51 +2594,51 @@
       "city": "Tokyo",
       "country": "Japan",
       "time_zone": "Asia/Tokyo",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+09:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+09:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 13.2,
+        "best_guess": 9.2,
         "range_80pct": [
-          12.1,
-          15.2
+          8.1,
+          11.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.8
+        "raw_ecmwf": 7.6
       },
       "low": {
-        "best_guess": 4.2,
+        "best_guess": 2.0,
         "range_80pct": [
-          3.4,
-          5.2
+          1.3,
+          3.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.4
+        "raw_ecmwf": -0.9
       },
-      "rain_chance": 0.5223,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.1085,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 27.9,
+        "best_guess": 17.86,
         "range_80pct": [
-          24.71,
-          30.74
+          14.67,
+          20.71
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 18.09
+        "raw_ecmwf": 4.1
       },
       "humidity_mean": {
-        "best_guess": 53.4,
+        "best_guess": 45.7,
         "range_80pct": [
-          44.7,
-          57.2
+          37.0,
+          49.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 63.0
+        "raw_ecmwf": 63.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2650,7 +2650,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Tokyo 2027-01-01: high 13.2°C (12.1–15.2), low 4.2°C (3.4–5.2), 52% chance of rain; max wind 27.9 kt, mean humidity 53.4%."
+      "summary": "Tokyo 2027-01-02: high 9.2°C (8.1–11.3), low 2.0°C (1.3–3.0), 11% chance of rain; max wind 17.86 kt, mean humidity 45.7%."
     },
     "CYYZ": {
       "status": "ok",
@@ -2790,51 +2790,51 @@
       "city": "Wellington",
       "country": "New Zealand",
       "time_zone": "Pacific/Auckland",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+13:00",
-      "run_at_utc": "2026-12-31T07:16:29+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+13:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 20.9,
+        "best_guess": 19.4,
         "range_80pct": [
-          20.0,
-          23.1
+          18.5,
+          22.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.7
+        "raw_ecmwf": 18.5
       },
       "low": {
-        "best_guess": 16.8,
+        "best_guess": 14.0,
         "range_80pct": [
-          15.7,
-          17.4
+          12.9,
+          14.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 17.2
+        "raw_ecmwf": 14.3
       },
-      "rain_chance": 0.9898,
+      "rain_chance": 0.9944,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 21.08,
+        "best_guess": 24.14,
         "range_80pct": [
-          18.26,
-          23.31
+          21.68,
+          26.37
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 17.71
+        "raw_ecmwf": 19.82
       },
       "humidity_mean": {
-        "best_guess": 90.9,
+        "best_guess": 93.5,
         "range_80pct": [
-          86.8,
-          94.8
+          88.4,
+          97.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 94.8
+        "raw_ecmwf": 96.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2846,7 +2846,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Wellington 2027-01-01: high 20.9°C (20.0–23.1), low 16.8°C (15.7–17.4), 99% chance of rain; max wind 21.08 kt, mean humidity 90.9%."
+      "summary": "Wellington 2027-01-02: high 19.4°C (18.5–22.0), low 14.0°C (12.9–14.6), 99% chance of rain; max wind 24.14 kt, mean humidity 93.5%."
     },
     "ZHHH": {
       "status": "ok",
@@ -2854,51 +2854,51 @@
       "city": "Wuhan",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 5.4,
+        "best_guess": 8.7,
         "range_80pct": [
-          4.0,
-          7.5
+          7.3,
+          10.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.2
+        "raw_ecmwf": 9.1
       },
       "low": {
-        "best_guess": -1.1,
+        "best_guess": 0.4,
         "range_80pct": [
-          -3.3,
-          0.9
+          -1.8,
+          2.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 0.2
+        "raw_ecmwf": 1.6
       },
-      "rain_chance": 0.0223,
+      "rain_chance": 0.0169,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.44,
+        "best_guess": 6.27,
         "range_80pct": [
-          8.12,
-          13.35
+          4.94,
+          10.12
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.69
+        "raw_ecmwf": 3.67
       },
       "humidity_mean": {
-        "best_guess": 49.6,
+        "best_guess": 50.8,
         "range_80pct": [
-          37.7,
-          53.7
+          38.9,
+          54.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 53.6
+        "raw_ecmwf": 57.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2910,7 +2910,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Wuhan 2027-01-01: high 5.4°C (4.0–7.5), low -1.1°C (-3.3–0.9), 2% chance of rain; max wind 9.44 kt, mean humidity 49.6%."
+      "summary": "Wuhan 2027-01-02: high 8.7°C (7.3–10.8), low 0.4°C (-1.8–2.4), 2% chance of rain; max wind 6.27 kt, mean humidity 50.8%."
     },
     "ZHCC": {
       "status": "ok",
@@ -2918,51 +2918,51 @@
       "city": "Zhengzhou",
       "country": "China",
       "time_zone": "Asia/Shanghai",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 4.1,
+        "best_guess": 8.0,
         "range_80pct": [
-          1.6,
-          5.3
+          5.6,
+          9.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.1
+        "raw_ecmwf": 8.2
       },
       "low": {
-        "best_guess": -7.3,
+        "best_guess": -1.4,
         "range_80pct": [
-          -10.0,
-          -5.1
+          -3.9,
+          1.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -6.3
+        "raw_ecmwf": -0.0
       },
-      "rain_chance": 0.0794,
+      "rain_chance": 0.0595,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 15.22,
+        "best_guess": 18.24,
         "range_80pct": [
-          12.87,
-          17.84
+          15.88,
+          20.86
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.96
+        "raw_ecmwf": 12.47
       },
       "humidity_mean": {
-        "best_guess": 30.2,
+        "best_guess": 23.9,
         "range_80pct": [
-          20.5,
-          39.8
+          14.2,
+          33.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.2
+        "raw_ecmwf": 16.9
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2974,7 +2974,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Zhengzhou 2027-01-01: high 4.1°C (1.6–5.3), low -7.3°C (-10.0–-5.1), 8% chance of rain; max wind 15.22 kt, mean humidity 30.2%."
+      "summary": "Zhengzhou 2027-01-02: high 8.0°C (5.6–9.3), low -1.4°C (-3.9–1.5), 6% chance of rain; max wind 18.24 kt, mean humidity 23.9%."
     },
     "DIAP": {
       "status": "ok",
@@ -3046,51 +3046,51 @@
       "city": "Adelaide",
       "country": "Australia",
       "time_zone": "Australia/Adelaide",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+10:30",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+10:30",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 21.8,
+        "best_guess": 25.4,
         "range_80pct": [
-          19.8,
-          23.3
+          23.4,
+          26.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.6
+        "raw_ecmwf": 22.3
       },
       "low": {
-        "best_guess": 11.8,
+        "best_guess": 10.3,
         "range_80pct": [
-          9.6,
-          13.2
+          8.1,
+          11.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.6
+        "raw_ecmwf": 13.3
       },
-      "rain_chance": 0.0279,
+      "rain_chance": 0.0284,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.46,
+        "best_guess": 15.35,
         "range_80pct": [
-          12.05,
-          17.56
+          12.94,
+          18.45
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.99
+        "raw_ecmwf": 10.91
       },
       "humidity_mean": {
-        "best_guess": 60.2,
+        "best_guess": 65.1,
         "range_80pct": [
-          56.8,
-          67.1
+          61.8,
+          71.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 66.3
+        "raw_ecmwf": 74.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -3102,7 +3102,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Adelaide 2027-01-01: high 21.8°C (19.8–23.3), low 11.8°C (9.6–13.2), 3% chance of rain; max wind 14.46 kt, mean humidity 60.2%."
+      "summary": "Adelaide 2027-01-02: high 25.4°C (23.4–26.9), low 10.3°C (8.1–11.7), 3% chance of rain; max wind 15.35 kt, mean humidity 65.1%."
     },
     "DAAG": {
       "status": "ok",
@@ -3814,51 +3814,51 @@
       "city": "Brisbane",
       "country": "Australia",
       "time_zone": "Australia/Brisbane",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+10:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+10:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 29.4,
+        "best_guess": 28.9,
         "range_80pct": [
-          28.3,
-          31.4
+          27.9,
+          30.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.6
+        "raw_ecmwf": 28.4
       },
       "low": {
-        "best_guess": 22.1,
+        "best_guess": 20.2,
         "range_80pct": [
-          21.1,
-          24.1
+          18.9,
+          22.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 22.0
+        "raw_ecmwf": 19.4
       },
-      "rain_chance": 0.9428,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.1285,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 16.95,
+        "best_guess": 12.14,
         "range_80pct": [
-          13.84,
-          21.4
+          9.03,
+          16.6
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.5
+        "raw_ecmwf": 7.78
       },
       "humidity_mean": {
-        "best_guess": 75.0,
+        "best_guess": 65.9,
         "range_80pct": [
-          71.3,
-          80.3
+          62.1,
+          71.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 74.0
+        "raw_ecmwf": 71.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -3870,7 +3870,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Brisbane 2027-01-01: high 29.4°C (28.3–31.4), low 22.1°C (21.1–24.1), 94% chance of rain; max wind 16.95 kt, mean humidity 75.0%."
+      "summary": "Brisbane 2027-01-02: high 28.9°C (27.9–30.9), low 20.2°C (18.9–22.2), 13% chance of rain; max wind 12.14 kt, mean humidity 65.9%."
     },
     "LROP": {
       "status": "ok",
@@ -5480,51 +5480,51 @@
       "city": "Melbourne",
       "country": "Australia",
       "time_zone": "Australia/Melbourne",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+11:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+11:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 20.7,
+        "best_guess": 24.7,
         "range_80pct": [
-          19.0,
-          22.1
+          23.1,
+          26.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.2
+        "raw_ecmwf": 23.0
       },
       "low": {
-        "best_guess": 9.1,
+        "best_guess": 11.8,
         "range_80pct": [
-          8.2,
-          10.5
+          10.9,
+          13.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.4
+        "raw_ecmwf": 12.1
       },
-      "rain_chance": 0.2083,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.3518,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.69,
+        "best_guess": 14.12,
         "range_80pct": [
-          9.22,
-          14.77
+          10.65,
+          16.2
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.13
+        "raw_ecmwf": 8.21
       },
       "humidity_mean": {
-        "best_guess": 63.2,
+        "best_guess": 68.7,
         "range_80pct": [
-          60.8,
-          70.9
+          66.3,
+          76.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 65.8
+        "raw_ecmwf": 72.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -5536,7 +5536,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Melbourne 2027-01-01: high 20.7°C (19.0–22.1), low 9.1°C (8.2–10.5), 21% chance of rain; max wind 12.69 kt, mean humidity 63.2%."
+      "summary": "Melbourne 2027-01-02: high 24.7°C (23.1–26.1), low 11.8°C (10.9–13.2), 35% chance of rain; max wind 14.12 kt, mean humidity 68.7%."
     },
     "SUMU": {
       "status": "ok",
@@ -5860,51 +5860,51 @@
       "city": "Perth",
       "country": "Australia",
       "time_zone": "Australia/Perth",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+08:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+08:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 39.8,
+        "best_guess": 44.3,
         "range_80pct": [
-          38.1,
-          40.5
+          42.6,
+          45.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 40.1
+        "raw_ecmwf": 44.5
       },
       "low": {
-        "best_guess": 19.7,
+        "best_guess": 22.5,
         "range_80pct": [
-          18.7,
-          22.0
+          21.6,
+          24.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 22.0
+        "raw_ecmwf": 25.5
       },
       "rain_chance": 0.0128,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 18.44,
+        "best_guess": 18.21,
         "range_80pct": [
-          16.16,
-          22.92
+          15.94,
+          22.7
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.96
+        "raw_ecmwf": 10.8
       },
       "humidity_mean": {
-        "best_guess": 24.4,
+        "best_guess": 25.3,
         "range_80pct": [
-          20.4,
-          29.3
+          21.3,
+          30.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 21.4
+        "raw_ecmwf": 21.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -5916,7 +5916,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Perth 2027-01-01: high 39.8°C (38.1–40.5), low 19.7°C (18.7–22.0), 1% chance of rain; max wind 18.44 kt, mean humidity 24.4%."
+      "summary": "Perth 2027-01-02: high 44.3°C (42.6–45.0), low 22.5°C (21.6–24.9), 1% chance of rain; max wind 18.21 kt, mean humidity 25.3%."
     },
     "LKPR": {
       "status": "ok",
@@ -6430,51 +6430,51 @@
       "city": "Sydney",
       "country": "Australia",
       "time_zone": "Australia/Sydney",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00+11:00",
-      "run_at_utc": "2026-12-31T15:43:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00+11:00",
+      "run_at_utc": "2027-01-01T11:48:29+00:00",
       "high": {
-        "best_guess": 23.1,
+        "best_guess": 25.0,
         "range_80pct": [
-          20.5,
-          24.8
+          22.4,
+          26.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 23.3
+        "raw_ecmwf": 25.9
       },
       "low": {
-        "best_guess": 17.1,
+        "best_guess": 17.9,
         "range_80pct": [
-          15.9,
-          18.1
+          16.7,
+          18.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 15.4
+        "raw_ecmwf": 15.1
       },
-      "rain_chance": 0.8674,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.4207,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 25.74,
+        "best_guess": 19.56,
         "range_80pct": [
-          22.28,
-          30.06
+          16.1,
+          23.88
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.23
+        "raw_ecmwf": 6.7
       },
       "humidity_mean": {
-        "best_guess": 69.9,
+        "best_guess": 70.6,
         "range_80pct": [
-          63.8,
-          80.9
+          65.7,
+          81.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 67.0
+        "raw_ecmwf": 71.6
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -6486,7 +6486,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Sydney 2027-01-01: high 23.1°C (20.5–24.8), low 17.1°C (15.9–18.1), 87% chance of rain; max wind 25.74 kt, mean humidity 69.9%."
+      "summary": "Sydney 2027-01-02: high 25.0°C (22.4–26.7), low 17.9°C (16.7–18.8), 42% chance of rain; max wind 19.56 kt, mean humidity 70.6%."
     },
     "CYVR": {
       "status": "ok",
@@ -6621,6 +6621,6 @@
       "summary": "Vienna 2027-01-01: high 8.0°C (7.3–10.9), low 2.8°C (1.3–5.3), 67% chance of rain; max wind 27.81 kt, mean humidity 67.2%."
     }
   },
-  "updated_at_utc": "2027-01-01T03:11:51+00:00",
+  "updated_at_utc": "2027-01-01T11:48:29+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
