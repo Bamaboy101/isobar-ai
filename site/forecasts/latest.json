@@ -134,67 +134,67 @@
       "city": "Atlanta",
       "country": "United States",
       "time_zone": "America/New_York",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
         "best_guess": 59.4,
         "range_80pct": [
           55.8,
-          61.4
+          61.5
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 54.9
+        "raw_ecmwf": 56.5
       },
       "low": {
-        "best_guess": 33.1,
+        "best_guess": 45.5,
         "range_80pct": [
-          29.8,
-          34.0
+          42.1,
+          45.9
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 29.5
+        "raw_ecmwf": 42.6
       },
-      "rain_chance": 0.0235,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.5252,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 8.12,
+        "best_guess": 9.4,
         "range_80pct": [
-          5.37,
-          10.64
+          6.65,
+          11.81
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.54
+        "raw_ecmwf": 5.24
       },
       "humidity_mean": {
-        "best_guess": 54.4,
+        "best_guess": 73.9,
         "range_80pct": [
-          50.9,
-          62.1
+          70.3,
+          81.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 66.8
+        "raw_ecmwf": 82.5
       },
       "pressure_mean": {
-        "best_guess": 1024.63,
+        "best_guess": 1020.86,
         "range_80pct": [
-          1023.7,
-          1025.12
+          1019.93,
+          1021.31
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1025.47
+        "raw_ecmwf": 1021.08
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Atlanta 2027-01-01: high 59.4°F (55.8–61.4), low 33.1°F (29.8–34.0), 2% chance of rain; max wind 8.12 kt, mean humidity 54.4%."
+      "summary": "Atlanta 2027-01-02: high 59.4°F (55.8–61.5), low 45.5°F (42.1–45.9), 53% chance of rain; max wind 9.4 kt, mean humidity 73.9%."
     },
     "KAUS": {
       "status": "ok",
@@ -202,67 +202,67 @@
       "city": "Austin",
       "country": "United States",
       "time_zone": "America/Chicago",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-06:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-06:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 77.5,
+        "best_guess": 78.7,
         "range_80pct": [
-          74.3,
-          79.9
+          75.5,
+          81.1
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 76.5
+        "raw_ecmwf": 76.3
       },
       "low": {
-        "best_guess": 58.8,
+        "best_guess": 64.8,
         "range_80pct": [
-          54.1,
-          61.4
+          60.1,
+          67.4
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 59.0
+        "raw_ecmwf": 65.1
       },
-      "rain_chance": 0.4626,
+      "rain_chance": 0.3607,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.81,
+        "best_guess": 20.65,
         "range_80pct": [
-          11.99,
-          16.4
+          17.69,
+          22.25
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.88
+        "raw_ecmwf": 13.66
       },
       "humidity_mean": {
-        "best_guess": 85.7,
+        "best_guess": 80.2,
         "range_80pct": [
-          80.6,
-          92.5
+          75.1,
+          87.0
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 85.8
+        "raw_ecmwf": 81.8
       },
       "pressure_mean": {
-        "best_guess": 1017.66,
+        "best_guess": 1013.24,
         "range_80pct": [
-          1017.13,
-          1018.31
+          1012.7,
+          1013.88
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1018.06
+        "raw_ecmwf": 1014.0
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Austin 2027-01-01: high 77.5°F (74.3–79.9), low 58.8°F (54.1–61.4), 46% chance of rain; max wind 14.81 kt, mean humidity 85.7%."
+      "summary": "Austin 2027-01-02: high 78.7°F (75.5–81.1), low 64.8°F (60.1–67.4), 36% chance of rain; max wind 20.65 kt, mean humidity 80.2%."
     },
     "ZBAA": {
       "status": "ok",
@@ -334,51 +334,51 @@
       "city": "Buenos Aires",
       "country": "Argentina",
       "time_zone": "America/Argentina/Buenos_Aires",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 30.4,
+        "best_guess": 30.5,
         "range_80pct": [
-          28.8,
-          32.3
+          29.0,
+          32.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 29.9
+        "raw_ecmwf": 30.3
       },
       "low": {
-        "best_guess": 13.2,
+        "best_guess": 17.6,
         "range_80pct": [
-          10.6,
-          15.0
+          15.0,
+          19.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 15.7
+        "raw_ecmwf": 19.2
       },
-      "rain_chance": 0.0086,
+      "rain_chance": 0.006,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.23,
+        "best_guess": 12.64,
         "range_80pct": [
-          9.31,
-          14.2
+          9.72,
+          14.94
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.61
+        "raw_ecmwf": 8.37
       },
       "humidity_mean": {
-        "best_guess": 55.5,
+        "best_guess": 57.9,
         "range_80pct": [
-          48.3,
-          61.4
+          50.7,
+          63.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 50.4
+        "raw_ecmwf": 54.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -390,7 +390,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Buenos Aires 2027-01-01: high 30.4°C (28.8–32.3), low 13.2°C (10.6–15.0), 1% chance of rain; max wind 12.23 kt, mean humidity 55.5%."
+      "summary": "Buenos Aires 2027-01-02: high 30.5°C (29.0–32.5), low 17.6°C (15.0–19.4), 1% chance of rain; max wind 12.64 kt, mean humidity 57.9%."
     },
     "FACT": {
       "status": "ok",
@@ -526,51 +526,51 @@
       "city": "Chicago",
       "country": "United States",
       "time_zone": "America/Chicago",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-06:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-06:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 44.7,
+        "best_guess": 40.1,
         "range_80pct": [
-          42.2,
-          48.1
+          37.6,
+          43.5
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 41.2
+        "raw_ecmwf": 36.9
       },
       "low": {
-        "best_guess": 33.1,
+        "best_guess": 33.8,
         "range_80pct": [
-          29.8,
-          34.6
+          30.4,
+          35.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 29.8
+        "raw_ecmwf": 31.6
       },
-      "rain_chance": 0.0135,
+      "rain_chance": 0.0209,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.02,
+        "best_guess": 12.58,
         "range_80pct": [
-          7.82,
-          14.2
+          9.37,
+          15.47
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.16
+        "raw_ecmwf": 6.97
       },
       "humidity_mean": {
-        "best_guess": 78.9,
+        "best_guess": 73.7,
         "range_80pct": [
-          71.6,
-          86.1
+          66.4,
+          80.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 84.9
+        "raw_ecmwf": 81.7
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -580,7 +580,7 @@
         "temperature": [],
         "weather": []
       },
-      "summary": "Chicago 2027-01-01: high 44.7°F (42.2–48.1), low 33.1°F (29.8–34.6), 1% chance of rain; max wind 11.02 kt, mean humidity 78.9%."
+      "summary": "Chicago 2027-01-02: high 40.1°F (37.6–43.5), low 33.8°F (30.4–35.3), 2% chance of rain; max wind 12.58 kt, mean humidity 73.7%."
     },
     "ZUCK": {
       "status": "ok",
@@ -652,67 +652,67 @@
       "city": "Dallas",
       "country": "United States",
       "time_zone": "America/Chicago",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-06:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-06:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 73.9,
+        "best_guess": 74.4,
         "range_80pct": [
-          71.8,
-          77.3
+          72.4,
+          77.9
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 71.6
+        "raw_ecmwf": 72.3
       },
       "low": {
-        "best_guess": 53.5,
+        "best_guess": 59.5,
         "range_80pct": [
-          50.3,
-          56.1
+          56.4,
+          62.1
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 54.7
+        "raw_ecmwf": 60.3
       },
-      "rain_chance": 0.0942,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.2689,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.76,
+        "best_guess": 15.88,
         "range_80pct": [
-          12.9,
-          18.15
+          14.02,
+          19.27
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.96
+        "raw_ecmwf": 12.47
       },
       "humidity_mean": {
-        "best_guess": 80.5,
+        "best_guess": 72.1,
         "range_80pct": [
-          72.6,
-          83.9
+          64.2,
+          75.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 80.5
+        "raw_ecmwf": 80.1
       },
       "pressure_mean": {
-        "best_guess": 1016.47,
+        "best_guess": 1012.95,
         "range_80pct": [
-          1015.63,
-          1016.98
+          1012.1,
+          1013.46
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1017.1
+        "raw_ecmwf": 1013.57
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Dallas 2027-01-01: high 73.9°F (71.8–77.3), low 53.5°F (50.3–56.1), 9% chance of rain; max wind 14.76 kt, mean humidity 80.5%."
+      "summary": "Dallas 2027-01-02: high 74.4°F (72.4–77.9), low 59.5°F (56.4–62.1), 27% chance of rain; max wind 15.88 kt, mean humidity 72.1%."
     },
     "KDEN": {
       "status": "ok",
@@ -720,67 +720,67 @@
       "city": "Denver",
       "country": "United States",
       "time_zone": "America/Denver",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-07:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-07:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 61.7,
+        "best_guess": 61.1,
         "range_80pct": [
-          59.1,
-          64.7
+          58.4,
+          64.1
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 60.6
+        "raw_ecmwf": 59.7
       },
       "low": {
-        "best_guess": 32.4,
+        "best_guess": 31.9,
         "range_80pct": [
-          28.2,
-          36.1
+          27.7,
+          35.4
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 35.2
+        "raw_ecmwf": 34.2
       },
-      "rain_chance": 0.0121,
+      "rain_chance": 0.0419,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.13,
+        "best_guess": 23.91,
         "range_80pct": [
-          9.64,
-          17.5
+          20.48,
+          28.29
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.94
+        "raw_ecmwf": 12.8
       },
       "humidity_mean": {
-        "best_guess": 36.2,
+        "best_guess": 35.3,
         "range_80pct": [
-          28.3,
-          41.2
+          27.4,
+          40.2
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 35.5
+        "raw_ecmwf": 31.2
       },
       "pressure_mean": {
-        "best_guess": 1010.72,
+        "best_guess": 995.9,
         "range_80pct": [
-          1007.89,
-          1011.3
+          993.07,
+          996.49
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1011.16
+        "raw_ecmwf": 997.2
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Denver 2027-01-01: high 61.7°F (59.1–64.7), low 32.4°F (28.2–36.1), 1% chance of rain; max wind 13.13 kt, mean humidity 36.2%."
+      "summary": "Denver 2027-01-02: high 61.1°F (58.4–64.1), low 31.9°F (27.7–35.4), 4% chance of rain; max wind 23.91 kt, mean humidity 35.3%."
     },
     "OMDB": {
       "status": "ok",
@@ -1172,51 +1172,51 @@
       "city": "New York City",
       "country": "United States",
       "time_zone": "America/New_York",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 45.0,
+        "best_guess": 41.6,
         "range_80pct": [
-          43.4,
-          47.4
+          40.2,
+          44.2
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 40.8
+        "raw_ecmwf": 38.5
       },
       "low": {
-        "best_guess": 35.3,
+        "best_guess": 33.3,
         "range_80pct": [
-          33.7,
-          38.4
+          31.6,
+          36.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 29.1
+        "raw_ecmwf": 28.2
       },
-      "rain_chance": 0.0508,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.7396,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.67,
+        "best_guess": 17.55,
         "range_80pct": [
-          7.56,
-          13.55
+          15.44,
+          21.43
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.48
+        "raw_ecmwf": 9.34
       },
       "humidity_mean": {
-        "best_guess": 52.1,
+        "best_guess": 56.2,
         "range_80pct": [
-          48.6,
-          63.2
+          52.6,
+          67.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 79.2
+        "raw_ecmwf": 77.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1226,7 +1226,7 @@
         "temperature": [],
         "weather": []
       },
-      "summary": "New York City 2027-01-01: high 45.0°F (43.4–47.4), low 35.3°F (33.7–38.4), 5% chance of rain; max wind 9.67 kt, mean humidity 52.1%."
+      "summary": "New York City 2027-01-02: high 41.6°F (40.2–44.2), low 33.3°F (31.6–36.3), 74% chance of rain; max wind 17.55 kt, mean humidity 56.2%."
     },
     "OPKC": {
       "status": "ok",
@@ -1686,51 +1686,51 @@
       "city": "Mexico City",
       "country": "Mexico",
       "time_zone": "America/Mexico_City",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-06:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-06:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 24.0,
+        "best_guess": 24.4,
         "range_80pct": [
-          22.1,
-          25.6
+          22.5,
+          26.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.8
+        "raw_ecmwf": 25.2
       },
       "low": {
-        "best_guess": 7.1,
+        "best_guess": 7.4,
         "range_80pct": [
-          5.0,
-          8.1
+          5.5,
+          8.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.1
+        "raw_ecmwf": 9.4
       },
       "rain_chance": 0.0448,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.65,
+        "best_guess": 14.29,
         "range_80pct": [
-          11.18,
-          17.11
+          11.82,
+          17.75
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.78
+        "raw_ecmwf": 7.51
       },
       "humidity_mean": {
-        "best_guess": 35.7,
+        "best_guess": 30.0,
         "range_80pct": [
-          28.8,
-          42.2
+          23.1,
+          36.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 38.0
+        "raw_ecmwf": 39.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -1742,7 +1742,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Mexico City 2027-01-01: high 24.0°C (22.1–25.6), low 7.1°C (5.0–8.1), 4% chance of rain; max wind 13.65 kt, mean humidity 35.7%."
+      "summary": "Mexico City 2027-01-02: high 24.4°C (22.5–26.0), low 7.4°C (5.5–8.3), 4% chance of rain; max wind 14.29 kt, mean humidity 30.0%."
     },
     "KMIA": {
       "status": "ok",
@@ -1750,67 +1750,67 @@
       "city": "Miami",
       "country": "United States",
       "time_zone": "America/New_York",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 74.6,
+        "best_guess": 73.6,
         "range_80pct": [
-          71.9,
-          75.7
+          71.3,
+          74.8
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 72.9
+        "raw_ecmwf": 71.8
       },
       "low": {
-        "best_guess": 57.3,
+        "best_guess": 57.1,
         "range_80pct": [
-          55.1,
-          59.5
+          55.0,
+          59.3
         ],
         "unit": "°F",
         "past_errors_used": 60,
-        "raw_ecmwf": 57.0
+        "raw_ecmwf": 55.9
       },
-      "rain_chance": 0.0598,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.0521,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.29,
+        "best_guess": 9.55,
         "range_80pct": [
-          8.53,
-          14.22
+          6.75,
+          12.25
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.99
+        "raw_ecmwf": 5.94
       },
       "humidity_mean": {
-        "best_guess": 67.3,
+        "best_guess": 69.1,
         "range_80pct": [
-          61.4,
-          69.1
+          63.3,
+          70.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 74.0
+        "raw_ecmwf": 75.3
       },
       "pressure_mean": {
-        "best_guess": 1020.48,
+        "best_guess": 1019.65,
         "range_80pct": [
-          1019.81,
-          1020.88
+          1018.97,
+          1020.04
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1020.46
+        "raw_ecmwf": 1019.78
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Miami 2027-01-01: high 74.6°F (71.9–75.7), low 57.3°F (55.1–59.5), 6% chance of rain; max wind 11.29 kt, mean humidity 67.3%."
+      "summary": "Miami 2027-01-02: high 73.6°F (71.3–74.8), low 57.1°F (55.0–59.3), 5% chance of rain; max wind 9.55 kt, mean humidity 69.1%."
     },
     "LIMC": {
       "status": "ok",
@@ -2010,51 +2010,51 @@
       "city": "Panama City",
       "country": "Panama",
       "time_zone": "America/Panama",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 32.3,
+        "best_guess": 32.5,
         "range_80pct": [
-          31.0,
-          33.1
+          31.1,
+          33.3
         ],
         "unit": "°C",
         "past_errors_used": 57,
-        "raw_ecmwf": 30.9
+        "raw_ecmwf": 31.3
       },
       "low": {
-        "best_guess": 25.9,
+        "best_guess": 25.8,
         "range_80pct": [
-          25.0,
-          26.5
+          24.9,
+          26.4
         ],
         "unit": "°C",
         "past_errors_used": 57,
         "raw_ecmwf": 25.8
       },
-      "rain_chance": 0.225,
+      "rain_chance": 0.1651,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.27,
+        "best_guess": 13.67,
         "range_80pct": [
-          11.17,
-          15.72
+          10.52,
+          15.12
         ],
         "unit": "kt",
         "past_errors_used": 57,
-        "raw_ecmwf": 9.83
+        "raw_ecmwf": 9.4
       },
       "humidity_mean": {
-        "best_guess": 75.5,
+        "best_guess": 74.9,
         "range_80pct": [
-          73.7,
-          78.6
+          73.2,
+          78.1
         ],
         "unit": "%",
         "past_errors_used": 57,
-        "raw_ecmwf": 77.3
+        "raw_ecmwf": 76.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2066,7 +2066,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Panama City 2027-01-01: high 32.3°C (31.0–33.1), low 25.9°C (25.0–26.5), 23% chance of rain; max wind 14.27 kt, mean humidity 75.5%."
+      "summary": "Panama City 2027-01-02: high 32.5°C (31.1–33.3), low 25.8°C (24.9–26.4), 17% chance of rain; max wind 13.67 kt, mean humidity 74.9%."
     },
     "KSFO": {
       "status": "ok",
@@ -2142,51 +2142,51 @@
       "city": "Sao Paulo",
       "country": "Brazil",
       "time_zone": "America/Sao_Paulo",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 32.7,
+        "best_guess": 30.5,
         "range_80pct": [
-          30.3,
-          34.8
+          28.0,
+          32.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 32.2
+        "raw_ecmwf": 30.1
       },
       "low": {
-        "best_guess": 22.6,
+        "best_guess": 21.6,
         "range_80pct": [
-          21.6,
-          24.1
+          20.5,
+          23.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 22.8
+        "raw_ecmwf": 21.6
       },
-      "rain_chance": 0.6787,
+      "rain_chance": 0.7464,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.46,
+        "best_guess": 9.92,
         "range_80pct": [
-          9.51,
-          15.9
+          8.3,
+          15.36
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.13
+        "raw_ecmwf": 4.81
       },
       "humidity_mean": {
-        "best_guess": 75.1,
+        "best_guess": 76.7,
         "range_80pct": [
-          71.8,
-          82.6
+          73.3,
+          84.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 74.9
+        "raw_ecmwf": 77.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -2198,7 +2198,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Sao Paulo 2027-01-01: high 32.7°C (30.3–34.8), low 22.6°C (21.6–24.1), 68% chance of rain; max wind 10.46 kt, mean humidity 75.1%."
+      "summary": "Sao Paulo 2027-01-02: high 30.5°C (28.0–32.4), low 21.6°C (20.5–23.1), 75% chance of rain; max wind 9.92 kt, mean humidity 76.7%."
     },
     "KSEA": {
       "status": "ok",
@@ -2658,67 +2658,67 @@
       "city": "Toronto",
       "country": "Canada",
       "time_zone": "America/Toronto",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 4.8,
+        "best_guess": 1.7,
         "range_80pct": [
-          3.5,
-          6.6
+          0.5,
+          3.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 2.6
+        "raw_ecmwf": 0.3
       },
       "low": {
-        "best_guess": 1.0,
+        "best_guess": -2.9,
         "range_80pct": [
-          -0.7,
-          2.1
+          -4.8,
+          -1.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -0.4
+        "raw_ecmwf": -5.0
       },
-      "rain_chance": 0.7584,
+      "rain_chance": 0.1801,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.24,
+        "best_guess": 11.97,
         "range_80pct": [
-          4.99,
-          11.0
+          7.72,
+          13.73
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.24
+        "raw_ecmwf": 8.86
       },
       "humidity_mean": {
-        "best_guess": 77.9,
+        "best_guess": 75.7,
         "range_80pct": [
-          72.8,
-          84.0
+          70.6,
+          81.8
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 88.2
+        "raw_ecmwf": 82.8
       },
       "pressure_mean": {
-        "best_guess": 1019.59,
+        "best_guess": 1026.82,
         "range_80pct": [
-          1018.34,
-          1020.32
+          1025.57,
+          1027.55
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1019.92
+        "raw_ecmwf": 1027.01
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Toronto 2027-01-01: high 4.8°C (3.5–6.6), low 1.0°C (-0.7–2.1), 76% chance of rain; max wind 9.24 kt, mean humidity 77.9%."
+      "summary": "Toronto 2027-01-02: high 1.7°C (0.5–3.6), low -2.9°C (-4.8–-1.8), 18% chance of rain; max wind 11.97 kt, mean humidity 75.7%."
     },
     "EPWA": {
       "status": "ok",
@@ -3238,51 +3238,51 @@
       "city": "Asuncion",
       "country": "Paraguay",
       "time_zone": "America/Asuncion",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 34.3,
+        "best_guess": 34.4,
         "range_80pct": [
           29.8,
-          36.4
+          36.5
         ],
         "unit": "°C",
         "past_errors_used": 58,
-        "raw_ecmwf": 33.5
+        "raw_ecmwf": 33.0
       },
       "low": {
-        "best_guess": 20.8,
+        "best_guess": 23.0,
         "range_80pct": [
-          19.0,
-          22.9
+          21.2,
+          25.2
         ],
         "unit": "°C",
         "past_errors_used": 58,
-        "raw_ecmwf": 21.0
+        "raw_ecmwf": 22.8
       },
-      "rain_chance": 0.2985,
+      "rain_chance": 0.5223,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.85,
+        "best_guess": 8.13,
         "range_80pct": [
-          7.04,
-          19.78
+          5.56,
+          18.07
         ],
         "unit": "kt",
         "past_errors_used": 59,
-        "raw_ecmwf": 6.8
+        "raw_ecmwf": 4.7
       },
       "humidity_mean": {
-        "best_guess": 77.0,
+        "best_guess": 76.1,
         "range_80pct": [
-          68.1,
-          80.9
+          67.2,
+          80.0
         ],
         "unit": "%",
         "past_errors_used": 58,
-        "raw_ecmwf": 75.1
+        "raw_ecmwf": 81.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -3294,7 +3294,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Asuncion 2027-01-01: high 34.3°C (29.8–36.4), low 20.8°C (19.0–22.9), 30% chance of rain; max wind 9.85 kt, mean humidity 77.0%."
+      "summary": "Asuncion 2027-01-02: high 34.4°C (29.8–36.5), low 23.0°C (21.2–25.2), 52% chance of rain; max wind 8.13 kt, mean humidity 76.1%."
     },
     "LGAV": {
       "status": "ok",
@@ -3494,51 +3494,51 @@
       "city": "Belo Horizonte",
       "country": "Brazil",
       "time_zone": "America/Sao_Paulo",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 33.2,
+        "best_guess": 31.2,
         "range_80pct": [
-          31.3,
-          34.9
+          29.4,
+          33.0
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 33.4
+        "raw_ecmwf": 30.6
       },
       "low": {
-        "best_guess": 21.2,
+        "best_guess": 21.8,
         "range_80pct": [
-          19.5,
-          21.9
+          20.1,
+          22.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
         "raw_ecmwf": 21.5
       },
-      "rain_chance": 0.0449,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.5145,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.74,
+        "best_guess": 10.43,
         "range_80pct": [
-          8.24,
-          19.73
+          7.86,
+          19.41
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 7.34
+        "raw_ecmwf": 7.18
       },
       "humidity_mean": {
-        "best_guess": 51.2,
+        "best_guess": 60.2,
         "range_80pct": [
-          46.8,
-          59.8
+          55.8,
+          68.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 48.5
+        "raw_ecmwf": 65.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -3550,7 +3550,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Belo Horizonte 2027-01-01: high 33.2°C (31.3–34.9), low 21.2°C (19.5–21.9), 4% chance of rain; max wind 10.74 kt, mean humidity 51.2%."
+      "summary": "Belo Horizonte 2027-01-02: high 31.2°C (29.4–33.0), low 21.8°C (20.1–22.5), 51% chance of rain; max wind 10.43 kt, mean humidity 60.2%."
     },
     "VOBL": {
       "status": "ok",
@@ -3686,51 +3686,51 @@
       "city": "Bogota",
       "country": "Colombia",
       "time_zone": "America/Bogota",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 20.2,
+        "best_guess": 20.6,
         "range_80pct": [
-          18.9,
-          21.9
+          19.2,
+          22.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 18.8
+        "raw_ecmwf": 18.9
       },
       "low": {
-        "best_guess": 11.8,
+        "best_guess": 11.6,
         "range_80pct": [
-          8.5,
-          12.6
+          8.3,
+          12.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 11.9
+        "raw_ecmwf": 11.8
       },
-      "rain_chance": 0.8306,
+      "rain_chance": 0.7917,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.49,
+        "best_guess": 9.2,
         "range_80pct": [
-          6.61,
-          11.36
+          6.32,
+          11.07
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.19
+        "raw_ecmwf": 2.97
       },
       "humidity_mean": {
-        "best_guess": 91.4,
+        "best_guess": 90.6,
         "range_80pct": [
-          85.4,
-          93.5
+          84.8,
+          92.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 92.7
+        "raw_ecmwf": 91.3
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -3742,7 +3742,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Bogota 2027-01-01: high 20.2°C (18.9–21.9), low 11.8°C (8.5–12.6), 83% chance of rain; max wind 9.49 kt, mean humidity 91.4%."
+      "summary": "Bogota 2027-01-02: high 20.6°C (19.2–22.2), low 11.6°C (8.3–12.4), 79% chance of rain; max wind 9.2 kt, mean humidity 90.6%."
     },
     "SBBR": {
       "status": "ok",
@@ -3750,51 +3750,51 @@
       "city": "Brasilia",
       "country": "Brazil",
       "time_zone": "America/Sao_Paulo",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 30.6,
+        "best_guess": 30.9,
         "range_80pct": [
-          28.6,
-          31.9
+          28.8,
+          32.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.5
+        "raw_ecmwf": 31.7
       },
       "low": {
-        "best_guess": 20.0,
+        "best_guess": 20.3,
         "range_80pct": [
-          18.8,
-          21.3
+          19.0,
+          21.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 20.6
+        "raw_ecmwf": 20.1
       },
-      "rain_chance": 0.0669,
+      "rain_chance": 0.1781,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.0,
+        "best_guess": 10.41,
         "range_80pct": [
-          10.36,
-          17.37
+          8.77,
+          15.78
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.75
+        "raw_ecmwf": 6.53
       },
       "humidity_mean": {
-        "best_guess": 62.5,
+        "best_guess": 58.8,
         "range_80pct": [
-          53.8,
-          68.1
+          50.1,
+          64.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 60.1
+        "raw_ecmwf": 54.3
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -3806,7 +3806,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Brasilia 2027-01-01: high 30.6°C (28.6–31.9), low 20.0°C (18.8–21.3), 7% chance of rain; max wind 12.0 kt, mean humidity 62.5%."
+      "summary": "Brasilia 2027-01-02: high 30.9°C (28.8–32.2), low 20.3°C (19.0–21.8), 18% chance of rain; max wind 10.41 kt, mean humidity 58.8%."
     },
     "YBBN": {
       "status": "ok",
@@ -4070,67 +4070,67 @@
       "city": "Calgary",
       "country": "Canada",
       "time_zone": "America/Edmonton",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-06:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-06:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": -2.1,
+        "best_guess": -4.0,
         "range_80pct": [
-          -3.6,
-          0.6
+          -5.5,
+          -1.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -2.7
+        "raw_ecmwf": -5.4
       },
       "low": {
-        "best_guess": -11.0,
+        "best_guess": -12.1,
         "range_80pct": [
-          -11.7,
-          -7.1
+          -12.7,
+          -8.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -11.7
+        "raw_ecmwf": -12.2
       },
-      "rain_chance": 0.0032,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.0039,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.19,
+        "best_guess": 10.47,
         "range_80pct": [
-          5.59,
-          14.33
+          4.87,
+          13.65
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.53
+        "raw_ecmwf": 6.26
       },
       "humidity_mean": {
-        "best_guess": 66.8,
+        "best_guess": 78.2,
         "range_80pct": [
-          53.9,
-          73.4
+          64.5,
+          84.8
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 76.7
+        "raw_ecmwf": 87.6
       },
       "pressure_mean": {
-        "best_guess": 1013.21,
+        "best_guess": 1009.15,
         "range_80pct": [
-          1011.3,
-          1014.17
+          1007.23,
+          1010.1
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1011.6
+        "raw_ecmwf": 1008.1
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Calgary 2027-01-01: high -2.1°C (-3.6–0.6), low -11.0°C (-11.7–-7.1), under 1% chance of rain; max wind 11.19 kt, mean humidity 66.8%."
+      "summary": "Calgary 2027-01-02: high -4.0°C (-5.5–-1.3), low -12.1°C (-12.7–-8.2), under 1% chance of rain; max wind 10.47 kt, mean humidity 78.2%."
     },
     "GMMN": {
       "status": "ok",
@@ -4330,51 +4330,51 @@
       "city": "Cordoba",
       "country": "Argentina",
       "time_zone": "America/Argentina/Cordoba",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 27.4,
+        "best_guess": 28.3,
         "range_80pct": [
-          25.3,
-          29.3
+          26.2,
+          30.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 26.9
+        "raw_ecmwf": 28.4
       },
       "low": {
-        "best_guess": 13.4,
+        "best_guess": 15.0,
         "range_80pct": [
-          11.7,
-          14.8
+          13.3,
+          16.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 15.7
+        "raw_ecmwf": 16.9
       },
-      "rain_chance": 0.0225,
+      "rain_chance": 0.0248,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 14.57,
+        "best_guess": 13.53,
         "range_80pct": [
-          12.07,
-          20.86
+          11.18,
+          19.82
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 9.67
+        "raw_ecmwf": 8.26
       },
       "humidity_mean": {
-        "best_guess": 64.9,
+        "best_guess": 65.6,
         "range_80pct": [
-          56.5,
-          70.6
+          58.5,
+          71.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 67.6
+        "raw_ecmwf": 65.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -4386,7 +4386,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Cordoba 2027-01-01: high 27.4°C (25.3–29.3), low 13.4°C (11.7–14.8), 2% chance of rain; max wind 14.57 kt, mean humidity 64.9%."
+      "summary": "Cordoba 2027-01-02: high 28.3°C (26.2–30.1), low 15.0°C (13.3–16.4), 2% chance of rain; max wind 13.53 kt, mean humidity 65.6%."
     },
     "GOBD": {
       "status": "ok",
@@ -4708,67 +4708,67 @@
       "city": "Edmonton",
       "country": "Canada",
       "time_zone": "America/Edmonton",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-06:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-06:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": -6.7,
+        "best_guess": -6.4,
         "range_80pct": [
-          -10.3,
-          -4.7
+          -9.7,
+          -4.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -7.2
+        "raw_ecmwf": -6.6
       },
       "low": {
-        "best_guess": -12.9,
+        "best_guess": -15.7,
         "range_80pct": [
-          -15.9,
-          -10.8
+          -18.8,
+          -13.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -11.6
+        "raw_ecmwf": -13.9
       },
-      "rain_chance": 0.0419,
-      "rain_raw_ecmwf": 0.0,
+      "rain_chance": 0.4118,
+      "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 7.88,
+        "best_guess": 7.09,
         "range_80pct": [
-          4.99,
-          11.24
+          4.18,
+          10.45
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.48
+        "raw_ecmwf": 4.81
       },
       "humidity_mean": {
-        "best_guess": 83.3,
+        "best_guess": 82.1,
         "range_80pct": [
-          80.0,
-          93.4
+          78.7,
+          92.1
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 83.8
+        "raw_ecmwf": 82.9
       },
       "pressure_mean": {
-        "best_guess": 1012.49,
+        "best_guess": 1009.84,
         "range_80pct": [
-          1011.43,
-          1013.72
+          1008.78,
+          1011.07
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1012.36
+        "raw_ecmwf": 1009.56
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Edmonton 2027-01-01: high -6.7°C (-10.3–-4.7), low -12.9°C (-15.9–-10.8), 4% chance of rain; max wind 7.88 kt, mean humidity 83.3%."
+      "summary": "Edmonton 2027-01-02: high -6.4°C (-9.7–-4.4), low -15.7°C (-18.8–-13.7), 41% chance of rain; max wind 7.09 kt, mean humidity 82.1%."
     },
     "SBFZ": {
       "status": "ok",
@@ -4776,51 +4776,51 @@
       "city": "Fortaleza",
       "country": "Brazil",
       "time_zone": "America/Fortaleza",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 32.0,
+        "best_guess": 32.5,
         "range_80pct": [
-          32.0,
-          33.2
+          32.4,
+          33.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 30.8
+        "raw_ecmwf": 31.2
       },
       "low": {
-        "best_guess": 26.9,
+        "best_guess": 27.6,
         "range_80pct": [
-          26.1,
-          27.6
+          26.8,
+          28.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
         "raw_ecmwf": 26.7
       },
-      "rain_chance": 0.1013,
+      "rain_chance": 0.2297,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 15.04,
+        "best_guess": 13.2,
         "range_80pct": [
-          13.53,
-          17.19
+          11.68,
+          15.35
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 10.31
+        "raw_ecmwf": 9.23
       },
       "humidity_mean": {
-        "best_guess": 71.8,
+        "best_guess": 72.2,
         "range_80pct": [
-          70.2,
-          74.3
+          70.5,
+          74.6
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 70.9
+        "raw_ecmwf": 73.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -4832,7 +4832,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Fortaleza 2027-01-01: high 32.0°C (32.0–33.2), low 26.9°C (26.1–27.6), 10% chance of rain; max wind 15.04 kt, mean humidity 71.8%."
+      "summary": "Fortaleza 2027-01-02: high 32.5°C (32.4–33.6), low 27.6°C (26.8–28.2), 23% chance of rain; max wind 13.2 kt, mean humidity 72.2%."
     },
     "SEGU": {
       "status": "ok",
@@ -4840,51 +4840,51 @@
       "city": "Guayaquil",
       "country": "Ecuador",
       "time_zone": "America/Guayaquil",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 32.7,
+        "best_guess": 31.9,
         "range_80pct": [
-          30.6,
-          33.7
+          29.8,
+          32.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.7
+        "raw_ecmwf": 30.5
       },
       "low": {
-        "best_guess": 25.4,
+        "best_guess": 25.9,
         "range_80pct": [
-          24.9,
-          27.1
+          25.5,
+          27.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 24.6
+        "raw_ecmwf": 25.1
       },
-      "rain_chance": 0.96,
+      "rain_chance": 0.9405,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 8.65,
+        "best_guess": 8.79,
         "range_80pct": [
-          6.45,
-          10.97
+          6.58,
+          11.11
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.67
+        "raw_ecmwf": 3.24
       },
       "humidity_mean": {
-        "best_guess": 87.1,
+        "best_guess": 88.6,
         "range_80pct": [
-          81.1,
-          87.8
+          82.6,
+          89.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 93.7
+        "raw_ecmwf": 94.4
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -4896,7 +4896,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Guayaquil 2027-01-01: high 32.7°C (30.6–33.7), low 25.4°C (24.9–27.1), 96% chance of rain; max wind 8.65 kt, mean humidity 87.1%."
+      "summary": "Guayaquil 2027-01-02: high 31.9°C (29.8–32.9), low 25.9°C (25.5–27.6), 94% chance of rain; max wind 8.79 kt, mean humidity 88.6%."
     },
     "EDDH": {
       "status": "ok",
@@ -5160,51 +5160,51 @@
       "city": "La Paz",
       "country": "Bolivia",
       "time_zone": "America/La_Paz",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-04:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-04:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 14.0,
+        "best_guess": 14.2,
         "range_80pct": [
-          12.1,
-          15.4
+          12.4,
+          15.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 12.9
+        "raw_ecmwf": 14.7
       },
       "low": {
-        "best_guess": 6.5,
+        "best_guess": 6.1,
         "range_80pct": [
-          5.1,
-          8.9
+          4.8,
+          8.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.8
+        "raw_ecmwf": 6.5
       },
       "rain_chance": 0.8233,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.56,
+        "best_guess": 10.81,
         "range_80pct": [
-          8.57,
-          15.0
+          8.82,
+          15.25
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.0
+        "raw_ecmwf": 4.91
       },
       "humidity_mean": {
-        "best_guess": 83.7,
+        "best_guess": 84.4,
         "range_80pct": [
-          75.6,
-          92.9
+          76.3,
+          92.7
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 83.3
+        "raw_ecmwf": 82.0
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -5216,7 +5216,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "La Paz 2027-01-01: high 14.0°C (12.1–15.4), low 6.5°C (5.1–8.9), 82% chance of rain; max wind 10.56 kt, mean humidity 83.7%."
+      "summary": "La Paz 2027-01-02: high 14.2°C (12.4–15.6), low 6.1°C (4.8–8.6), 82% chance of rain; max wind 10.81 kt, mean humidity 84.4%."
     },
     "OPLA": {
       "status": "ok",
@@ -5416,51 +5416,51 @@
       "city": "Medellin",
       "country": "Colombia",
       "time_zone": "America/Bogota",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 22.3,
+        "best_guess": 23.4,
         "range_80pct": [
-          21.2,
-          23.7
+          22.4,
+          24.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 22.6
+        "raw_ecmwf": 23.8
       },
       "low": {
-        "best_guess": 14.8,
+        "best_guess": 15.1,
         "range_80pct": [
-          13.0,
-          16.4
+          13.3,
+          16.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.2
+        "raw_ecmwf": 14.4
       },
-      "rain_chance": 0.8286,
+      "rain_chance": 0.7519,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 5.08,
+        "best_guess": 4.96,
         "range_80pct": [
-          3.5,
-          6.6
+          3.38,
+          6.49
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 3.24
+        "raw_ecmwf": 3.08
       },
       "humidity_mean": {
-        "best_guess": 88.9,
+        "best_guess": 87.4,
         "range_80pct": [
-          84.0,
-          89.9
+          82.7,
+          88.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 88.3
+        "raw_ecmwf": 87.2
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -5472,7 +5472,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Medellin 2027-01-01: high 22.3°C (21.2–23.7), low 14.8°C (13.0–16.4), 83% chance of rain; max wind 5.08 kt, mean humidity 88.9%."
+      "summary": "Medellin 2027-01-02: high 23.4°C (22.4–24.8), low 15.1°C (13.3–16.7), 75% chance of rain; max wind 4.96 kt, mean humidity 87.4%."
     },
     "YMML": {
       "status": "ok",
@@ -5544,41 +5544,41 @@
       "city": "Montevideo",
       "country": "Uruguay",
       "time_zone": "America/Montevideo",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 25.9,
+        "best_guess": 24.7,
         "range_80pct": [
-          24.2,
-          26.6
+          23.1,
+          25.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 25.8
+        "raw_ecmwf": 24.3
       },
       "low": {
-        "best_guess": 14.2,
+        "best_guess": 13.8,
         "range_80pct": [
-          12.5,
-          16.1
+          12.1,
+          15.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 13.9
+        "raw_ecmwf": 13.1
       },
-      "rain_chance": 0.0435,
+      "rain_chance": 0.0485,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 12.32,
+        "best_guess": 13.38,
         "range_80pct": [
-          9.66,
-          18.17
+          10.72,
+          19.23
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.32
+        "raw_ecmwf": 9.83
       },
       "humidity_mean": {
         "status": "unavailable",
@@ -5594,7 +5594,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Montevideo 2027-01-01: high 25.9°C (24.2–26.6), low 14.2°C (12.5–16.1), 4% chance of rain; max wind 12.32 kt, mean humidity N/A."
+      "summary": "Montevideo 2027-01-02: high 24.7°C (23.1–25.5), low 13.8°C (12.1–15.7), 5% chance of rain; max wind 13.38 kt, mean humidity N/A."
     },
     "CYUL": {
       "status": "ok",
@@ -5602,67 +5602,67 @@
       "city": "Montreal",
       "country": "Canada",
       "time_zone": "America/Montreal",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": -3.7,
+        "best_guess": -1.9,
         "range_80pct": [
-          -5.2,
-          -1.2
+          -3.4,
+          0.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -7.1
+        "raw_ecmwf": -4.6
       },
       "low": {
-        "best_guess": -8.0,
+        "best_guess": -9.7,
         "range_80pct": [
-          -9.9,
-          -5.9
+          -11.5,
+          -7.5
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -10.8
+        "raw_ecmwf": -12.6
       },
-      "rain_chance": 0.01,
+      "rain_chance": 0.0122,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.85,
+        "best_guess": 8.3,
         "range_80pct": [
-          6.17,
-          11.86
+          4.62,
+          10.32
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.54
+        "raw_ecmwf": 4.32
       },
       "humidity_mean": {
-        "best_guess": 82.8,
+        "best_guess": 76.0,
         "range_80pct": [
-          75.1,
-          88.0
+          68.2,
+          81.2
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 86.8
+        "raw_ecmwf": 82.1
       },
       "pressure_mean": {
-        "best_guess": 1024.74,
+        "best_guess": 1026.47,
         "range_80pct": [
-          1023.8,
-          1025.69
+          1025.52,
+          1027.33
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1024.95
+        "raw_ecmwf": 1026.4
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Montreal 2027-01-01: high -3.7°C (-5.2–-1.2), low -8.0°C (-9.9–-5.9), 1% chance of rain; max wind 9.85 kt, mean humidity 82.8%."
+      "summary": "Montreal 2027-01-02: high -1.9°C (-3.4–0.6), low -9.7°C (-11.5–-7.5), 1% chance of rain; max wind 8.3 kt, mean humidity 76.0%."
     },
     "VABB": {
       "status": "ok",
@@ -5798,61 +5798,61 @@
       "city": "Ottawa",
       "country": "Canada",
       "time_zone": "America/Toronto",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 0.2,
+        "best_guess": -1.3,
         "range_80pct": [
-          -1.2,
-          1.8
+          -2.7,
+          0.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -1.3
+        "raw_ecmwf": -3.0
       },
       "low": {
-        "best_guess": -6.6,
+        "best_guess": -7.8,
         "range_80pct": [
-          -8.9,
-          -5.0
+          -10.2,
+          -6.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": -8.2
+        "raw_ecmwf": -9.2
       },
-      "rain_chance": 0.0625,
-      "rain_raw_ecmwf": 1.0,
+      "rain_chance": 0.0346,
+      "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 9.99,
+        "best_guess": 10.39,
         "range_80pct": [
-          7.64,
-          12.23
+          8.04,
+          12.73
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.99
+        "raw_ecmwf": 6.1
       },
       "humidity_mean": {
         "status": "unavailable",
         "reason": "No qualifying humidity model for this airport."
       },
       "pressure_mean": {
-        "best_guess": 1023.38,
+        "best_guess": 1027.05,
         "range_80pct": [
-          1022.6,
-          1024.17
+          1026.27,
+          1027.84
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1023.42
+        "raw_ecmwf": 1027.15
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Ottawa 2027-01-01: high 0.2°C (-1.2–1.8), low -6.6°C (-8.9–-5.0), 6% chance of rain; max wind 9.99 kt, mean humidity N/A."
+      "summary": "Ottawa 2027-01-02: high -1.3°C (-2.7–0.3), low -7.8°C (-10.2–-6.3), 3% chance of rain; max wind 10.39 kt, mean humidity N/A."
     },
     "YPPH": {
       "status": "ok",
@@ -5988,51 +5988,51 @@
       "city": "Quito",
       "country": "Ecuador",
       "time_zone": "America/Guayaquil",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-05:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-05:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 21.6,
+        "best_guess": 23.5,
         "range_80pct": [
-          20.2,
-          23.8
+          22.1,
+          25.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.1
+        "raw_ecmwf": 21.2
       },
       "low": {
-        "best_guess": 13.6,
+        "best_guess": 13.9,
         "range_80pct": [
-          11.5,
-          15.1
+          11.8,
+          15.4
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 14.8
+        "raw_ecmwf": 15.1
       },
-      "rain_chance": 0.9267,
+      "rain_chance": 0.9037,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.9,
+        "best_guess": 11.79,
         "range_80pct": [
-          6.28,
-          14.36
+          7.17,
+          15.25
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 4.54
+        "raw_ecmwf": 3.89
       },
       "humidity_mean": {
-        "best_guess": 87.5,
+        "best_guess": 86.0,
         "range_80pct": [
-          82.5,
-          91.1
+          81.0,
+          89.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 90.2
+        "raw_ecmwf": 89.1
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -6044,7 +6044,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Quito 2027-01-01: high 21.6°C (20.2–23.8), low 13.6°C (11.5–15.1), 93% chance of rain; max wind 10.9 kt, mean humidity 87.5%."
+      "summary": "Quito 2027-01-02: high 23.5°C (22.1–25.7), low 13.9°C (11.8–15.4), 90% chance of rain; max wind 11.79 kt, mean humidity 86.0%."
     },
     "SBRF": {
       "status": "ok",
@@ -6052,51 +6052,51 @@
       "city": "Recife",
       "country": "Brazil",
       "time_zone": "America/Recife",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 31.8,
+        "best_guess": 31.0,
         "range_80pct": [
-          31.1,
-          32.6
+          30.3,
+          31.8
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 30.6
+        "raw_ecmwf": 29.1
       },
       "low": {
-        "best_guess": 26.9,
+        "best_guess": 26.0,
         "range_80pct": [
-          25.1,
-          27.6
+          24.2,
+          26.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 25.2
+        "raw_ecmwf": 24.2
       },
-      "rain_chance": 0.6138,
+      "rain_chance": 0.8576,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.28,
+        "best_guess": 10.19,
         "range_80pct": [
-          9.55,
-          12.46
+          8.47,
+          11.38
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.69
+        "raw_ecmwf": 7.02
       },
       "humidity_mean": {
-        "best_guess": 77.4,
+        "best_guess": 81.1,
         "range_80pct": [
-          75.9,
-          81.7
+          79.6,
+          85.3
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 82.1
+        "raw_ecmwf": 85.8
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -6108,7 +6108,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Recife 2027-01-01: high 31.8°C (31.1–32.6), low 26.9°C (25.1–27.6), 61% chance of rain; max wind 11.28 kt, mean humidity 77.4%."
+      "summary": "Recife 2027-01-02: high 31.0°C (30.3–31.8), low 26.0°C (24.2–26.7), 86% chance of rain; max wind 10.19 kt, mean humidity 81.1%."
     },
     "SBGL": {
       "status": "ok",
@@ -6116,51 +6116,51 @@
       "city": "Rio de Janeiro",
       "country": "Brazil",
       "time_zone": "America/Sao_Paulo",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 34.0,
+        "best_guess": 32.7,
         "range_80pct": [
-          32.8,
-          36.8
+          31.6,
+          35.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 33.1
+        "raw_ecmwf": 31.3
       },
       "low": {
-        "best_guess": 26.8,
+        "best_guess": 25.3,
         "range_80pct": [
-          25.7,
-          28.0
+          24.2,
+          26.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 26.0
+        "raw_ecmwf": 24.5
       },
-      "rain_chance": 0.5503,
+      "rain_chance": 0.4476,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 13.23,
+        "best_guess": 14.93,
         "range_80pct": [
-          9.87,
-          16.54
+          11.61,
+          18.24
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.56
+        "raw_ecmwf": 8.59
       },
       "humidity_mean": {
-        "best_guess": 72.6,
+        "best_guess": 73.3,
         "range_80pct": [
-          70.2,
-          78.8
+          70.1,
+          79.5
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 78.2
+        "raw_ecmwf": 75.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -6172,7 +6172,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Rio de Janeiro 2027-01-01: high 34.0°C (32.8–36.8), low 26.8°C (25.7–28.0), 55% chance of rain; max wind 13.23 kt, mean humidity 72.6%."
+      "summary": "Rio de Janeiro 2027-01-02: high 32.7°C (31.6–35.6), low 25.3°C (24.2–26.6), 45% chance of rain; max wind 14.93 kt, mean humidity 73.3%."
     },
     "OERK": {
       "status": "ok",
@@ -6308,41 +6308,41 @@
       "city": "Salvador",
       "country": "Brazil",
       "time_zone": "America/Bahia",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
         "best_guess": 31.0,
         "range_80pct": [
-          30.5,
-          32.0
+          30.6,
+          32.1
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 31.3
+        "raw_ecmwf": 30.5
       },
       "low": {
-        "best_guess": 26.0,
+        "best_guess": 26.3,
         "range_80pct": [
-          25.0,
-          27.0
+          25.3,
+          27.3
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 25.4
+        "raw_ecmwf": 25.2
       },
-      "rain_chance": 0.2196,
+      "rain_chance": 0.6334,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 10.55,
+        "best_guess": 10.05,
         "range_80pct": [
-          8.99,
-          12.93
+          8.49,
+          12.46
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.42
+        "raw_ecmwf": 7.29
       },
       "humidity_mean": {
         "status": "unavailable",
@@ -6358,7 +6358,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Salvador 2027-01-01: high 31.0°C (30.5–32.0), low 26.0°C (25.0–27.0), 22% chance of rain; max wind 10.55 kt, mean humidity N/A."
+      "summary": "Salvador 2027-01-02: high 31.0°C (30.6–32.1), low 26.3°C (25.3–27.3), 63% chance of rain; max wind 10.05 kt, mean humidity N/A."
     },
     "SCEL": {
       "status": "ok",
@@ -6366,51 +6366,51 @@
       "city": "Santiago",
       "country": "Chile",
       "time_zone": "America/Santiago",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-03:00",
-      "run_at_utc": "2026-12-31T22:10:03+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-03:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 32.6,
+        "best_guess": 30.0,
         "range_80pct": [
-          29.8,
-          34.6
+          27.1,
+          31.9
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 32.8
+        "raw_ecmwf": 30.1
       },
       "low": {
-        "best_guess": 17.1,
+        "best_guess": 15.9,
         "range_80pct": [
-          15.5,
-          18.8
+          14.4,
+          17.7
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 19.7
+        "raw_ecmwf": 17.5
       },
       "rain_chance": 0.0192,
       "rain_raw_ecmwf": 0.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 17.0,
+        "best_guess": 17.62,
         "range_80pct": [
-          14.6,
-          20.24
+          15.23,
+          20.75
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 8.1
+        "raw_ecmwf": 8.53
       },
       "humidity_mean": {
-        "best_guess": 47.7,
+        "best_guess": 59.9,
         "range_80pct": [
-          40.9,
-          55.7
+          53.1,
+          67.9
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 43.2
+        "raw_ecmwf": 59.5
       },
       "pressure_mean": {
         "status": "unavailable",
@@ -6422,7 +6422,7 @@
           "obs_pressure_mean"
         ]
       },
-      "summary": "Santiago 2027-01-01: high 32.6°C (29.8–34.6), low 17.1°C (15.5–18.8), 2% chance of rain; max wind 17.0 kt, mean humidity 47.7%."
+      "summary": "Santiago 2027-01-02: high 30.0°C (27.1–31.9), low 15.9°C (14.4–17.7), 2% chance of rain; max wind 17.62 kt, mean humidity 59.9%."
     },
     "YSSY": {
       "status": "ok",
@@ -6494,67 +6494,67 @@
       "city": "Vancouver",
       "country": "Canada",
       "time_zone": "America/Vancouver",
-      "predicting_date": "2027-01-01",
-      "input_cutoff_local": "2026-12-31T18:00:00-07:00",
-      "run_at_utc": "2027-01-01T03:11:51+00:00",
+      "predicting_date": "2027-01-02",
+      "input_cutoff_local": "2027-01-01T18:00:00-07:00",
+      "run_at_utc": "2027-01-02T01:36:42+00:00",
       "high": {
-        "best_guess": 7.7,
+        "best_guess": 5.3,
         "range_80pct": [
-          6.2,
-          9.0
+          3.8,
+          6.6
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 6.8
+        "raw_ecmwf": 4.0
       },
       "low": {
-        "best_guess": 2.7,
+        "best_guess": 1.0,
         "range_80pct": [
-          1.5,
-          3.8
+          -0.3,
+          2.2
         ],
         "unit": "°C",
         "past_errors_used": 60,
-        "raw_ecmwf": 1.3
+        "raw_ecmwf": 0.0
       },
-      "rain_chance": 0.8756,
+      "rain_chance": 0.3767,
       "rain_raw_ecmwf": 1.0,
       "rain_definition": "rain reported at the airport (rain, drizzle, showers or thunderstorm rain)",
       "wind_max": {
-        "best_guess": 11.5,
+        "best_guess": 12.04,
         "range_80pct": [
-          9.17,
-          17.52
+          9.71,
+          18.06
         ],
         "unit": "kt",
         "past_errors_used": 60,
-        "raw_ecmwf": 5.78
+        "raw_ecmwf": 5.83
       },
       "humidity_mean": {
-        "best_guess": 83.6,
+        "best_guess": 90.5,
         "range_80pct": [
-          79.1,
-          89.6
+          85.9,
+          96.4
         ],
         "unit": "%",
         "past_errors_used": 60,
-        "raw_ecmwf": 78.3
+        "raw_ecmwf": 83.2
       },
       "pressure_mean": {
-        "best_guess": 1008.84,
+        "best_guess": 1004.73,
         "range_80pct": [
-          1008.14,
-          1009.39
+          1004.06,
+          1005.28
         ],
         "unit": "hPa",
         "past_errors_used": 60,
-        "raw_ecmwf": 1008.73
+        "raw_ecmwf": 1004.89
       },
       "inputs_missing_for_this_day": {
         "temperature": [],
         "weather": []
       },
-      "summary": "Vancouver 2027-01-01: high 7.7°C (6.2–9.0), low 2.7°C (1.5–3.8), 88% chance of rain; max wind 11.5 kt, mean humidity 83.6%."
+      "summary": "Vancouver 2027-01-02: high 5.3°C (3.8–6.6), low 1.0°C (-0.3–2.2), 38% chance of rain; max wind 12.04 kt, mean humidity 90.5%."
     },
     "LOWW": {
       "status": "ok",
@@ -6621,6 +6621,6 @@
       "summary": "Vienna 2027-01-02: high 8.4°C (7.7–11.3), low 2.5°C (1.1–5.0), 94% chance of rain; max wind 24.05 kt, mean humidity 58.5%."
     }
   },
-  "updated_at_utc": "2027-01-01T20:27:38+00:00",
+  "updated_at_utc": "2027-01-02T01:36:42+00:00",
   "note": "Each city uses only information available by 18:00 local the day before. 80% ranges use the previous 60 days of errors."
 }
